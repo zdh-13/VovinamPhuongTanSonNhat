@@ -16,23 +16,32 @@
 @theme inline {
   --color-background: var(--color-background);
   --color-foreground: var(--color-foreground);
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-display: var(--font-be-vietnam-pro), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-sans: "Times New Roman", Times, serif;
+  --font-display: "Times New Roman", Times, serif;
+  --font-serif: "Times New Roman", Times, serif;
+  --font-mono: "Times New Roman", Times, serif;
 }
 
 html {
   scroll-behavior: smooth;
   font-size: 18px;
+  font-family: "Times New Roman", Times, serif;
 }
 
 body {
   background-color: var(--color-background);
   color: var(--color-foreground);
-  font-family: var(--font-sans);
+  font-family: "Times New Roman", Times, serif;
   font-size: 1rem;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
+}
+
+/* Áp dụng phông chữ Times New Roman cho toàn bộ mọi phần tử trên trang web */
+*,
+*::before,
+*::after {
+  font-family: "Times New Roman", Times, serif;
 }
 
 h1,
@@ -41,8 +50,8 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-display);
-  letter-spacing: -0.015em;
+  font-family: "Times New Roman", Times, serif;
+  letter-spacing: -0.01em;
 }
 
 @layer utilities {
