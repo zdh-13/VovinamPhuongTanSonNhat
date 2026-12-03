@@ -88,21 +88,19 @@ const clamp = (value: number | undefined, fallback: number, min: number, max: nu
 
 const styles = `
 .lgs {
-  /* The bar is smoked glass in both schemes, so the light always has something to cut through. */
-  --lgs-light: light-dark(Canvas, CanvasText);
-  --lgs-shade: light-dark(CanvasText, Canvas);
+  /* Màu chữ và nền kính mặc định có fallback rõ ràng trên mọi trình duyệt */
+  --lgs-light: #f8fafc;
+  --lgs-shade: #041836;
   --lgs-ink: var(--lgs-light);
   --lgs-accent: var(--lgs-light);
   --lgs-beam: var(--lgs-light);
-  --lgs-tint: color-mix(in srgb, var(--lgs-shade) 88%, var(--lgs-light));
+  --lgs-tint: #051a3b;
   --lgs-alert: var(--color-destructive, #e5484d);
-  /* Without the refraction filter, clear glass is only a hole, so it falls back to frost. */
   --lgs-frost: max(var(--lgs-blur), 14px);
   --lgs-fill: max(var(--lgs-opacity), .84);
   --lgs-x: 0px;
   --lgs-y: 26px;
   --lgs-power: 0;
-  container: lgs / inline-size;
   position: relative;
   box-sizing: border-box;
   display: flex;
