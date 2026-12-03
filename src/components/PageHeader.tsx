@@ -13,7 +13,7 @@ export default function PageHeader({
   breadcrumbLabel,
 }: PageHeaderProps) {
   return (
-    <section className="bg-martial-grid border-b-4 border-[#eab308] bg-[#07224d] text-white">
+    <section className="border-b-4 border-[#eab308] bg-[#07224d] text-white">
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
         <nav
           aria-label="Đường dẫn trang"

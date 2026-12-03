@@ -46,62 +46,24 @@ h6 {
 }
 
 @layer utilities {
-  .bg-martial-grid {
-    background-color: #07224d;
-    background-image:
-      linear-gradient(to right, rgba(250, 204, 21, 0.07) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(250, 204, 21, 0.07) 1px, transparent 1px);
-    background-size: 44px 44px;
-  }
-
-  /* Hiệu ứng chữ ánh kim chuyển động cho khẩu hiệu Vovinam */
-  .text-gold-shimmer {
-    background: linear-gradient(
-      110deg,
-      #facc15 0%,
-      #fef08a 30%,
-      #ffffff 48%,
-      #fde047 65%,
-      #facc15 100%
-    );
-    background-size: 220% auto;
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    animation: gold-shimmer 4.5s linear infinite;
-  }
-
-  /* Hiệu ứng xuất hiện mượt mà cho tiêu đề Hero */
+  /* Nhịp xuất hiện duy nhất cho Hero khi tải trang */
   .animate-hero-rise {
-    animation: hero-rise 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation: hero-rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 
   .animate-hero-rise-delay-1 {
-    animation: hero-rise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+    animation: hero-rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
   }
 
   .animate-hero-rise-delay-2 {
-    animation: hero-rise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
-  }
-
-  .animate-hero-rise-delay-3 {
-    animation: hero-rise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
-  }
-}
-
-@keyframes gold-shimmer {
-  0% {
-    background-position: 0% center;
-  }
-  100% {
-    background-position: 220% center;
+    animation: hero-rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both;
   }
 }
 
 @keyframes hero-rise {
   from {
     opacity: 0;
-    transform: translate3d(0, 18px, 0);
+    transform: translate3d(0, 14px, 0);
   }
   to {
     opacity: 1;
@@ -109,17 +71,9 @@ h6 {
   }
 }
 
-/* Tôn trọng tùy chọn giảm chuyển động của người dùng */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-  .text-gold-shimmer {
-    animation: none !important;
-    background: none !important;
-    -webkit-background-clip: border-box !important;
-    background-clip: border-box !important;
-    color: #facc15 !important;
   }
   *,
   *::before,
