@@ -112,14 +112,14 @@ export default function Navbar() {
           activeMotion = true;
         }
 
-        const v = clamp(st.value, 0, 1.15);
+        const v = clamp(st.value, 0, 1.1);
         const y = v * 3.5;
-        const scale = 1 + v * 0.08;
-        const extraPad = v * 7;
+        const scale = 1 + v * 0.05;
+        const extraPad = v * 4;
 
         el.style.transform = `translate3d(0, ${y.toFixed(2)}px, 0) scale(${scale.toFixed(3)})`;
-        el.style.paddingLeft = `${(14 + extraPad).toFixed(1)}px`;
-        el.style.paddingRight = `${(14 + extraPad).toFixed(1)}px`;
+        el.style.paddingLeft = `${(11 + extraPad).toFixed(1)}px`;
+        el.style.paddingRight = `${(11 + extraPad).toFixed(1)}px`;
       });
 
       if (activeMotion || pointerX !== null || focusIdx !== null) {
@@ -174,8 +174,8 @@ export default function Navbar() {
     <header className="sticky top-0 z-40 border-b border-[#facc15]/25 bg-[#07224d]/95 text-white shadow-lg backdrop-blur-md">
       <div className="h-1 w-full bg-[#eab308]" />
 
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6 lg:px-8">
-        {/* Brand — Luôn nằm trên 1 hàng duy nhất */}
+      <div className="mx-auto flex max-w-[1380px] items-center justify-between gap-4 px-4 py-2.5 sm:px-6 lg:px-8">
+        {/* Brand — Luôn nằm trên 1 hàng duy nhất, không bị đè bởi dock */}
         <Link
           href="/"
           className="group flex min-h-[44px] shrink-0 items-center gap-2.5 whitespace-nowrap rounded-lg px-2 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15]"
@@ -190,7 +190,10 @@ export default function Navbar() {
               className="h-8 w-8 shrink-0"
             />
           </div>
-          <span className="font-display text-base font-extrabold tracking-wide whitespace-nowrap text-[#facc15] sm:text-lg">
+          <span className="font-display text-base font-extrabold tracking-wide whitespace-nowrap text-[#facc15] xl:hidden">
+            Vovinam TSN
+          </span>
+          <span className="hidden font-display text-base font-extrabold tracking-wide whitespace-nowrap text-[#facc15] xl:inline">
             Vovinam P. Tân Sơn Nhất
           </span>
         </Link>
@@ -198,7 +201,7 @@ export default function Navbar() {
         {/* Animated Top Dock (Desktop) — Mọi mục cùng nằm trên 1 hàng ngang */}
         <nav
           aria-label="Điều hướng chính"
-          className="hidden min-w-0 flex-1 justify-center lg:flex"
+          className="hidden shrink-0 justify-center lg:flex"
         >
           <div
             ref={dockRef}
@@ -220,7 +223,7 @@ export default function Navbar() {
                   onBlur={() => {
                     focusIdxRef.current = null;
                   }}
-                  className={`inline-flex min-h-[40px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl px-3.5 py-2 text-sm font-semibold transition-colors will-change-transform focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15] ${
+                  className={`inline-flex min-h-[38px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl px-[11px] py-1.5 text-[14px] font-semibold transition-colors will-change-transform focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15] ${
                     active
                       ? "bg-[#facc15] text-[#07224d] shadow-md"
                       : "text-slate-100 hover:bg-[#0c3d8a] hover:text-[#facc15]"
@@ -234,12 +237,12 @@ export default function Navbar() {
           </div>
         </nav>
 
-        {/* Nút gọi nhanh — 1 hàng duy nhất */}
-        <div className="hidden shrink-0 items-center lg:flex">
+        {/* Nút gọi nhanh — 1 hàng duy nhất, hiển thị từ xl trở lên để dock luôn thoáng */}
+        <div className="hidden shrink-0 items-center xl:flex">
           {clubConfig.officialPhone ? (
             <a
               href={`tel:${clubConfig.officialPhone.replace(/\s+/g, "")}`}
-              className="inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-xl bg-[#facc15] px-4 py-2 text-sm font-bold text-[#07224d] shadow transition hover:bg-[#fde047] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              className="inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-xl bg-[#facc15] px-4 py-2 text-[14px] font-bold text-[#07224d] shadow transition hover:bg-[#fde047] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
               <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span className="whitespace-nowrap">
@@ -249,7 +252,7 @@ export default function Navbar() {
           ) : (
             <Link
               href="/lien-he"
-              className="inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-xl border border-[#facc15]/80 bg-[#0c3d8a] px-4 py-2 text-sm font-bold text-[#facc15] transition hover:bg-[#114ba6] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15]"
+              className="inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-xl border border-[#facc15]/80 bg-[#0c3d8a] px-4 py-2 text-[14px] font-bold text-[#facc15] transition hover:bg-[#114ba6] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15]"
             >
               <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span className="whitespace-nowrap">Đăng ký học</span>
