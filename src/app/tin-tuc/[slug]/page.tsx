@@ -95,6 +95,30 @@ export default async function NewsDetailPage({ params }: ArticlePageProps) {
         ))}
       </div>
 
+      {article.gallery && article.gallery.length > 0 && (
+        <section className="mt-10 border-t border-[#e2e8f0] pt-8">
+          <h2 className="font-display text-2xl font-bold text-[#07224d]">
+            Hình ảnh ghi nhận tại sự kiện
+          </h2>
+          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {article.gallery.map((img) => (
+              <div
+                key={img.src}
+                className="overflow-hidden rounded-xl border border-[#e2e8f0] bg-white shadow-sm"
+              >
+                <SafeImage
+                  src={img.src}
+                  alt={img.alt}
+                  width={640}
+                  height={420}
+                  className="h-52 w-full object-cover transition duration-300 hover:scale-105"
+                />
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       <div className="mt-12">
         <PhoneContactCard />
       </div>
