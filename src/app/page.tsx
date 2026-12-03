@@ -4,7 +4,6 @@ import {
   Award,
   BookOpen,
   Calendar,
-  Compass,
   Newspaper,
   Phone,
   Shield,
@@ -17,6 +16,8 @@ import { newsArticles } from "@/data/news";
 import PhoneContactCard from "@/components/PhoneContactCard";
 import SafeImage from "@/components/SafeImage";
 import { GridPulse } from "@/components/ui/grid-pulse";
+import HeroPhotoShowcase from "@/components/HeroPhotoShowcase";
+import BeltRankInteractive from "@/components/BeltRankInteractive";
 
 /** Vầng sáng nền quanh chữ để các ô lưới sáng không làm rối nét chữ */
 const guard =
@@ -24,17 +25,18 @@ const guard =
 
 export default function HomePage() {
   const featuredClasses = martialClasses.slice(0, 3);
-  const latestArticles = newsArticles.slice(0, 3);
+  const leadArticle = newsArticles[1]; // Kỳ thi thăng cấp Khóa 2 năm 2026
+  const secondaryArticles = [newsArticles[0], newsArticles[2]]; // Tri ân 20/11/2026 & Cương nhu phối triển
 
   return (
     <div>
-      {/* 1. Hero — Nền hiệu ứng GridPulse tương tác theo con trỏ chuột */}
+      {/* 1. Hero — Nền GridPulse tương tác + Bộ ảnh sự kiện thật */}
       <section className="relative overflow-hidden border-b-4 border-[#eab308] bg-[#f7f8fa] text-[#0f172a]">
         <GridPulse />
         <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
             <h1
-              className={`animate-hero-rise font-display text-3xl font-extrabold leading-[1.18] tracking-tight text-[#07224d] sm:text-4xl lg:text-[2.85rem] ${guard}`}
+              className={`animate-hero-rise text-3xl font-extrabold leading-[1.18] tracking-tight text-[#07224d] sm:text-4xl lg:text-[2.85rem] ${guard}`}
             >
               Câu lạc bộ Vovinam{" "}
               <span className="whitespace-nowrap text-[#0c3d8a]">
@@ -43,7 +45,7 @@ export default function HomePage() {
             </h1>
 
             <p
-              className={`animate-hero-rise-delay-1 mt-4 border-l-4 border-[#ca8a04] pl-4 font-display text-xl font-bold text-[#a16207] sm:text-2xl ${guard}`}
+              className={`animate-hero-rise-delay-1 mt-4 border-l-4 border-[#ca8a04] pl-4 text-xl font-bold text-[#a16207] sm:text-2xl ${guard}`}
             >
               {clubConfig.tagline}
             </p>
@@ -91,24 +93,16 @@ export default function HomePage() {
           </div>
 
           <div className="lg:col-span-6">
-            <div className="overflow-hidden rounded-xl border-2 border-[#0c3d8a]/25 bg-white p-1.5 shadow-xl">
-              <SafeImage
-                src="/images/events/thi-thang-cap-khoa-2-2026/01.jpg"
-                alt="Hoạt động kỳ thi thăng cấp Vovinam tại Phường Tân Sơn Nhất"
-                width={960}
-                height={640}
-                className="aspect-[3/2] w-full rounded-lg object-cover"
-              />
-            </div>
+            <HeroPhotoShowcase />
           </div>
         </div>
       </section>
 
-      {/* 2. Tinh thần & Giá trị cốt lõi Vovinam */}
+      {/* 2. Tinh thần Võ Việt & Hệ thống Đai — Bố cục biên tập bất đối xứng 12 cột */}
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-4 border-b border-[#e2e8f0] pb-6 sm:flex-row sm:items-end">
           <div>
-            <h2 className="font-display text-3xl font-extrabold text-[#07224d] sm:text-4xl">
+            <h2 className="text-3xl font-extrabold text-[#07224d] sm:text-4xl">
               Tinh thần & Giá trị Vovinam – Việt Võ Đạo
             </h2>
             <p className="mt-2 text-base text-[#475569]">
@@ -119,99 +113,76 @@ export default function HomePage() {
             href="/gioi-thieu"
             className="group inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-[#0c3d8a] hover:underline"
           >
-            <span>Tìm hiểu lịch sử & hệ thống đai</span>
+            <span>Tìm hiểu lịch sử & câu lạc bộ</span>
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
           </Link>
         </div>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
-          <article className="rounded-xl border border-[#e2e8f0] border-t-4 border-t-[#0c3d8a] bg-white p-7 shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md">
-            <div className="inline-flex rounded-lg bg-[#eff6ff] p-3 text-[#0c3d8a]">
-              <Shield className="h-6 w-6" aria-hidden="true" />
-            </div>
-            <h3 className="mt-5 font-display text-xl font-bold text-[#07224d]">
-              Cương nhu phối triển
-            </h3>
-            <p className="mt-3 text-base leading-relaxed text-[#334155]">
-              Kết hợp hài hòa giữa đòn thế cương quyết mạnh mẽ và sự uyển chuyển,
-              linh hoạt của hình tượng cây tre Việt Nam trong tự vệ và đối luyện.
-            </p>
-          </article>
-
-          <article className="rounded-xl border border-[#e2e8f0] border-t-4 border-t-[#ca8a04] bg-white p-7 shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md">
-            <div className="inline-flex rounded-lg bg-[#fefce8] p-3 text-[#a16207]">
-              <Award className="h-6 w-6" aria-hidden="true" />
-            </div>
-            <h3 className="mt-5 font-display text-xl font-bold text-[#07224d]">
-              Cách mạng tâm thân
-            </h3>
-            <p className="mt-3 text-base leading-relaxed text-[#334155]">
-              Rèn luyện thân thể khỏe mạnh, dẻo dai song song với tu dưỡng đạo đức,
-              tính kỷ luật, sự khiêm nhường và bản lĩnh vượt qua thử thách.
-            </p>
-          </article>
-
-          <article className="rounded-xl border border-[#e2e8f0] border-t-4 border-t-[#0c3d8a] bg-white p-7 shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md">
-            <div className="inline-flex rounded-lg bg-[#eff6ff] p-3 text-[#0c3d8a]">
-              <Users className="h-6 w-6" aria-hidden="true" />
-            </div>
-            <h3 className="mt-5 font-display text-xl font-bold text-[#07224d]">
-              Sống cho mình, giúp cho mọi người
-            </h3>
-            <p className="mt-3 text-base leading-relaxed text-[#334155]">
-              Xây dựng môi trường tập luyện lành mạnh, tôn sư trọng đạo, gắn kết
-              đồng môn và lan tỏa tinh thần thượng võ trong cộng đồng địa phương.
-            </p>
-          </article>
-        </div>
-
-        {/* Hệ thống 4 màu đai */}
-        <div className="mt-10 rounded-xl border border-[#e2e8f0] bg-white p-6 shadow-sm sm:p-8">
-          <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
-            <div className="flex items-center gap-2.5">
-              <Compass className="h-6 w-6 text-[#a16207]" aria-hidden="true" />
-              <h3 className="font-display text-xl font-bold text-[#07224d]">
-                Hệ thống đẳng cấp đai Vovinam
-              </h3>
-            </div>
-            <Link
-              href="/gioi-thieu"
-              className="text-base font-bold text-[#0c3d8a] hover:underline"
-            >
-              Xem ý nghĩa chi tiết
-            </Link>
+        <div className="mt-10 grid items-start gap-10 lg:grid-cols-12">
+          {/* Cột trái: Bộ chọn tương tác 4 màu đai */}
+          <div className="lg:col-span-6">
+            <BeltRankInteractive belts={vovinamBeltSystem} />
           </div>
-          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {vovinamBeltSystem.map((belt) => (
-              <div
-                key={belt.name}
-                className="rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-4"
-              >
-                <div
-                  className="h-3 w-full rounded-full"
-                  style={{
-                    backgroundColor: belt.colorHex,
-                    border: belt.borderHex
-                      ? `1px solid ${belt.borderHex}`
-                      : undefined,
-                  }}
-                />
-                <p className="mt-3 font-display text-base font-bold text-[#07224d]">
-                  {belt.name}
-                </p>
-                <p className="mt-1 text-sm text-[#475569]">{belt.levels}</p>
+
+          {/* Cột phải: 3 trụ cột giá trị trình bày kiểu biên tập thoáng mắt, không đóng khung SaaS */}
+          <div className="divide-y divide-[#e2e8f0] rounded-2xl border border-[#e2e8f0] bg-white px-6 shadow-sm sm:px-8 lg:col-span-6">
+            <div className="flex items-start gap-4 py-6">
+              <div className="mt-0.5 rounded-lg bg-[#eff6ff] p-2.5 text-[#0c3d8a]">
+                <Shield className="h-5 w-5" aria-hidden="true" />
               </div>
-            ))}
+              <div>
+                <h3 className="text-xl font-bold text-[#07224d]">
+                  Cương nhu phối triển
+                </h3>
+                <p className="mt-1.5 text-base leading-relaxed text-[#334155]">
+                  Kết hợp hài hòa giữa đòn thế cương quyết mạnh mẽ và sự uyển
+                  chuyển, linh hoạt của hình tượng cây tre Việt Nam trong tự vệ
+                  và đối luyện.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-start gap-4 py-6">
+              <div className="mt-0.5 rounded-lg bg-[#fefce8] p-2.5 text-[#a16207]">
+                <Award className="h-5 w-5" aria-hidden="true" />
+              </div>
+              <div>
+                <h3 className="text-xl font-bold text-[#07224d]">
+                  Cách mạng tâm thân
+                </h3>
+                <p className="mt-1.5 text-base leading-relaxed text-[#334155]">
+                  Rèn luyện thân thể khỏe mạnh, dẻo dai song song với tu dưỡng
+                  đạo đức, tính kỷ luật, sự khiêm nhường và bản lĩnh vượt qua thử
+                  thách.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-start gap-4 py-6">
+              <div className="mt-0.5 rounded-lg bg-[#eff6ff] p-2.5 text-[#0c3d8a]">
+                <Users className="h-5 w-5" aria-hidden="true" />
+              </div>
+              <div>
+                <h3 className="text-xl font-bold text-[#07224d]">
+                  Sống cho mình, giúp cho mọi người
+                </h3>
+                <p className="mt-1.5 text-base leading-relaxed text-[#334155]">
+                  Xây dựng môi trường tập luyện lành mạnh, tôn sư trọng đạo, gắn
+                  kết đồng môn và lan tỏa tinh thần thượng võ trong cộng đồng
+                  địa phương.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* 3. Các lớp học theo độ tuổi */}
+      {/* 3. Các lớp học theo độ tuổi — Danh sách lịch trình có cấu trúc rõ ràng */}
       <section className="border-y border-[#e2e8f0] bg-white py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col justify-between gap-4 border-b border-[#e2e8f0] pb-6 sm:flex-row sm:items-end">
             <div>
-              <h2 className="font-display text-3xl font-extrabold text-[#07224d] sm:text-4xl">
+              <h2 className="text-3xl font-extrabold text-[#07224d] sm:text-4xl">
                 Các lớp Vovinam theo độ tuổi
               </h2>
               <p className="mt-2 text-base text-[#475569]">
@@ -227,14 +198,14 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
+          <div className="mt-10 space-y-4">
             {featuredClasses.map((cls) => (
               <article
                 key={cls.id}
-                className="flex flex-col justify-between rounded-xl border border-[#e2e8f0] bg-[#f8fafc] p-6 shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md"
+                className="grid items-center gap-5 rounded-2xl border border-[#e2e8f0] bg-[#f8fafc] p-6 shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:border-[#0c3d8a]/40 hover:shadow-md md:grid-cols-12"
               >
-                <div>
-                  <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="md:col-span-3">
+                  <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-md bg-[#0c3d8a] px-3 py-1 text-sm font-bold text-white">
                       {cls.ageRange}
                     </span>
@@ -250,22 +221,20 @@ export default function HomePage() {
                       {cls.status}
                     </span>
                   </div>
-
-                  <h3 className="mt-4 font-display text-xl font-bold text-[#07224d]">
+                  <h3 className="mt-3 text-xl font-bold text-[#07224d]">
                     {cls.name}
                   </h3>
-                  <p className="mt-3 text-base leading-relaxed text-[#334155]">
+                </div>
+
+                <div className="md:col-span-5">
+                  <p className="text-base leading-relaxed text-[#334155]">
                     {cls.description}
                   </p>
                 </div>
 
-                <div className="mt-5 rounded-lg border border-[#e2e8f0] bg-white p-4 text-sm text-[#334155]">
+                <div className="rounded-xl border border-[#e2e8f0] bg-white p-4 text-sm text-[#334155] md:col-span-4">
                   <p className="font-bold text-[#0f172a]">{cls.scheduleSummary}</p>
-                  {cls.isSample && (
-                    <p className="mt-1.5 text-sm italic text-[#854d0e]">
-                      [Dữ liệu mẫu minh họa — Chờ xác nhận lịch chính thức]
-                    </p>
-                  )}
+                  <p className="mt-1 text-[#475569]">Giờ học dự kiến: {cls.timeSlot}</p>
                 </div>
               </article>
             ))}
@@ -273,15 +242,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4. Hoạt động & Tin tức CLB (dùng ảnh sự kiện thật) */}
+      {/* 4. Hoạt động & Tin tức CLB — Bố cục tạp chí 7/5 bất đối xứng */}
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-4 border-b border-[#e2e8f0] pb-6 sm:flex-row sm:items-end">
           <div>
-            <h2 className="font-display text-3xl font-extrabold text-[#07224d] sm:text-4xl">
+            <h2 className="text-3xl font-extrabold text-[#07224d] sm:text-4xl">
               Hoạt động & Tin tức CLB
             </h2>
             <p className="mt-2 text-base text-[#475569]">
-              Những sự kiện nổi bật và bài viết tìm hiểu môn phái Vovinam.
+              Những sự kiện thực tế tại địa phương và kiến thức môn phái Vovinam.
             </p>
           </div>
           <div className="flex flex-wrap gap-5">
@@ -302,59 +271,100 @@ export default function HomePage() {
           </div>
         </div>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
-          {latestArticles.map((article) => (
-            <article
-              key={article.slug}
-              className="group flex flex-col overflow-hidden rounded-xl border border-[#e2e8f0] bg-white shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md"
-            >
+        <div className="mt-10 grid gap-8 lg:grid-cols-12">
+          {/* Tin nổi bật chính (7 cột) */}
+          {leadArticle && (
+            <article className="group flex flex-col overflow-hidden rounded-2xl border border-[#e2e8f0] bg-white shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md lg:col-span-7">
               <Link
-                href={`/tin-tuc/${article.slug}`}
+                href={`/tin-tuc/${leadArticle.slug}`}
                 className="block overflow-hidden border-b border-[#e2e8f0]"
               >
                 <SafeImage
-                  src={article.coverImage}
-                  alt={article.coverAlt}
-                  width={640}
-                  height={400}
-                  className="h-52 w-full object-cover transition duration-300 group-hover:scale-[1.03]"
+                  src={leadArticle.coverImage}
+                  alt={leadArticle.coverAlt}
+                  width={900}
+                  height={560}
+                  className="aspect-[16/10] w-full object-cover transition duration-300 group-hover:scale-[1.03]"
                 />
               </Link>
-              <div className="flex flex-1 flex-col p-6">
+              <div className="flex flex-1 flex-col p-7">
                 <div className="flex items-center justify-between gap-2 text-sm text-[#475569]">
-                  <span className="rounded bg-[#eff6ff] px-2.5 py-0.5 font-semibold text-[#0c3d8a]">
-                    {article.category}
+                  <span className="rounded bg-[#eff6ff] px-3 py-0.5 font-semibold text-[#0c3d8a]">
+                    {leadArticle.category}
                   </span>
-                  <span>{article.publishedAt}</span>
+                  <span>{leadArticle.publishedAt}</span>
                 </div>
-                <h3 className="mt-3 font-display text-lg font-bold leading-snug text-[#07224d]">
+                <h3 className="mt-3 text-2xl font-bold leading-snug text-[#07224d]">
                   <Link
-                    href={`/tin-tuc/${article.slug}`}
+                    href={`/tin-tuc/${leadArticle.slug}`}
                     className="hover:text-[#0c3d8a] hover:underline"
                   >
-                    {article.title}
+                    {leadArticle.title}
                   </Link>
                 </h3>
-                <p className="mt-2.5 flex-1 text-base leading-relaxed text-[#334155]">
-                  {article.excerpt}
+                <p className="mt-3 flex-1 text-base leading-relaxed text-[#334155]">
+                  {leadArticle.excerpt}
                 </p>
-                <div className="mt-4 flex items-center justify-between border-t border-[#e2e8f0] pt-3">
+                <div className="mt-5 border-t border-[#e2e8f0] pt-4">
                   <Link
-                    href={`/tin-tuc/${article.slug}`}
-                    className="inline-flex min-h-[44px] items-center gap-1.5 text-base font-bold text-[#0c3d8a] hover:underline"
+                    href={`/tin-tuc/${leadArticle.slug}`}
+                    className="inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-[#0c3d8a] hover:underline"
                   >
-                    <span>Đọc bài viết</span>
+                    <span>Đọc bài viết & xem ảnh sự kiện</span>
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                   </Link>
-                  {article.isSample && (
-                    <span className="text-sm italic text-[#854d0e]">
-                      [Mẫu]
-                    </span>
-                  )}
                 </div>
               </div>
             </article>
-          ))}
+          )}
+
+          {/* 2 tin phụ xếp chồng (5 cột) */}
+          <div className="flex flex-col gap-6 lg:col-span-5">
+            {secondaryArticles.map((article) => (
+              <article
+                key={article.slug}
+                className="group flex flex-1 flex-col overflow-hidden rounded-2xl border border-[#e2e8f0] bg-white shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md sm:flex-row lg:flex-col"
+              >
+                <Link
+                  href={`/tin-tuc/${article.slug}`}
+                  className="block shrink-0 overflow-hidden border-b border-[#e2e8f0] sm:w-44 sm:border-r sm:border-b-0 lg:w-full lg:border-r-0 lg:border-b"
+                >
+                  <SafeImage
+                    src={article.coverImage}
+                    alt={article.coverAlt}
+                    width={640}
+                    height={360}
+                    className="h-44 w-full object-cover transition duration-300 group-hover:scale-[1.03]"
+                  />
+                </Link>
+                <div className="flex flex-1 flex-col p-5">
+                  <div className="flex items-center justify-between gap-2 text-sm text-[#475569]">
+                    <span className="font-semibold text-[#0c3d8a]">
+                      {article.category}
+                    </span>
+                    <span>{article.publishedAt}</span>
+                  </div>
+                  <h3 className="mt-2 text-lg font-bold leading-snug text-[#07224d]">
+                    <Link
+                      href={`/tin-tuc/${article.slug}`}
+                      className="hover:text-[#0c3d8a] hover:underline"
+                    >
+                      {article.title}
+                    </Link>
+                  </h3>
+                  <div className="mt-3 pt-1">
+                    <Link
+                      href={`/tin-tuc/${article.slug}`}
+                      className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0c3d8a] hover:underline"
+                    >
+                      <span>Xem chi tiết</span>
+                      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+                    </Link>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -366,7 +376,7 @@ export default function HomePage() {
               <ShieldCheck className="h-4 w-4" aria-hidden="true" />
               <span>Tư vấn trực tiếp — Bảo mật thông tin</span>
             </div>
-            <h2 className="mt-4 font-display text-3xl font-extrabold text-[#facc15] sm:text-4xl">
+            <h2 className="mt-4 text-3xl font-extrabold text-[#facc15] sm:text-4xl">
               Tìm hiểu & Đăng ký tập luyện trực tiếp qua điện thoại
             </h2>
             <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-slate-100 sm:text-lg">
