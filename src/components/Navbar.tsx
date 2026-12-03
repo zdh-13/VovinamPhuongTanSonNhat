@@ -61,17 +61,17 @@ export default function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[#facc15]/30 bg-[#07224d] text-white shadow-lg">
-      <div className="h-1 w-full bg-[#eab308]" />
+    <header className="sticky top-0 z-40 border-b border-[#FFFF00]/30 bg-[#145BD2] text-white shadow-lg">
+      <div className="h-1 w-full bg-[#FFFF00]" />
 
       <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-4 px-4 py-2 sm:px-6 lg:px-8">
         {/* Thương hiệu CLB — 1 hàng duy nhất */}
         <Link
           href="/"
-          className="group flex min-h-[44px] shrink-0 items-center gap-2.5 whitespace-nowrap rounded-lg px-2 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15]"
+          className="group flex min-h-[44px] shrink-0 items-center gap-2.5 whitespace-nowrap rounded-lg px-2 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFF00]"
           onClick={() => setMobileOpen(false)}
         >
-          <div className="rounded-lg border border-[#facc15]/50 bg-[#0c3d8a] p-1 transition group-hover:border-[#facc15]">
+          <div className="rounded-lg border border-[#FFFF00]/50 bg-[#145BD2] p-1 transition group-hover:border-[#FFFF00]">
             <SafeImage
               src="/images/vovinam-emblem.svg"
               alt="Huy hiệu CLB Vovinam Phường Tân Sơn Nhất"
@@ -80,10 +80,10 @@ export default function Navbar() {
               className="h-8 w-8 shrink-0"
             />
           </div>
-          <span className="font-display text-base font-extrabold tracking-wide whitespace-nowrap text-[#facc15] xl:hidden">
+          <span className="font-display text-base font-extrabold tracking-wide whitespace-nowrap text-[#FFFF00] xl:hidden">
             Vovinam TSN
           </span>
-          <span className="hidden font-display text-base font-extrabold tracking-wide whitespace-nowrap text-[#facc15] xl:inline">
+          <span className="hidden font-display text-base font-extrabold tracking-wide whitespace-nowrap text-[#FFFF00] xl:inline">
             Vovinam P. Tân Sơn Nhất
           </span>
         </Link>
@@ -98,22 +98,22 @@ export default function Navbar() {
             label="Điều hướng chính"
             labels="always"
             theme="dark"
-            accent="#facc15"
-            beam="#facc15"
+            accent="#FFFF00"
+            beam="#FFFF00"
             beamStrength={1.2}
             followPointer
             glass={{
               blur: 10,
               opacity: 0.85,
               saturation: 1.5,
-              tint: "#051a3b",
+              tint: "#0e439e",
               edge: 1,
               distortion: 18,
             }}
             style={
               {
                 "--lgs-ink": "#f8fafc",
-                "--lgs-light": "#facc15",
+                "--lgs-light": "#FFFF00",
                 "--lgs-shade": "#041836",
               } as CSSProperties
             }
@@ -125,7 +125,7 @@ export default function Navbar() {
           <div className="hidden shrink-0 items-center xl:flex">
             <a
               href={`tel:${clubConfig.officialPhone.replace(/\s+/g, "")}`}
-              className="inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-xl bg-[#facc15] px-4 py-2 text-[14px] font-bold text-[#07224d] shadow transition hover:bg-[#fde047] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              className="inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-xl bg-[#FFFF00] px-4 py-2 text-[14px] font-bold text-[#145BD2] shadow transition hover:bg-[#ffff66] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
               <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span className="whitespace-nowrap">
@@ -141,7 +141,7 @@ export default function Navbar() {
           onClick={() => setMobileOpen((prev) => !prev)}
           aria-expanded={mobileOpen}
           aria-label={mobileOpen ? "Đóng menu điều hướng" : "Mở menu điều hướng"}
-          className="inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-md border border-white/30 text-white transition hover:bg-[#0c3d8a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15] lg:hidden"
+          className="inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-md border border-white/30 text-white transition hover:bg-[#145BD2] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFF00] lg:hidden"
         >
           {mobileOpen ? (
             <X className="h-6 w-6" aria-hidden="true" />
@@ -155,7 +155,7 @@ export default function Navbar() {
       {mobileOpen && (
         <nav
           aria-label="Điều hướng di động"
-          className="border-t border-white/15 bg-[#0a2d66] px-4 py-4 lg:hidden"
+          className="border-t border-white/15 bg-[#0e439e] px-4 py-4 lg:hidden"
         >
           <ul className="flex flex-col gap-1.5">
             {allNavItems.map((item) => {
@@ -167,8 +167,8 @@ export default function Navbar() {
                     onClick={() => setMobileOpen(false)}
                     className={`flex min-h-[44px] items-center gap-3 whitespace-nowrap rounded-md px-4 py-2.5 text-base font-medium transition-colors ${
                       active
-                        ? "border-l-4 border-[#facc15] bg-[#07224d] font-bold text-[#facc15]"
-                        : "text-slate-100 hover:bg-[#0c3d8a]"
+                        ? "border-l-4 border-[#FFFF00] bg-[#145BD2] font-bold text-[#FFFF00]"
+                        : "text-slate-100 hover:bg-[#145BD2]"
                     }`}
                   >
                     <span className="h-5 w-5 shrink-0 [&>svg]:h-5 [&>svg]:w-5" aria-hidden="true">

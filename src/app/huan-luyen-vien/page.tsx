@@ -12,9 +12,9 @@ export const metadata: Metadata = {
 };
 
 const beltStyles = {
-  yellow: "bg-[#facc15] text-[#07224d]",
-  red: "bg-[#b91c1c] text-white",
-  blue: "bg-[#0c3d8a] text-white",
+  yellow: "bg-[#FFFF00] text-[#145BD2]",
+  red: "bg-[#EF4444] text-white",
+  blue: "bg-[#145BD2] text-white",
 };
 
 export default function InstructorsPage() {
@@ -28,7 +28,7 @@ export default function InstructorsPage() {
 
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="mb-8 flex items-start gap-3 rounded-xl border border-[#e2e8f0] bg-white p-5 text-base text-[#334155]">
-          <ShieldCheck className="mt-1 h-5 w-5 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
+          <ShieldCheck className="mt-1 h-5 w-5 shrink-0 text-[#145BD2]" aria-hidden="true" />
           <p>
             Nhằm tôn trọng quyền riêng tư cá nhân, trang này chỉ hiển thị thông
             tin chuyên môn dạng văn bản khi được phép công bố và{" "}
@@ -65,10 +65,10 @@ export default function InstructorsPage() {
                     )}
                   </div>
 
-                  <h2 className="mt-4 font-display text-xl font-bold text-[#07224d]">
+                  <h2 className="mt-4 font-display text-xl font-bold text-[#145BD2]">
                     {hlv.fullName}
                   </h2>
-                  <p className="mt-1.5 text-base font-semibold text-[#0c3d8a]">
+                  <p className="mt-1.5 text-base font-semibold text-[#145BD2]">
                     {hlv.position}
                   </p>
 
@@ -88,7 +88,7 @@ export default function InstructorsPage() {
                 <div className="mt-6 border-t border-[#e2e8f0] pt-4">
                   <Link
                     href="/lop-hoc"
-                    className="inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-[#0c3d8a] hover:underline"
+                    className="inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-[#145BD2] hover:underline"
                   >
                     <BookOpen className="h-4 w-4" aria-hidden="true" />
                     <span>Xem các lớp đang phụ trách</span>

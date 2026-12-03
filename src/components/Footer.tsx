@@ -5,7 +5,7 @@ import SafeImage from "@/components/SafeImage";
 
 export default function Footer() {
   return (
-    <footer className="mt-auto border-t-4 border-[#eab308] bg-[#07224d] text-slate-100">
+    <footer className="mt-auto border-t-4 border-[#FFFF00] bg-[#145BD2] text-slate-100">
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-3">
           {/* Cột 1 */}
@@ -19,7 +19,7 @@ export default function Footer() {
                 className="h-11 w-11"
               />
               <div>
-                <h2 className="font-display text-lg font-bold text-[#facc15]">
+                <h2 className="font-display text-lg font-bold text-[#FFFF00]">
                   {clubConfig.name}
                 </h2>
                 <p className="text-sm text-slate-200">{clubConfig.tagline}</p>
@@ -34,37 +34,37 @@ export default function Footer() {
 
           {/* Cột 2 */}
           <div>
-            <h3 className="font-display text-lg font-bold text-[#facc15]">
+            <h3 className="font-display text-lg font-bold text-[#FFFF00]">
               Trang thông tin
             </h3>
             <ul className="mt-4 space-y-2.5 text-base">
               <li>
-                <Link href="/gioi-thieu" className="text-slate-100 hover:text-[#facc15] hover:underline">
+                <Link href="/gioi-thieu" className="text-slate-100 hover:text-[#FFFF00] hover:underline">
                   Giới thiệu Vovinam & Câu lạc bộ
                 </Link>
               </li>
               <li>
-                <Link href="/huan-luyen-vien" className="text-slate-100 hover:text-[#facc15] hover:underline">
+                <Link href="/huan-luyen-vien" className="text-slate-100 hover:text-[#FFFF00] hover:underline">
                   Đội ngũ Huấn luyện viên
                 </Link>
               </li>
               <li>
-                <Link href="/lop-hoc" className="text-slate-100 hover:text-[#facc15] hover:underline">
+                <Link href="/lop-hoc" className="text-slate-100 hover:text-[#FFFF00] hover:underline">
                   Lớp học & Lịch tập luyện
                 </Link>
               </li>
               <li>
-                <Link href="/tin-tuc" className="text-slate-100 hover:text-[#facc15] hover:underline">
+                <Link href="/tin-tuc" className="text-slate-100 hover:text-[#FFFF00] hover:underline">
                   Tin tức & Sự kiện
                 </Link>
               </li>
               <li>
-                <Link href="/thu-vien" className="text-slate-100 hover:text-[#facc15] hover:underline">
+                <Link href="/thu-vien" className="text-slate-100 hover:text-[#FFFF00] hover:underline">
                   Thư viện hình ảnh
                 </Link>
               </li>
               <li>
-                <Link href="/lien-he" className="text-slate-100 hover:text-[#facc15] hover:underline">
+                <Link href="/lien-he" className="text-slate-100 hover:text-[#FFFF00] hover:underline">
                   Liên hệ & Đăng ký học
                 </Link>
               </li>
@@ -73,7 +73,7 @@ export default function Footer() {
 
           {/* Cột 3 */}
           <div>
-            <h3 className="font-display text-lg font-bold text-[#facc15]">
+            <h3 className="font-display text-lg font-bold text-[#FFFF00]">
               Liên hệ trực tiếp
             </h3>
             <div className="mt-4 space-y-3.5 text-base">
@@ -82,17 +82,17 @@ export default function Footer() {
                   Điện thoại tư vấn & đăng ký:{" "}
                   <a
                     href={`tel:${clubConfig.officialPhone.replace(/\s+/g, "")}`}
-                    className="inline-flex items-center gap-1.5 font-bold text-[#facc15] underline"
+                    className="inline-flex items-center gap-1.5 font-bold text-[#FFFF00] underline"
                   >
                     <Phone className="h-4 w-4" aria-hidden="true" />
                     {clubConfig.officialPhoneDisplay ?? clubConfig.officialPhone}
                   </a>
                 </p>
               ) : (
-                <p className="rounded-lg border border-white/20 bg-[#0c3d8a] p-3.5 text-sm leading-relaxed text-white">
+                <p className="rounded-lg border border-white/20 bg-[#145BD2] p-3.5 text-sm leading-relaxed text-white">
                   Số điện thoại chính thức đang được Ban Chủ nhiệm CLB xác nhận và
                   sẽ cập nhật tại mục{" "}
-                  <Link href="/lien-he" className="font-bold text-[#facc15] underline">
+                  <Link href="/lien-he" className="font-bold text-[#FFFF00] underline">
                     Liên hệ
                   </Link>
                   .
@@ -106,7 +106,7 @@ export default function Footer() {
               </p>
 
               <div className="flex items-start gap-2 pt-1 text-sm text-slate-200">
-                <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#facc15]" aria-hidden="true" />
+                <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#FFFF00]" aria-hidden="true" />
                 <span>
                   Trang web chỉ cung cấp thông tin công khai, không thu thập hay
                   lưu trữ dữ liệu cá nhân.

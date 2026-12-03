@@ -7,7 +7,7 @@ export default function SampleNoticeBanner() {
   return (
     <div
       role="note"
-      className="border-b border-[#eab308]/50 bg-[#fefce8] px-4 py-2.5 text-sm text-[#713f12]"
+      className="border-b border-[#FFFF00]/50 bg-[#fefce8] px-4 py-2.5 text-sm text-[#713f12]"
     >
       <div className="mx-auto flex max-w-6xl items-center justify-center gap-2.5 text-center">
         <Info className="h-4 w-4 shrink-0 text-[#a16207]" aria-hidden="true" />

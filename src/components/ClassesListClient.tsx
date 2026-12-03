@@ -36,7 +36,7 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
     <div>
       {/* Bộ lọc trạng thái kèm số lượng (đạt chuẩn kích thước chạm >= 44px) */}
       <div className="mb-8 flex flex-wrap items-center gap-3">
-        <span className="mr-1 text-base font-bold text-[#07224d]">
+        <span className="mr-1 text-base font-bold text-[#145BD2]">
           Lọc theo trạng thái:
         </span>
         {statusFilters.map((status) => {
@@ -48,10 +48,10 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
               type="button"
               onClick={() => setSelectedStatus(status)}
               aria-pressed={active}
-              className={`inline-flex min-h-[44px] items-center gap-2 rounded-full border px-4 py-2 text-base font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0c3d8a] focus-visible:ring-offset-2 ${
+              className={`inline-flex min-h-[44px] items-center gap-2 rounded-full border px-4 py-2 text-base font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#145BD2] focus-visible:ring-offset-2 ${
                 active
-                  ? "border-[#0c3d8a] bg-[#0c3d8a] text-white shadow-sm"
-                  : "border-[#cbd5e1] bg-white text-[#0f172a] hover:border-[#0c3d8a] hover:text-[#0c3d8a]"
+                  ? "border-[#145BD2] bg-[#145BD2] text-white shadow-sm"
+                  : "border-[#cbd5e1] bg-white text-[#0f172a] hover:border-[#145BD2] hover:text-[#145BD2]"
               }`}
             >
               <span>{status}</span>
@@ -90,12 +90,12 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
                 className={`group flex flex-col justify-between rounded-xl border border-t-4 p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lg sm:p-7 ${accentClass} ${
                   isSuspended
                     ? "border-red-200 bg-red-50/40"
-                    : "border-[#e2e8f0] bg-white hover:border-[#0c3d8a]/40"
+                    : "border-[#e2e8f0] bg-white hover:border-[#145BD2]/40"
                 }`}
               >
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="inline-flex items-center gap-1.5 rounded-md bg-[#0c3d8a] px-3 py-1 text-sm font-bold text-white">
+                    <span className="inline-flex items-center gap-1.5 rounded-md bg-[#145BD2] px-3 py-1 text-sm font-bold text-white">
                       <Users className="h-4 w-4" aria-hidden="true" />
                       {cls.targetGroup} ({cls.ageRange})
                     </span>
@@ -105,15 +105,15 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
                         cls.status === "Đang chiêu sinh"
                           ? "bg-emerald-100 text-emerald-900"
                           : cls.status === "Sắp khai giảng"
-                          ? "bg-amber-100 text-amber-900"
-                          : "bg-red-100 text-red-900"
+                          ? "bg-[#FFFF00] text-[#0f172a]"
+                          : "bg-[#FF3B30] text-white"
                       }`}
                     >
                       {cls.status}
                     </span>
                   </div>
 
-                  <h2 className="mt-4 font-display text-2xl font-bold text-[#07224d]">
+                  <h2 className="mt-4 font-display text-2xl font-bold text-[#145BD2]">
                     {cls.name}
                   </h2>
                   {cls.isSample && (
@@ -129,21 +129,21 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
                   {/* Lịch tập & Địa điểm */}
                   <div className="mt-5 space-y-2.5 rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-4 text-base text-[#334155]">
                     <div className="flex items-start gap-2.5">
-                      <Calendar className="mt-1 h-4 w-4 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
+                      <Calendar className="mt-1 h-4 w-4 shrink-0 text-[#145BD2]" aria-hidden="true" />
                       <span>
                         <strong className="text-[#0f172a]">Lịch học:</strong>{" "}
                         {cls.scheduleSummary}
                       </span>
                     </div>
                     <div className="flex items-start gap-2.5">
-                      <Clock className="mt-1 h-4 w-4 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
+                      <Clock className="mt-1 h-4 w-4 shrink-0 text-[#145BD2]" aria-hidden="true" />
                       <span>
                         <strong className="text-[#0f172a]">Khung giờ:</strong>{" "}
                         {cls.timeSlot}
                       </span>
                     </div>
                     <div className="flex items-start gap-2.5">
-                      <MapPin className="mt-1 h-4 w-4 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
+                      <MapPin className="mt-1 h-4 w-4 shrink-0 text-[#145BD2]" aria-hidden="true" />
                       <span>
                         <strong className="text-[#0f172a]">Địa điểm:</strong>{" "}
                         {cls.location}
@@ -153,7 +153,7 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
 
                   {/* Nội dung rèn luyện */}
                   <div className="mt-5">
-                    <h3 className="font-display text-base font-bold text-[#07224d]">
+                    <h3 className="font-display text-base font-bold text-[#145BD2]">
                       Nội dung rèn luyện chính
                     </h3>
                     <ul className="mt-2.5 list-disc space-y-1.5 pl-5 text-base text-[#334155]">
@@ -178,9 +178,9 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
                   ) : clubConfig.officialPhone ? (
                     <a
                       href={`tel:${clubConfig.officialPhone.replace(/\s+/g, "")}`}
-                      className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#0c3d8a] px-5 py-2.5 text-base font-bold text-white transition hover:bg-[#07224d]"
+                      className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#145BD2] px-5 py-2.5 text-base font-bold text-white transition hover:bg-[#145BD2]"
                     >
-                      <Phone className="h-4 w-4 text-[#facc15]" aria-hidden="true" />
+                      <Phone className="h-4 w-4 text-[#FFFF00]" aria-hidden="true" />
                       <span>
                         Gọi hỏi lớp học:{" "}
                         {clubConfig.officialPhoneDisplay ?? clubConfig.officialPhone}
@@ -189,7 +189,7 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
                   ) : (
                     <Link
                       href="/lien-he"
-                      className="inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-[#0c3d8a] hover:underline"
+                      className="inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-[#145BD2] hover:underline"
                     >
                       <Phone className="h-4 w-4" aria-hidden="true" />
                       <span>Xem hướng dẫn liên hệ đăng ký lớp học →</span>

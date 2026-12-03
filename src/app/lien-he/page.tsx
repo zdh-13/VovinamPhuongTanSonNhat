@@ -22,7 +22,7 @@ export default function ContactPage() {
 
       <div className="mx-auto max-w-5xl space-y-10 px-4 py-12 sm:px-6 lg:px-8">
         <section aria-labelledby="phone-contact-heading">
-          <h2 id="phone-contact-heading" className="mb-4 font-display text-2xl font-extrabold text-[#07224d]">
+          <h2 id="phone-contact-heading" className="mb-4 font-display text-2xl font-extrabold text-[#145BD2]">
             Liên hệ trực tiếp qua điện thoại
           </h2>
           <PhoneContactCard />
@@ -30,10 +30,10 @@ export default function ContactPage() {
 
         <section className="grid gap-6 md:grid-cols-2">
           <div className="rounded-xl border border-[#e2e8f0] bg-white p-7 shadow-sm">
-            <div className="inline-flex rounded-lg bg-[#eff6ff] p-3 text-[#0c3d8a]">
+            <div className="inline-flex rounded-lg bg-[#eff6ff] p-3 text-[#145BD2]">
               <PhoneCall className="h-6 w-6" aria-hidden="true" />
             </div>
-            <h2 className="mt-4 font-display text-xl font-bold text-[#07224d]">
+            <h2 className="mt-4 font-display text-xl font-bold text-[#145BD2]">
               Hướng dẫn trao đổi khi gọi điện
             </h2>
             <p className="mt-2.5 text-base leading-relaxed text-[#334155]">
@@ -43,21 +43,21 @@ export default function ContactPage() {
             </p>
             <ul className="mt-4 space-y-3 text-base text-[#0f172a]">
               <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
+                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#145BD2]" aria-hidden="true" />
                 <span>Độ tuổi của người đăng ký tập luyện (từ 6–35 tuổi).</span>
               </li>
               <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
+                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#145BD2]" aria-hidden="true" />
                 <span>
                   Lớp học quan tâm (xem trước tại trang{" "}
-                  <Link href="/lop-hoc" className="font-bold text-[#0c3d8a] underline">
+                  <Link href="/lop-hoc" className="font-bold text-[#145BD2] underline">
                     Lớp học & Lịch tập
                   </Link>
                   ).
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
+                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#145BD2]" aria-hidden="true" />
                 <span>
                   Khung thời gian thuận tiện trong tuần và kinh nghiệm tập võ
                   trước đây (nếu có).
@@ -71,7 +71,7 @@ export default function ContactPage() {
               <div className="inline-flex rounded-lg bg-[#fefce8] p-3 text-[#a16207]">
                 <MapPin className="h-6 w-6" aria-hidden="true" />
               </div>
-              <h2 className="mt-4 font-display text-xl font-bold text-[#07224d]">
+              <h2 className="mt-4 font-display text-xl font-bold text-[#145BD2]">
                 Địa điểm sinh hoạt
               </h2>
               <p className="mt-2.5 text-base leading-relaxed text-[#334155]">
@@ -81,10 +81,10 @@ export default function ContactPage() {
             </div>
 
             <div className="rounded-xl border border-[#e2e8f0] bg-white p-7 shadow-sm">
-              <div className="inline-flex rounded-lg bg-[#eff6ff] p-3 text-[#0c3d8a]">
+              <div className="inline-flex rounded-lg bg-[#eff6ff] p-3 text-[#145BD2]">
                 <ShieldCheck className="h-6 w-6" aria-hidden="true" />
               </div>
-              <h2 className="mt-4 font-display text-xl font-bold text-[#07224d]">
+              <h2 className="mt-4 font-display text-xl font-bold text-[#145BD2]">
                 Cam kết bảo mật & Quyền riêng tư
               </h2>
               <p className="mt-2.5 text-base leading-relaxed text-[#334155]">

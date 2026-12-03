@@ -42,7 +42,7 @@ export default function HeroInteractiveSection({
       ref={sectionRef}
       onPointerMove={handlePointerMove}
       onPointerLeave={handlePointerLeave}
-      className="bg-martial-grid relative overflow-hidden border-b-4 border-[#eab308] bg-[#07224d] text-white"
+      className="bg-martial-grid relative overflow-hidden border-b-4 border-[#FFFF00] bg-[#145BD2] text-white"
     >
       <div
         ref={auraRef}

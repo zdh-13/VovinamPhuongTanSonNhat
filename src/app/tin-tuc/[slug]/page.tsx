@@ -48,7 +48,7 @@ export default async function NewsDetailPage({ params }: ArticlePageProps) {
     <article className="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
       <Link
         href="/tin-tuc"
-        className="inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-[#0c3d8a] hover:underline"
+        className="inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-[#145BD2] hover:underline"
       >
         <ArrowLeft className="h-4 w-4" aria-hidden="true" />
         <span>Quay lại danh sách tin tức</span>
@@ -56,7 +56,7 @@ export default async function NewsDetailPage({ params }: ArticlePageProps) {
 
       <header className="mt-6 border-b border-[#e2e8f0] pb-6">
         <div className="flex flex-wrap items-center gap-3 text-sm text-[#475569]">
-          <span className="inline-flex items-center gap-1.5 rounded bg-[#eff6ff] px-3 py-1 font-semibold text-[#0c3d8a]">
+          <span className="inline-flex items-center gap-1.5 rounded bg-[#eff6ff] px-3 py-1 font-semibold text-[#145BD2]">
             <Tag className="h-4 w-4" aria-hidden="true" />
             {article.category}
           </span>
@@ -71,7 +71,7 @@ export default async function NewsDetailPage({ params }: ArticlePageProps) {
           )}
         </div>
 
-        <h1 className="mt-4 font-display text-3xl font-extrabold leading-snug text-[#07224d] sm:text-4xl">
+        <h1 className="mt-4 font-display text-3xl font-extrabold leading-snug text-[#145BD2] sm:text-4xl">
           {article.title}
         </h1>
         <p className="mt-4 text-lg leading-relaxed text-[#475569]">
@@ -97,7 +97,7 @@ export default async function NewsDetailPage({ params }: ArticlePageProps) {
 
       {article.gallery && article.gallery.length > 0 && (
         <section className="mt-10 border-t border-[#e2e8f0] pt-8">
-          <h2 className="font-display text-2xl font-bold text-[#07224d]">
+          <h2 className="font-display text-2xl font-bold text-[#145BD2]">
             Hình ảnh ghi nhận tại sự kiện
           </h2>
           <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -125,7 +125,7 @@ export default async function NewsDetailPage({ params }: ArticlePageProps) {
 
       {relatedArticles.length > 0 && (
         <section className="mt-12 border-t border-[#e2e8f0] pt-8">
-          <h2 className="font-display text-2xl font-bold text-[#07224d]">
+          <h2 className="font-display text-2xl font-bold text-[#145BD2]">
             Bài viết khác
           </h2>
           <div className="mt-5 grid gap-5 sm:grid-cols-2">
@@ -133,12 +133,12 @@ export default async function NewsDetailPage({ params }: ArticlePageProps) {
               <Link
                 key={rel.slug}
                 href={`/tin-tuc/${rel.slug}`}
-                className="rounded-xl border border-[#e2e8f0] bg-white p-5 transition hover:border-[#0c3d8a]"
+                className="rounded-xl border border-[#e2e8f0] bg-white p-5 transition hover:border-[#145BD2]"
               >
-                <span className="text-sm font-semibold text-[#0c3d8a]">
+                <span className="text-sm font-semibold text-[#145BD2]">
                   {rel.category}
                 </span>
-                <h3 className="mt-1.5 font-display text-lg font-bold text-[#07224d]">
+                <h3 className="mt-1.5 font-display text-lg font-bold text-[#145BD2]">
                   {rel.title}
                 </h3>
                 <p className="mt-1.5 text-sm text-[#475569]">{rel.publishedAt}</p>

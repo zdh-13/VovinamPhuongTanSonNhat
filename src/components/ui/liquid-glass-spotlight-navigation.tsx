@@ -94,7 +94,7 @@ const styles = `
   --lgs-ink: var(--lgs-light);
   --lgs-accent: var(--lgs-light);
   --lgs-beam: var(--lgs-light);
-  --lgs-tint: #051a3b;
+  --lgs-tint: #0e439e;
   --lgs-alert: var(--color-destructive, #e5484d);
   --lgs-frost: max(var(--lgs-blur), 14px);
   --lgs-fill: max(var(--lgs-opacity), .84);

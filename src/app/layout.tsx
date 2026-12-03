@@ -23,7 +23,7 @@ export default function RootLayout({
       <body className="flex min-h-full flex-col bg-[#f7f8fa] font-sans text-[#0f172a]">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-[#facc15] focus:px-4 focus:py-2.5 focus:text-base focus:font-bold focus:text-[#07224d] focus:shadow-lg"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-[#FFFF00] focus:px-4 focus:py-2.5 focus:text-base focus:font-bold focus:text-[#145BD2] focus:shadow-lg"
         >
           Chuyển đến nội dung chính
         </a>

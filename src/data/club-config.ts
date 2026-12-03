@@ -61,7 +61,7 @@ export interface BeltRankInfo {
 export const vovinamBeltSystem: BeltRankInfo[] = [
   {
     name: "Lam đai (Đai xanh)",
-    colorHex: "#0A4DA2",
+    colorHex: "#145BD2",
     textHex: "#FFFFFF",
     meaning:
       "Tượng trưng cho màu xanh hy vọng của biển cả và bầu trời, biểu thị người môn sinh bắt đầu bước vào con đường rèn luyện Võ đạo.",
@@ -69,7 +69,7 @@ export const vovinamBeltSystem: BeltRankInfo[] = [
   },
   {
     name: "Hoàng đai (Đai vàng)",
-    colorHex: "#D4A017",
+    colorHex: "#FFFF00",
     textHex: "#181B20",
     meaning:
       "Tượng trưng cho màu da Việt và tinh hoa Võ đạo đã thấm sâu vào tâm thân, bước vào hàng ngũ Huấn luyện viên.",
@@ -77,7 +77,7 @@ export const vovinamBeltSystem: BeltRankInfo[] = [
   },
   {
     name: "Hồng đai (Đai đỏ)",
-    colorHex: "#B91C1C",
+    colorHex: "#EF4444",
     textHex: "#FFFFFF",
     meaning:
       "Tượng trưng cho nhiệt huyết, máu đỏ và tâm huyết cống hiến trọn đời cho sự nghiệp phát triển môn phái.",

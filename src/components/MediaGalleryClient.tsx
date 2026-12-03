@@ -56,7 +56,7 @@ export default function MediaGalleryClient({ items }: MediaGalleryClientProps) {
     <div>
       {/* Bộ lọc album */}
       <div className="mb-8 flex flex-wrap items-center gap-3">
-        <span className="mr-1 text-base font-bold text-[#07224d]">Album:</span>
+        <span className="mr-1 text-base font-bold text-[#145BD2]">Album:</span>
         {albums.map((album) => {
           const active = selectedAlbum === album;
           return (
@@ -68,10 +68,10 @@ export default function MediaGalleryClient({ items }: MediaGalleryClientProps) {
                 setActiveIndex(null);
               }}
               aria-pressed={active}
-              className={`inline-flex min-h-[44px] items-center gap-2 rounded-full border px-4 py-2 text-base font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0c3d8a] focus-visible:ring-offset-2 ${
+              className={`inline-flex min-h-[44px] items-center gap-2 rounded-full border px-4 py-2 text-base font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#145BD2] focus-visible:ring-offset-2 ${
                 active
-                  ? "border-[#0c3d8a] bg-[#0c3d8a] text-white shadow-sm"
-                  : "border-[#cbd5e1] bg-white text-[#0f172a] hover:border-[#0c3d8a] hover:text-[#0c3d8a]"
+                  ? "border-[#145BD2] bg-[#145BD2] text-white shadow-sm"
+                  : "border-[#cbd5e1] bg-white text-[#0f172a] hover:border-[#145BD2] hover:text-[#145BD2]"
               }`}
             >
               <span>{album}</span>
@@ -103,7 +103,7 @@ export default function MediaGalleryClient({ items }: MediaGalleryClientProps) {
               <button
                 type="button"
                 onClick={() => setActiveIndex(idx)}
-                className="relative block w-full overflow-hidden border-b border-[#e2e8f0] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0c3d8a]"
+                className="relative block w-full overflow-hidden border-b border-[#e2e8f0] text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#145BD2]"
                 aria-label={`Phóng to hình ảnh: ${item.title}`}
               >
                 <SafeImage
@@ -113,7 +113,7 @@ export default function MediaGalleryClient({ items }: MediaGalleryClientProps) {
                   height={400}
                   className="h-52 w-full object-cover transition duration-300 group-hover:scale-105"
                 />
-                <span className="absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-md bg-[#07224d]/90 px-3 py-1 text-sm font-bold text-white">
+                <span className="absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-md bg-[#145BD2]/90 px-3 py-1 text-sm font-bold text-white">
                   <ZoomIn className="h-4 w-4" aria-hidden="true" />
                   <span>Xem lớn</span>
                 </span>
@@ -121,7 +121,7 @@ export default function MediaGalleryClient({ items }: MediaGalleryClientProps) {
 
               <div className="p-5">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="rounded bg-[#eff6ff] px-2.5 py-0.5 text-sm font-semibold text-[#0c3d8a]">
+                  <span className="rounded bg-[#eff6ff] px-2.5 py-0.5 text-sm font-semibold text-[#145BD2]">
                     {item.album}
                   </span>
                   {item.isSample && (
@@ -130,7 +130,7 @@ export default function MediaGalleryClient({ items }: MediaGalleryClientProps) {
                     </span>
                   )}
                 </div>
-                <h2 className="mt-2.5 font-display text-lg font-bold text-[#07224d]">
+                <h2 className="mt-2.5 font-display text-lg font-bold text-[#145BD2]">
                   {item.title}
                 </h2>
                 <p className="mt-1.5 text-base leading-relaxed text-[#334155]">
@@ -159,7 +159,7 @@ export default function MediaGalleryClient({ items }: MediaGalleryClientProps) {
               type="button"
               onClick={() => setActiveIndex(null)}
               aria-label="Đóng hộp xem ảnh"
-              className="absolute top-3 right-3 z-10 inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full bg-[#07224d] text-white shadow transition hover:bg-[#0c3d8a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15]"
+              className="absolute top-3 right-3 z-10 inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full bg-[#145BD2] text-white shadow transition hover:bg-[#145BD2] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFF00]"
             >
               <X className="h-5 w-5" aria-hidden="true" />
             </button>
@@ -174,7 +174,7 @@ export default function MediaGalleryClient({ items }: MediaGalleryClientProps) {
                     )
                   }
                   aria-label="Ảnh trước"
-                  className="absolute top-1/2 left-3 z-10 inline-flex min-h-[44px] min-w-[44px] -translate-y-1/2 items-center justify-center rounded-full bg-[#07224d]/90 text-white transition hover:bg-[#07224d] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15]"
+                  className="absolute top-1/2 left-3 z-10 inline-flex min-h-[44px] min-w-[44px] -translate-y-1/2 items-center justify-center rounded-full bg-[#145BD2]/90 text-white transition hover:bg-[#145BD2] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFF00]"
                 >
                   <ChevronLeft className="h-5 w-5" aria-hidden="true" />
                 </button>
@@ -184,7 +184,7 @@ export default function MediaGalleryClient({ items }: MediaGalleryClientProps) {
                     setActiveIndex((activeIndex + 1) % filtered.length)
                   }
                   aria-label="Ảnh tiếp theo"
-                  className="absolute top-1/2 right-3 z-10 inline-flex min-h-[44px] min-w-[44px] -translate-y-1/2 items-center justify-center rounded-full bg-[#07224d]/90 text-white transition hover:bg-[#07224d] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15]"
+                  className="absolute top-1/2 right-3 z-10 inline-flex min-h-[44px] min-w-[44px] -translate-y-1/2 items-center justify-center rounded-full bg-[#145BD2]/90 text-white transition hover:bg-[#145BD2] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFF00]"
                 >
                   <ChevronRight className="h-5 w-5" aria-hidden="true" />
                 </button>
@@ -201,14 +201,14 @@ export default function MediaGalleryClient({ items }: MediaGalleryClientProps) {
 
             <div className="border-t border-[#e2e8f0] p-5">
               <div className="flex items-center justify-between text-sm">
-                <span className="font-semibold text-[#0c3d8a]">
+                <span className="font-semibold text-[#145BD2]">
                   {activeItem.album}
                 </span>
                 <span className="text-[#475569]">
                   {activeIndex + 1} / {filtered.length}
                 </span>
               </div>
-              <h3 className="mt-1 font-display text-xl font-bold text-[#07224d]">
+              <h3 className="mt-1 font-display text-xl font-bold text-[#145BD2]">
                 {activeItem.title}
               </h3>
               <p className="mt-1.5 text-base text-[#334155]">

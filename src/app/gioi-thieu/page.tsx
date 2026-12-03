@@ -24,7 +24,7 @@ export default function AboutPage() {
         {/* 1. Giới thiệu CLB */}
         <section className="grid items-center gap-8 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <h2 className="font-display text-3xl font-extrabold text-[#07224d] sm:text-4xl">
+            <h2 className="font-display text-3xl font-extrabold text-[#145BD2] sm:text-4xl">
               {clubConfig.name}
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-[#334155]">
@@ -41,21 +41,21 @@ export default function AboutPage() {
 
             <ul className="mt-6 space-y-3 text-base text-[#0f172a]">
               <li className="flex items-start gap-3">
-                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
+                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#145BD2]" aria-hidden="true" />
                 <span>
                   Thông tin lớp học, lịch tập và hướng dẫn liên hệ được công khai
                   minh bạch, không yêu cầu tạo tài khoản.
                 </span>
               </li>
               <li className="flex items-start gap-3">
-                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
+                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#145BD2]" aria-hidden="true" />
                 <span>
                   Phân chia lớp theo nhóm tuổi và thể trạng để đảm bảo an toàn và
                   hiệu quả tiếp thu.
                 </span>
               </li>
               <li className="flex items-start gap-3">
-                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
+                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#145BD2]" aria-hidden="true" />
                 <span>
                   Tôn trọng tuyệt đối quyền riêng tư của phụ huynh và học viên.
                 </span>
@@ -72,7 +72,7 @@ export default function AboutPage() {
                 height={180}
                 className="mx-auto h-44 w-44"
               />
-              <p className="mt-4 font-display text-xl font-bold text-[#07224d]">
+              <p className="mt-4 font-display text-xl font-bold text-[#145BD2]">
                 {clubConfig.name}
               </p>
               <p className="mt-1.5 text-base font-medium text-[#a16207]">
@@ -84,7 +84,7 @@ export default function AboutPage() {
 
         {/* 2. Lịch sử & Tinh thần Vovinam */}
         <section className="rounded-xl border border-[#e2e8f0] bg-white p-7 sm:p-9">
-          <h2 className="font-display text-2xl font-extrabold text-[#07224d] sm:text-3xl">
+          <h2 className="font-display text-2xl font-extrabold text-[#145BD2] sm:text-3xl">
             Lịch sử môn phái Vovinam – Việt Võ Đạo (Từ năm 1938)
           </h2>
           <div className="mt-5 space-y-4 text-lg leading-relaxed text-[#334155]">
@@ -112,7 +112,7 @@ export default function AboutPage() {
         {/* 3. Hệ thống đẳng cấp đai */}
         <section>
           <div className="mb-6">
-            <h2 className="font-display text-2xl font-extrabold text-[#07224d] sm:text-3xl">
+            <h2 className="font-display text-2xl font-extrabold text-[#145BD2] sm:text-3xl">
               Hệ thống đẳng cấp đai trong Vovinam
             </h2>
             <p className="mt-2 text-base text-[#475569]">
@@ -127,7 +127,7 @@ export default function AboutPage() {
                 className="rounded-xl border border-[#e2e8f0] bg-white p-6 shadow-sm"
               >
                 <div className="flex items-center justify-between gap-3">
-                  <h3 className="font-display text-xl font-bold text-[#07224d]">
+                  <h3 className="font-display text-xl font-bold text-[#145BD2]">
                     {belt.name}
                   </h3>
                   <span
@@ -141,7 +141,7 @@ export default function AboutPage() {
                     aria-hidden="true"
                   />
                 </div>
-                <p className="mt-2.5 text-sm font-bold text-[#0c3d8a]">
+                <p className="mt-2.5 text-sm font-bold text-[#145BD2]">
                   Các cấp bậc: {belt.levels}
                 </p>
                 <p className="mt-2.5 text-base leading-relaxed text-[#334155]">
@@ -154,14 +154,14 @@ export default function AboutPage() {
           <div className="mt-8 flex flex-wrap gap-4">
             <Link
               href="/huan-luyen-vien"
-              className="inline-flex min-h-[48px] items-center gap-2 rounded-lg bg-[#0c3d8a] px-6 py-3 text-base font-bold text-white transition hover:bg-[#07224d]"
+              className="inline-flex min-h-[48px] items-center gap-2 rounded-lg bg-[#145BD2] px-6 py-3 text-base font-bold text-white transition hover:bg-[#145BD2]"
             >
               <span>Xem đội ngũ Huấn luyện viên</span>
               <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </Link>
             <Link
               href="/lop-hoc"
-              className="inline-flex min-h-[48px] items-center gap-2 rounded-lg border-2 border-[#0c3d8a] bg-white px-6 py-3 text-base font-bold text-[#0c3d8a] transition hover:bg-[#eff6ff]"
+              className="inline-flex min-h-[48px] items-center gap-2 rounded-lg border-2 border-[#145BD2] bg-white px-6 py-3 text-base font-bold text-[#145BD2] transition hover:bg-[#eff6ff]"
             >
               <span>Xem các lớp học hiện có</span>
             </Link>

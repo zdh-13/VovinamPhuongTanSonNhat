@@ -22,7 +22,7 @@ export default function ClassesPage() {
       />
 
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
-        <div className="mb-8 flex items-start gap-3 rounded-xl border border-[#eab308]/50 bg-[#fefce8] p-5 text-base text-[#713f12]">
+        <div className="mb-8 flex items-start gap-3 rounded-xl border border-[#FFFF00]/50 bg-[#fefce8] p-5 text-base text-[#713f12]">
           <CalendarClock className="mt-0.5 h-5 w-5 shrink-0 text-[#a16207]" aria-hidden="true" />
           <p>{clubConfig.scheduleNotice}</p>
         </div>

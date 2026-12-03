@@ -25,9 +25,9 @@ interface CellState {
  */
 export function GridPulse({
   cellSize = 38,
-  lineColor = "rgba(12, 61, 138, 0.10)",
-  pulseRgb = "12, 61, 138",
-  accentRgb = "202, 138, 4",
+  lineColor = "rgba(20, 91, 210, 0.12)",
+  pulseRgb = "20, 91, 210",
+  accentRgb = "255, 230, 0",
   className = "",
 }: GridPulseProps) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);

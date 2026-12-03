@@ -32,15 +32,15 @@ export default function PhoneContactCard({
       <div
         className={`rounded-xl border p-6 sm:p-7 ${
           variant === "dark"
-            ? "border-[#facc15]/60 bg-[#0c3d8a] text-white"
-            : "border-[#eab308]/60 bg-[#fefce8] text-[#0f172a]"
+            ? "border-[#FFFF00]/60 bg-[#145BD2] text-white"
+            : "border-[#FFFF00]/60 bg-[#fefce8] text-[#0f172a]"
         }`}
       >
         <div className="flex items-start gap-4">
           <div
             className={`rounded-full p-3 ${
               variant === "dark"
-                ? "bg-[#07224d] text-[#facc15]"
+                ? "bg-[#145BD2] text-[#FFFF00]"
                 : "bg-[#fef08a] text-[#854d0e]"
             }`}
           >
@@ -49,7 +49,7 @@ export default function PhoneContactCard({
           <div>
             <h3
               className={`font-display text-xl font-bold ${
-                variant === "dark" ? "text-[#facc15]" : "text-[#07224d]"
+                variant === "dark" ? "text-[#FFFF00]" : "text-[#145BD2]"
               }`}
             >
               Số điện thoại liên hệ đang chờ xác nhận
@@ -82,13 +82,13 @@ export default function PhoneContactCard({
     <div
       className={`rounded-xl border p-6 sm:p-7 ${
         variant === "dark"
-          ? "border-[#facc15] bg-[#0c3d8a] text-white"
-          : "border-[#0c3d8a]/25 bg-white text-[#0f172a] shadow-sm"
+          ? "border-[#FFFF00] bg-[#145BD2] text-white"
+          : "border-[#145BD2]/25 bg-white text-[#0f172a] shadow-sm"
       }`}
     >
       <p
         className={`text-base font-bold ${
-          variant === "dark" ? "text-[#facc15]" : "text-[#0c3d8a]"
+          variant === "dark" ? "text-[#FFFF00]" : "text-[#145BD2]"
         }`}
       >
         Đường dây nóng tư vấn & đăng ký tập luyện
@@ -96,7 +96,7 @@ export default function PhoneContactCard({
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <a
           href={`tel:${phone.replace(/\s+/g, "")}`}
-          className="inline-flex min-h-[48px] items-center gap-2.5 rounded-lg bg-[#facc15] px-6 py-3 text-lg font-bold text-[#07224d] shadow transition hover:bg-[#fde047] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0c3d8a]"
+          className="inline-flex min-h-[48px] items-center gap-2.5 rounded-lg bg-[#FFFF00] px-6 py-3 text-lg font-bold text-[#145BD2] shadow transition hover:bg-[#ffff66] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#145BD2]"
         >
           <Phone className="h-5 w-5" aria-hidden="true" />
           <span>Gọi ngay: {displayPhone}</span>
