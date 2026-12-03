@@ -87,10 +87,10 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
             return (
               <article
                 key={cls.id}
-                className={`flex flex-col justify-between rounded-xl border border-t-4 p-6 shadow-sm sm:p-7 ${accentClass} ${
+                className={`group flex flex-col justify-between rounded-xl border border-t-4 p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lg sm:p-7 ${accentClass} ${
                   isSuspended
                     ? "border-red-200 bg-red-50/40"
-                    : "border-[#e2e8f0] bg-white"
+                    : "border-[#e2e8f0] bg-white hover:border-[#0c3d8a]/40"
                 }`}
               >
                 <div>
