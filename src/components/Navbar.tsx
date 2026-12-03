@@ -4,7 +4,6 @@ import { useState, type CSSProperties, type MouseEvent } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import {
-  BookOpen,
   Calendar,
   Home,
   Images,
@@ -121,9 +120,9 @@ export default function Navbar() {
           />
         </div>
 
-        {/* Nút hành động bên phải */}
-        <div className="hidden shrink-0 items-center xl:flex">
-          {clubConfig.officialPhone ? (
+        {/* Nút gọi nhanh chỉ hiển thị khi đã có số điện thoại chính thức */}
+        {clubConfig.officialPhone && (
+          <div className="hidden shrink-0 items-center xl:flex">
             <a
               href={`tel:${clubConfig.officialPhone.replace(/\s+/g, "")}`}
               className="inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-xl bg-[#facc15] px-4 py-2 text-[14px] font-bold text-[#07224d] shadow transition hover:bg-[#fde047] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
@@ -133,16 +132,8 @@ export default function Navbar() {
                 {clubConfig.officialPhoneDisplay ?? clubConfig.officialPhone}
               </span>
             </a>
-          ) : (
-            <Link
-              href="/lien-he"
-              className="inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-xl border border-[#facc15]/80 bg-[#0c3d8a] px-4 py-2 text-[14px] font-bold text-[#facc15] transition hover:bg-[#114ba6] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15]"
-            >
-              <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" />
-              <span className="whitespace-nowrap">Đăng ký học</span>
-            </Link>
-          )}
-        </div>
+          </div>
+        )}
 
         {/* Nút mở menu di động */}
         <button

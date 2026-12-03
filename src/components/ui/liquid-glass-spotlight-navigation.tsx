@@ -221,10 +221,10 @@ const styles = `
   flex: none;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 6px;
   block-size: 40px;
   min-inline-size: 44px;
-  padding-inline: 14px;
+  padding-inline: 12px;
   border-radius: 16px;
   color: color-mix(in srgb, var(--lgs-ink) calc(72% + var(--lgs-lit, 0) * 28%), transparent);
   font-size: .875rem;
