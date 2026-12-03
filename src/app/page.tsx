@@ -16,6 +16,11 @@ import { martialClasses } from "@/data/classes";
 import { newsArticles } from "@/data/news";
 import PhoneContactCard from "@/components/PhoneContactCard";
 import SafeImage from "@/components/SafeImage";
+import { GridPulse } from "@/components/ui/grid-pulse";
+
+/** Vầng sáng nền quanh chữ để các ô lưới sáng không làm rối nét chữ */
+const guard =
+  "[text-shadow:0_0_6px_var(--color-background),0_0_14px_var(--color-background),0_0_30px_var(--color-background),0_0_52px_var(--color-background)]";
 
 export default function HomePage() {
   const featuredClasses = martialClasses.slice(0, 3);
@@ -23,19 +28,30 @@ export default function HomePage() {
 
   return (
     <div>
-      {/* 1. Hero — Một màn hình đầu tiên, ảnh thật của CLB, nền phẳng tương phản cao */}
-      <section className="border-b-4 border-[#eab308] bg-[#07224d] text-white">
-        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-12 lg:px-8">
+      {/* 1. Hero — Nền hiệu ứng GridPulse tương tác theo con trỏ chuột */}
+      <section className="relative overflow-hidden border-b-4 border-[#eab308] bg-[#f7f8fa] text-[#0f172a]">
+        <GridPulse />
+        <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
-            <h1 className="animate-hero-rise font-display text-4xl font-extrabold leading-[1.15] tracking-tight text-white sm:text-5xl lg:text-[3.25rem]">
-              {clubConfig.name}
+            <h1
+              className={`animate-hero-rise font-display text-3xl font-extrabold leading-[1.18] tracking-tight text-[#07224d] sm:text-4xl lg:text-[2.85rem] ${guard}`}
+            >
+              Câu lạc bộ Vovinam{" "}
+              <span className="whitespace-nowrap text-[#0c3d8a]">
+                Phường Tân Sơn Nhất
+              </span>
             </h1>
 
-            <p className="animate-hero-rise-delay-1 mt-4 border-l-4 border-[#facc15] pl-4 font-display text-xl font-bold text-[#facc15] sm:text-2xl">
+            <p
+              className={`animate-hero-rise-delay-1 mt-4 border-l-4 border-[#ca8a04] pl-4 font-display text-xl font-bold text-[#a16207] sm:text-2xl ${guard}`}
+            >
               {clubConfig.tagline}
             </p>
 
-            <p className="animate-hero-rise-delay-1 mt-5 max-w-xl text-lg leading-relaxed text-slate-100">
+            <p
+              data-grid-avoid
+              className={`animate-hero-rise-delay-1 mt-5 max-w-xl text-lg leading-relaxed text-[#334155] ${guard}`}
+            >
               Môi trường rèn luyện Vovinam – Việt Võ Đạo dành cho thiếu nhi, học
               sinh, sinh viên và người đi làm (6–35 tuổi) tại Phường Tân Sơn
               Nhất. Tra cứu lớp học, lịch tập và liên hệ trực tiếp qua điện
@@ -45,7 +61,7 @@ export default function HomePage() {
             <div className="animate-hero-rise-delay-2 mt-8 flex flex-wrap gap-4">
               <Link
                 href="/lop-hoc"
-                className="inline-flex min-h-[48px] items-center gap-2.5 rounded-lg bg-[#facc15] px-6 py-3.5 text-base font-bold text-[#07224d] shadow-sm transition hover:-translate-y-0.5 hover:bg-[#fde047] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                className="inline-flex min-h-[48px] items-center gap-2.5 rounded-lg bg-[#0c3d8a] px-6 py-3.5 text-base font-bold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-[#07224d] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0c3d8a] focus-visible:ring-offset-2"
               >
                 <Calendar className="h-5 w-5" aria-hidden="true" />
                 <span>Xem lớp học & Lịch tập</span>
@@ -54,9 +70,9 @@ export default function HomePage() {
               {clubConfig.officialPhone ? (
                 <a
                   href={`tel:${clubConfig.officialPhone.replace(/\s+/g, "")}`}
-                  className="inline-flex min-h-[48px] items-center gap-2.5 rounded-lg border-2 border-[#facc15] bg-[#0c3d8a] px-6 py-3.5 text-base font-bold text-white transition hover:-translate-y-0.5 hover:bg-[#114ba6] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15]"
+                  className="inline-flex min-h-[48px] items-center gap-2.5 rounded-lg border-2 border-[#0c3d8a] bg-white px-6 py-3.5 text-base font-bold text-[#0c3d8a] transition hover:-translate-y-0.5 hover:bg-[#eff6ff] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0c3d8a] focus-visible:ring-offset-2"
                 >
-                  <Phone className="h-5 w-5 text-[#facc15]" aria-hidden="true" />
+                  <Phone className="h-5 w-5" aria-hidden="true" />
                   <span>
                     Gọi tư vấn:{" "}
                     {clubConfig.officialPhoneDisplay ?? clubConfig.officialPhone}
@@ -65,7 +81,7 @@ export default function HomePage() {
               ) : (
                 <Link
                   href="/lien-he"
-                  className="inline-flex min-h-[48px] items-center gap-2.5 rounded-lg border-2 border-white/50 bg-[#0c3d8a] px-6 py-3.5 text-base font-bold text-white transition hover:-translate-y-0.5 hover:border-[#facc15] hover:text-[#facc15] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15]"
+                  className="inline-flex min-h-[48px] items-center gap-2.5 rounded-lg border-2 border-[#0c3d8a] bg-white px-6 py-3.5 text-base font-bold text-[#0c3d8a] transition hover:-translate-y-0.5 hover:bg-[#eff6ff] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0c3d8a] focus-visible:ring-offset-2"
                 >
                   <Phone className="h-5 w-5" aria-hidden="true" />
                   <span>Liên hệ CLB</span>
@@ -75,13 +91,13 @@ export default function HomePage() {
           </div>
 
           <div className="lg:col-span-6">
-            <div className="overflow-hidden rounded-xl border-2 border-[#facc15]/50 bg-[#051a3b] shadow-2xl">
+            <div className="overflow-hidden rounded-xl border-2 border-[#0c3d8a]/25 bg-white p-1.5 shadow-xl">
               <SafeImage
                 src="/images/events/thi-thang-cap-khoa-2-2026/01.jpg"
                 alt="Hoạt động kỳ thi thăng cấp Vovinam tại Phường Tân Sơn Nhất"
                 width={960}
                 height={640}
-                className="aspect-[3/2] w-full object-cover"
+                className="aspect-[3/2] w-full rounded-lg object-cover"
               />
             </div>
           </div>
