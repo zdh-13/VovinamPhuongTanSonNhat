@@ -2,9 +2,9 @@
 
 :root {
   --background: #faf8f4;
-  --foreground: #181b20;
+  --foreground: #14171c;
   --vovinam-blue: #0a3678;
-  --vovinam-navy: #06214a;
+  --vovinam-navy: #041836;
   --vovinam-gold: #c99710;
   --vovinam-gold-light: #e5b82e;
   --vovinam-border: #e2ddd3;
@@ -31,7 +31,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Đảm bảo toàn bộ tiêu đề, nút bấm, biểu mẫu giữ nhất quán phông Times New Roman theo PRD */
+/* Giữ nhất quán phông Times New Roman theo yêu cầu PRD */
 h1,
 h2,
 h3,
@@ -47,4 +47,12 @@ p,
 li,
 span {
   font-family: "Times New Roman", Times, Georgia, serif;
+}
+
+/* Họa tiết nền tinh tế cho khu vực Hero */
+.bg-martial-grid {
+  background-image:
+    linear-gradient(to right, rgba(229, 184, 46, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(229, 184, 46, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
 }
