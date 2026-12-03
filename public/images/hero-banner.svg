@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bgHero" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06214A"/>
+      <stop offset="55%" stop-color="#0A3678"/>
+      <stop offset="100%" stop-color="#124A9E"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="800" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5B82E" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E5B82E" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#E5B82E" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgHero)"/>
+  <!-- Traditional Vietnamese Geometric Lattice -->
+  <g stroke="#E5B82E" stroke-opacity="0.12" stroke-width="1.5">
+    <circle cx="400" cy="225" r="165"/>
+    <circle cx="400" cy="225" r="125"/>
+    <rect x="285" y="110" width="230" height="230" transform="rotate(45 400 225)"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="0" y1="90" x2="800" y2="90"/>
+  </g>
+  <!-- Stylized Bamboo Stalks (Cương Nhu Phối Triển) -->
+  <g stroke="#E5B82E" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round">
+    <line x1="110" y1="450" x2="125" y2="120"/>
+    <line x1="145" y1="450" x2="155" y2="170"/>
+    <line x1="690" y1="450" x2="675" y2="115"/>
+    <line x1="655" y1="450" x2="645" y2="180"/>
+  </g>
+  <g fill="#E5B82E" fill-opacity="0.24">
+    <path d="M125 180 Q165 160 185 178 Q155 198 125 180 Z"/>
+    <path d="M122 250 Q80 230 62 248 Q95 268 122 250 Z"/>
+    <path d="M675 175 Q635 155 615 173 Q645 193 675 175 Z"/>
+    <path d="M678 245 Q720 225 738 243 Q705 263 678 245 Z"/>
+  </g>
+  <!-- Center Martial Harmony Ring -->
+  <circle cx="400" cy="225" r="78" fill="#06214A" stroke="#E5B82E" stroke-width="3"/>
+  <path d="M400 155 A70 70 0 0 1 400 295 A35 35 0 0 1 400 225 A35 35 0 0 0 400 155 Z" fill="#FAF8F4" fill-opacity="0.95"/>
+  <circle cx="400" cy="190" r="9" fill="#06214A"/>
+  <circle cx="400" cy="260" r="9" fill="#FAF8F4"/>
+  <rect x="0" y="442" width="800" height="8" fill="url(#goldLine)"/>
+</svg>

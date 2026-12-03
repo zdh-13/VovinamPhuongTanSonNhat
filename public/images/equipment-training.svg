@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#F6F3EC"/>
+  <!-- Training Kick Pad (Đích đá) -->
+  <rect x="130" y="95" width="130" height="210" rx="24" fill="#0A3678" stroke="#06214A" stroke-width="3"/>
+  <rect x="150" y="115" width="90" height="170" rx="14" stroke="#E5B82E" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <circle cx="195" cy="200" r="24" fill="#E5B82E"/>
+  <!-- Wooden Staff (Côn) & Practice Sword (Kiếm gỗ) -->
+  <g transform="rotate(-24 440 200)">
+    <rect x="315" y="185" width="250" height="14" rx="7" fill="#8B5A2B" stroke="#5C3A1B" stroke-width="2"/>
+    <rect x="335" y="215" width="210" height="12" rx="4" fill="#B6864C" stroke="#5C3A1B" stroke-width="2"/>
+    <rect x="385" y="203" width="10" height="36" rx="3" fill="#C99710"/>
+  </g>
+</svg>
