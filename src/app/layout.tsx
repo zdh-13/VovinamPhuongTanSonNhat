@@ -20,10 +20,18 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="vi" className="h-full antialiased">
-      <body className="flex min-h-full flex-col bg-[#faf8f4] text-[#181b20]">
+      <body className="flex min-h-full flex-col bg-[#faf8f4] text-[#14171c]">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-[#e5b82e] focus:px-4 focus:py-2.5 focus:text-sm focus:font-bold focus:text-[#041836] focus:shadow-lg"
+        >
+          Chuyển đến nội dung chính
+        </a>
         <SampleNoticeBanner />
         <Navbar />
-        <main className="flex-1">{children}</main>
+        <main id="main-content" className="flex-1">
+          {children}
+        </main>
         <Footer />
       </body>
     </html>

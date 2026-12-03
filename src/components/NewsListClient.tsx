@@ -30,9 +30,9 @@ export default function NewsListClient({ articles }: NewsListClientProps) {
 
   return (
     <div>
-      {/* Bộ lọc chuyên mục */}
-      <div className="mb-8 flex flex-wrap items-center gap-2">
-        <span className="mr-2 text-sm font-bold text-[#06214a]">Chuyên mục:</span>
+      {/* Bộ lọc chuyên mục (đạt chuẩn kích thước chạm >= 44px và khoảng cách >= 8px) */}
+      <div className="mb-8 flex flex-wrap items-center gap-3">
+        <span className="mr-1 text-sm font-bold text-[#06214a]">Chuyên mục:</span>
         {categories.map((cat) => {
           const active = selectedCategory === cat;
           return (
@@ -40,7 +40,8 @@ export default function NewsListClient({ articles }: NewsListClientProps) {
               key={cat}
               type="button"
               onClick={() => setSelectedCategory(cat)}
-              className={`rounded-full border px-4 py-1.5 text-sm font-bold transition ${
+              aria-pressed={active}
+              className={`inline-flex min-h-[44px] items-center rounded-full border px-4 py-2 text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a3678] focus-visible:ring-offset-2 ${
                 active
                   ? "border-[#0a3678] bg-[#0a3678] text-white"
                   : "border-[#d4cfc4] bg-white text-[#181b20] hover:border-[#0a3678] hover:text-[#0a3678]"

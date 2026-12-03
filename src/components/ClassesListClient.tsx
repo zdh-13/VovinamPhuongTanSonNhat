@@ -34,8 +34,8 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
 
   return (
     <div>
-      {/* Bộ lọc trạng thái kèm số lượng */}
-      <div className="mb-8 flex flex-wrap items-center gap-2.5">
+      {/* Bộ lọc trạng thái kèm số lượng (đạt chuẩn kích thước chạm >= 44px và khoảng cách >= 8px) */}
+      <div className="mb-8 flex flex-wrap items-center gap-3">
         <span className="mr-1 text-sm font-bold text-[#041836]">
           Lọc theo trạng thái:
         </span>
@@ -47,7 +47,8 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
               key={status}
               type="button"
               onClick={() => setSelectedStatus(status)}
-              className={`inline-flex items-center gap-1.5 rounded-full border px-4 py-1.5 text-sm font-bold transition-all ${
+              aria-pressed={active}
+              className={`inline-flex min-h-[44px] items-center gap-2 rounded-full border px-4 py-2 text-sm font-bold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a3678] focus-visible:ring-offset-2 ${
                 active
                   ? "border-[#0a3678] bg-[#0a3678] text-white shadow-sm"
                   : "border-[#d4cfc4] bg-white text-[#14171c] hover:border-[#0a3678] hover:text-[#0a3678]"
@@ -55,7 +56,7 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
             >
               <span>{status}</span>
               <span
-                className={`rounded-full px-1.5 py-0.5 text-xs ${
+                className={`rounded-full px-2 py-0.5 text-xs ${
                   active
                     ? "bg-white/20 text-white"
                     : "bg-[#faf8f4] text-[#4f5663]"

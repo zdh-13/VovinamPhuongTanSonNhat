@@ -371,7 +371,7 @@ export default function HomePage() {
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </Link>
                   {article.isSample && (
-                    <span className="text-[11px] italic text-[#9a6700]">
+                    <span className="text-xs italic text-[#9a6700]">
                       [Bài viết mẫu]
                     </span>
                   )}

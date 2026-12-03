@@ -60,7 +60,7 @@ export default function InstructorsPage() {
                       {hlv.beltRank}
                     </span>
                     {hlv.isSample && (
-                      <span className="text-[11px] italic text-[#9a6700]">
+                      <span className="text-xs italic text-[#9a6700]">
                         [Hồ sơ mẫu]
                       </span>
                     )}
