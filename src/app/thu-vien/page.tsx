@@ -20,8 +20,8 @@ export default function MediaPage() {
       />
 
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
-        <div className="mb-8 flex items-start gap-3 rounded-lg border border-[#e2ddd3] bg-white p-4 text-sm text-[#4f5663]">
-          <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#0a3678]" aria-hidden="true" />
+        <div className="mb-8 flex items-start gap-3 rounded-xl border border-[#e2e8f0] bg-white p-5 text-base text-[#334155]">
+          <ShieldCheck className="mt-1 h-5 w-5 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
           <p>
             Tuân thủ chính sách bảo mật và quyền riêng tư: thư viện chỉ trưng
             bày hình ảnh biểu tượng, cơ sở vật chất, trang phục và dụng cụ tập

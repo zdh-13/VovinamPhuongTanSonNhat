@@ -22,9 +22,8 @@ export default function ClassesPage() {
       />
 
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
-        {/* Thông báo xác nhận lịch tập theo Edge Case PRD */}
-        <div className="mb-8 flex items-start gap-3 rounded-lg border border-[#c99710]/50 bg-[#fef9e7] p-4 text-sm text-[#6b4c00]">
-          <CalendarClock className="mt-0.5 h-5 w-5 shrink-0 text-[#9a6700]" aria-hidden="true" />
+        <div className="mb-8 flex items-start gap-3 rounded-xl border border-[#eab308]/50 bg-[#fefce8] p-5 text-base text-[#713f12]">
+          <CalendarClock className="mt-0.5 h-5 w-5 shrink-0 text-[#a16207]" aria-hidden="true" />
           <p>{clubConfig.scheduleNotice}</p>
         </div>
 

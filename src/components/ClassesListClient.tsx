@@ -34,9 +34,9 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
 
   return (
     <div>
-      {/* Bộ lọc trạng thái kèm số lượng (đạt chuẩn kích thước chạm >= 44px và khoảng cách >= 8px) */}
+      {/* Bộ lọc trạng thái kèm số lượng (đạt chuẩn kích thước chạm >= 44px) */}
       <div className="mb-8 flex flex-wrap items-center gap-3">
-        <span className="mr-1 text-sm font-bold text-[#041836]">
+        <span className="mr-1 text-base font-bold text-[#07224d]">
           Lọc theo trạng thái:
         </span>
         {statusFilters.map((status) => {
@@ -48,18 +48,18 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
               type="button"
               onClick={() => setSelectedStatus(status)}
               aria-pressed={active}
-              className={`inline-flex min-h-[44px] items-center gap-2 rounded-full border px-4 py-2 text-sm font-bold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a3678] focus-visible:ring-offset-2 ${
+              className={`inline-flex min-h-[44px] items-center gap-2 rounded-full border px-4 py-2 text-base font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0c3d8a] focus-visible:ring-offset-2 ${
                 active
-                  ? "border-[#0a3678] bg-[#0a3678] text-white shadow-sm"
-                  : "border-[#d4cfc4] bg-white text-[#14171c] hover:border-[#0a3678] hover:text-[#0a3678]"
+                  ? "border-[#0c3d8a] bg-[#0c3d8a] text-white shadow-sm"
+                  : "border-[#cbd5e1] bg-white text-[#0f172a] hover:border-[#0c3d8a] hover:text-[#0c3d8a]"
               }`}
             >
               <span>{status}</span>
               <span
-                className={`rounded-full px-2 py-0.5 text-xs ${
+                className={`rounded-full px-2 py-0.5 text-sm ${
                   active
                     ? "bg-white/20 text-white"
-                    : "bg-[#faf8f4] text-[#4f5663]"
+                    : "bg-[#f1f5f9] text-[#475569]"
                 }`}
               >
                 {count}
@@ -70,7 +70,7 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
       </div>
 
       {filteredClasses.length === 0 ? (
-        <div className="rounded-xl border border-[#e2ddd3] bg-white p-10 text-center text-[#4f5663]">
+        <div className="rounded-xl border border-[#e2e8f0] bg-white p-10 text-center text-base text-[#475569]">
           Hiện chưa có lớp học nào thuộc trạng thái “{selectedStatus}”.
         </div>
       ) : (
@@ -81,27 +81,27 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
               cls.status === "Đang chiêu sinh"
                 ? "border-t-emerald-600"
                 : cls.status === "Sắp khai giảng"
-                ? "border-t-[#c99710]"
+                ? "border-t-[#ca8a04]"
                 : "border-t-red-600";
 
             return (
               <article
                 key={cls.id}
-                className={`flex flex-col justify-between rounded-xl border border-t-4 p-6 shadow-sm transition-all duration-300 hover:shadow-md sm:p-7 ${accentClass} ${
+                className={`flex flex-col justify-between rounded-xl border border-t-4 p-6 shadow-sm sm:p-7 ${accentClass} ${
                   isSuspended
-                    ? "border-red-200 bg-red-50/35"
-                    : "border-[#e2ddd3] bg-white"
+                    ? "border-red-200 bg-red-50/40"
+                    : "border-[#e2e8f0] bg-white"
                 }`}
               >
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="inline-flex items-center gap-1.5 rounded-md bg-[#0a3678] px-3 py-1 text-xs font-bold text-white">
-                      <Users className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span className="inline-flex items-center gap-1.5 rounded-md bg-[#0c3d8a] px-3 py-1 text-sm font-bold text-white">
+                      <Users className="h-4 w-4" aria-hidden="true" />
                       {cls.targetGroup} ({cls.ageRange})
                     </span>
 
                     <span
-                      className={`rounded-md px-3 py-1 text-xs font-bold ${
+                      className={`rounded-md px-3 py-1 text-sm font-bold ${
                         cls.status === "Đang chiêu sinh"
                           ? "bg-emerald-100 text-emerald-900"
                           : cls.status === "Sắp khai giảng"
@@ -113,39 +113,39 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
                     </span>
                   </div>
 
-                  <h2 className="mt-4 text-2xl font-bold text-[#041836]">
+                  <h2 className="mt-4 font-display text-2xl font-bold text-[#07224d]">
                     {cls.name}
                   </h2>
                   {cls.isSample && (
-                    <p className="mt-1 text-xs italic text-[#9a6700]">
+                    <p className="mt-1 text-sm italic text-[#854d0e]">
                       [Thông tin lớp học mẫu — Chờ xác nhận chính thức]
                     </p>
                   )}
 
-                  <p className="mt-3 text-sm leading-relaxed text-[#4f5663]">
+                  <p className="mt-3 text-base leading-relaxed text-[#334155]">
                     {cls.description}
                   </p>
 
                   {/* Lịch tập & Địa điểm */}
-                  <div className="mt-5 space-y-2.5 rounded-lg border border-[#e2ddd3] bg-[#faf8f4] p-4 text-sm">
+                  <div className="mt-5 space-y-2.5 rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-4 text-base text-[#334155]">
                     <div className="flex items-start gap-2.5">
-                      <Calendar className="mt-0.5 h-4 w-4 shrink-0 text-[#0a3678]" aria-hidden="true" />
+                      <Calendar className="mt-1 h-4 w-4 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
                       <span>
-                        <strong className="text-[#14171c]">Lịch học:</strong>{" "}
+                        <strong className="text-[#0f172a]">Lịch học:</strong>{" "}
                         {cls.scheduleSummary}
                       </span>
                     </div>
                     <div className="flex items-start gap-2.5">
-                      <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#0a3678]" aria-hidden="true" />
+                      <Clock className="mt-1 h-4 w-4 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
                       <span>
-                        <strong className="text-[#14171c]">Khung giờ:</strong>{" "}
+                        <strong className="text-[#0f172a]">Khung giờ:</strong>{" "}
                         {cls.timeSlot}
                       </span>
                     </div>
                     <div className="flex items-start gap-2.5">
-                      <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#0a3678]" aria-hidden="true" />
+                      <MapPin className="mt-1 h-4 w-4 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
                       <span>
-                        <strong className="text-[#14171c]">Địa điểm:</strong>{" "}
+                        <strong className="text-[#0f172a]">Địa điểm:</strong>{" "}
                         {cls.location}
                       </span>
                     </div>
@@ -153,10 +153,10 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
 
                   {/* Nội dung rèn luyện */}
                   <div className="mt-5">
-                    <h3 className="text-xs font-bold uppercase tracking-wider text-[#041836]">
+                    <h3 className="font-display text-base font-bold text-[#07224d]">
                       Nội dung rèn luyện chính
                     </h3>
-                    <ul className="mt-2.5 list-disc space-y-1.5 pl-5 text-sm text-[#4f5663]">
+                    <ul className="mt-2.5 list-disc space-y-1.5 pl-5 text-base text-[#334155]">
                       {cls.curriculum.map((item) => (
                         <li key={item}>{item}</li>
                       ))}
@@ -165,10 +165,10 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
                 </div>
 
                 {/* Phần hướng dẫn liên hệ hoặc thông báo tạm ngưng */}
-                <div className="mt-6 border-t border-[#e2ddd3] pt-4">
+                <div className="mt-6 border-t border-[#e2e8f0] pt-4">
                   {isSuspended ? (
-                    <div className="flex items-start gap-2 rounded-lg bg-red-100/75 p-3.5 text-xs font-medium text-red-900">
-                      <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+                    <div className="flex items-start gap-2.5 rounded-lg bg-red-100/80 p-4 text-sm font-medium text-red-900">
+                      <AlertCircle className="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
                       <span>
                         Lớp học này hiện đang <strong>tạm ngưng</strong> và chưa
                         nhận đăng ký mới. Quý học viên vui lòng tham khảo các lớp
@@ -178,9 +178,9 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
                   ) : clubConfig.officialPhone ? (
                     <a
                       href={`tel:${clubConfig.officialPhone.replace(/\s+/g, "")}`}
-                      className="inline-flex items-center gap-2 rounded-md bg-[#0a3678] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#041836]"
+                      className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#0c3d8a] px-5 py-2.5 text-base font-bold text-white transition hover:bg-[#07224d]"
                     >
-                      <Phone className="h-4 w-4 text-[#e5b82e]" aria-hidden="true" />
+                      <Phone className="h-4 w-4 text-[#facc15]" aria-hidden="true" />
                       <span>
                         Gọi hỏi lớp học:{" "}
                         {clubConfig.officialPhoneDisplay ?? clubConfig.officialPhone}
@@ -189,7 +189,7 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
                   ) : (
                     <Link
                       href="/lien-he"
-                      className="inline-flex items-center gap-2 text-sm font-bold text-[#0a3678] hover:underline"
+                      className="inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-[#0c3d8a] hover:underline"
                     >
                       <Phone className="h-4 w-4" aria-hidden="true" />
                       <span>Xem hướng dẫn liên hệ đăng ký lớp học →</span>

@@ -1,68 +1,62 @@
 @import "tailwindcss";
 
 :root {
-  --color-background: #faf8f4;
+  --color-background: #f7f8fa;
   --color-surface: #ffffff;
-  --color-foreground: #14171c;
-  --color-muted: #4f5663;
-  --color-primary: #0a3678;
-  --color-primary-dark: #041836;
+  --color-foreground: #0f172a;
+  --color-muted: #475569;
+  --color-primary: #0c3d8a;
+  --color-primary-dark: #07224d;
   --color-on-primary: #ffffff;
-  --color-accent: #c99710;
-  --color-accent-light: #e5b82e;
-  --color-border: #e2ddd3;
+  --color-accent: #ca8a04;
+  --color-accent-light: #facc15;
+  --color-border: #e2e8f0;
 }
 
 @theme inline {
   --color-background: var(--color-background);
   --color-foreground: var(--color-foreground);
-  --font-sans: "Times New Roman", Times, Georgia, serif;
-  --font-serif: "Times New Roman", Times, Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-be-vietnam-pro), ui-sans-serif, system-ui, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
 html {
   scroll-behavior: smooth;
-  font-size: 16px;
-  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 18px;
 }
 
 body {
   background-color: var(--color-background);
   color: var(--color-foreground);
-  font-family: "Times New Roman", Times, Georgia, serif;
+  font-family: var(--font-sans);
   font-size: 1rem;
-  line-height: 1.65;
+  line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
 
-/* Giữ nhất quán phông Times New Roman theo yêu cầu PRD */
 h1,
 h2,
 h3,
 h4,
 h5,
-h6,
-button,
-input,
-select,
-textarea,
-a,
-p,
-li,
-span {
-  font-family: "Times New Roman", Times, Georgia, serif;
+h6 {
+  font-family: var(--font-display);
+  letter-spacing: -0.015em;
 }
 
-/* Họa tiết nền tinh tế cho khu vực Hero */
-.bg-martial-grid {
-  background-image:
-    linear-gradient(to right, rgba(229, 184, 46, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(229, 184, 46, 0.06) 1px, transparent 1px);
-  background-size: 40px 40px;
+/* Họa tiết lưới đặt trong @layer utilities để không ghi đè background-color hay gradient */
+@layer utilities {
+  .bg-martial-grid {
+    background-color: #07224d;
+    background-image:
+      linear-gradient(to right, rgba(250, 204, 21, 0.07) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(250, 204, 21, 0.07) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
 }
 
-/* Tuân thủ Priority 7 (Animation): tôn trọng tùy chọn giảm chuyển động của người dùng */
+/* Tôn trọng tùy chọn giảm chuyển động của người dùng */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

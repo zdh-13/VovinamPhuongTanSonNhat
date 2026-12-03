@@ -30,9 +30,9 @@ export default function NewsListClient({ articles }: NewsListClientProps) {
 
   return (
     <div>
-      {/* Bộ lọc chuyên mục (đạt chuẩn kích thước chạm >= 44px và khoảng cách >= 8px) */}
+      {/* Bộ lọc chuyên mục */}
       <div className="mb-8 flex flex-wrap items-center gap-3">
-        <span className="mr-1 text-sm font-bold text-[#06214a]">Chuyên mục:</span>
+        <span className="mr-1 text-base font-bold text-[#07224d]">Chuyên mục:</span>
         {categories.map((cat) => {
           const active = selectedCategory === cat;
           return (
@@ -41,10 +41,10 @@ export default function NewsListClient({ articles }: NewsListClientProps) {
               type="button"
               onClick={() => setSelectedCategory(cat)}
               aria-pressed={active}
-              className={`inline-flex min-h-[44px] items-center rounded-full border px-4 py-2 text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a3678] focus-visible:ring-offset-2 ${
+              className={`inline-flex min-h-[44px] items-center rounded-full border px-4 py-2 text-base font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0c3d8a] focus-visible:ring-offset-2 ${
                 active
-                  ? "border-[#0a3678] bg-[#0a3678] text-white"
-                  : "border-[#d4cfc4] bg-white text-[#181b20] hover:border-[#0a3678] hover:text-[#0a3678]"
+                  ? "border-[#0c3d8a] bg-[#0c3d8a] text-white"
+                  : "border-[#cbd5e1] bg-white text-[#0f172a] hover:border-[#0c3d8a] hover:text-[#0c3d8a]"
               }`}
             >
               {cat}
@@ -54,7 +54,7 @@ export default function NewsListClient({ articles }: NewsListClientProps) {
       </div>
 
       {filtered.length === 0 ? (
-        <div className="rounded-lg border border-[#e2ddd3] bg-white p-8 text-center text-[#4f5663]">
+        <div className="rounded-xl border border-[#e2e8f0] bg-white p-8 text-center text-base text-[#475569]">
           Hiện chưa có bài viết nào trong chuyên mục “{selectedCategory}”.
         </div>
       ) : (
@@ -62,43 +62,45 @@ export default function NewsListClient({ articles }: NewsListClientProps) {
           {filtered.map((article) => (
             <article
               key={article.slug}
-              className="flex flex-col overflow-hidden rounded-lg border border-[#e2ddd3] bg-white shadow-sm transition hover:shadow-md"
+              className="group flex flex-col overflow-hidden rounded-xl border border-[#e2e8f0] bg-white shadow-sm transition hover:shadow-md"
             >
-              <SafeImage
-                src={article.coverImage}
-                alt={article.coverAlt}
-                width={640}
-                height={400}
-                className="h-52 w-full object-cover"
-              />
+              <div className="overflow-hidden border-b border-[#e2e8f0]">
+                <SafeImage
+                  src={article.coverImage}
+                  alt={article.coverAlt}
+                  width={640}
+                  height={400}
+                  className="h-52 w-full object-cover transition duration-300 group-hover:scale-105"
+                />
+              </div>
               <div className="flex flex-1 flex-col p-6">
-                <div className="flex items-center justify-between gap-2 text-xs text-[#4f5663]">
-                  <span className="rounded bg-[#eef3fa] px-2.5 py-0.5 font-bold text-[#0a3678]">
+                <div className="flex items-center justify-between gap-2 text-sm text-[#475569]">
+                  <span className="rounded bg-[#eff6ff] px-2.5 py-0.5 font-semibold text-[#0c3d8a]">
                     {article.category}
                   </span>
                   <span>{article.publishedAt}</span>
                 </div>
 
-                <h2 className="mt-3 text-xl font-bold leading-snug text-[#06214a]">
-                  <Link href={`/tin-tuc/${article.slug}`} className="hover:underline">
+                <h2 className="mt-3 font-display text-xl font-bold leading-snug text-[#07224d]">
+                  <Link href={`/tin-tuc/${article.slug}`} className="hover:text-[#0c3d8a] hover:underline">
                     {article.title}
                   </Link>
                 </h2>
 
-                <p className="mt-2.5 flex-1 text-sm leading-relaxed text-[#4f5663]">
+                <p className="mt-2.5 flex-1 text-base leading-relaxed text-[#334155]">
                   {article.excerpt}
                 </p>
 
-                <div className="mt-5 flex items-center justify-between border-t border-[#e2ddd3] pt-3">
+                <div className="mt-5 flex items-center justify-between border-t border-[#e2e8f0] pt-3">
                   <Link
                     href={`/tin-tuc/${article.slug}`}
-                    className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0a3678] hover:underline"
+                    className="inline-flex min-h-[44px] items-center gap-1.5 text-base font-bold text-[#0c3d8a] hover:underline"
                   >
                     <span>Đọc chi tiết</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                   {article.isSample && (
-                    <span className="text-xs italic text-[#9a6700]">
+                    <span className="text-sm italic text-[#854d0e]">
                       [Bài viết mẫu]
                     </span>
                   )}

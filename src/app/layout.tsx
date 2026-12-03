@@ -1,9 +1,24 @@
 import type { Metadata } from "next";
+import { Be_Vietnam_Pro, Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SampleNoticeBanner from "@/components/SampleNoticeBanner";
 import { clubConfig } from "@/data/club-config";
+
+const beVietnamPro = Be_Vietnam_Pro({
+  subsets: ["vietnamese", "latin"],
+  weight: ["500", "600", "700", "800"],
+  variable: "--font-be-vietnam-pro",
+  display: "swap",
+});
+
+const inter = Inter({
+  subsets: ["vietnamese", "latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-inter",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: {
@@ -19,11 +34,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="vi" className="h-full antialiased">
-      <body className="flex min-h-full flex-col bg-[#faf8f4] text-[#14171c]">
+    <html
+      lang="vi"
+      className={`${beVietnamPro.variable} ${inter.variable} h-full antialiased`}
+    >
+      <body className="flex min-h-full flex-col bg-[#f7f8fa] font-sans text-[#0f172a]">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-[#e5b82e] focus:px-4 focus:py-2.5 focus:text-sm focus:font-bold focus:text-[#041836] focus:shadow-lg"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-[#facc15] focus:px-4 focus:py-2.5 focus:text-base focus:font-bold focus:text-[#07224d] focus:shadow-lg"
         >
           Chuyển đến nội dung chính
         </a>

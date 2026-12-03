@@ -12,9 +12,9 @@ export const metadata: Metadata = {
 };
 
 const beltStyles = {
-  yellow: "bg-[#e5b82e] text-[#181b20]",
+  yellow: "bg-[#facc15] text-[#07224d]",
   red: "bg-[#b91c1c] text-white",
-  blue: "bg-[#0a4da2] text-white",
+  blue: "bg-[#0c3d8a] text-white",
 };
 
 export default function InstructorsPage() {
@@ -27,9 +27,8 @@ export default function InstructorsPage() {
       />
 
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
-        {/* Lưu ý tuân thủ quy định bảo mật thông tin cá nhân của PRD */}
-        <div className="mb-8 flex items-start gap-3 rounded-lg border border-[#e2ddd3] bg-white p-4 text-sm text-[#4f5663]">
-          <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#0a3678]" aria-hidden="true" />
+        <div className="mb-8 flex items-start gap-3 rounded-xl border border-[#e2e8f0] bg-white p-5 text-base text-[#334155]">
+          <ShieldCheck className="mt-1 h-5 w-5 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
           <p>
             Nhằm tôn trọng quyền riêng tư cá nhân, trang này chỉ hiển thị thông
             tin chuyên môn dạng văn bản khi được phép công bố và{" "}
@@ -39,7 +38,7 @@ export default function InstructorsPage() {
         </div>
 
         {instructors.length === 0 ? (
-          <div className="rounded-lg border border-[#e2ddd3] bg-white p-8 text-center text-[#4f5663]">
+          <div className="rounded-xl border border-[#e2e8f0] bg-white p-8 text-center text-base text-[#475569]">
             Thông tin đội ngũ Huấn luyện viên hiện chưa được cập nhật.
           </div>
         ) : (
@@ -47,49 +46,49 @@ export default function InstructorsPage() {
             {instructors.map((hlv) => (
               <article
                 key={hlv.id}
-                className="flex flex-col justify-between rounded-lg border border-[#e2ddd3] bg-white p-6 shadow-sm"
+                className="flex flex-col justify-between rounded-xl border border-[#e2e8f0] bg-white p-6 shadow-sm"
               >
                 <div>
-                  <div className="flex items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
                     <span
-                      className={`inline-flex items-center gap-1.5 rounded px-2.5 py-1 text-xs font-bold ${
+                      className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1 text-sm font-bold ${
                         beltStyles[hlv.beltColor]
                       }`}
                     >
-                      <Award className="h-3.5 w-3.5" aria-hidden="true" />
+                      <Award className="h-4 w-4" aria-hidden="true" />
                       {hlv.beltRank}
                     </span>
                     {hlv.isSample && (
-                      <span className="text-xs italic text-[#9a6700]">
+                      <span className="text-sm italic text-[#854d0e]">
                         [Hồ sơ mẫu]
                       </span>
                     )}
                   </div>
 
-                  <h2 className="mt-4 text-xl font-bold text-[#06214a]">
+                  <h2 className="mt-4 font-display text-xl font-bold text-[#07224d]">
                     {hlv.fullName}
                   </h2>
-                  <p className="mt-1 text-sm font-bold text-[#0a3678]">
+                  <p className="mt-1.5 text-base font-semibold text-[#0c3d8a]">
                     {hlv.position}
                   </p>
 
-                  <div className="mt-4 space-y-2.5 border-t border-[#e2ddd3] pt-4 text-sm text-[#4f5663]">
+                  <div className="mt-4 space-y-3 border-t border-[#e2e8f0] pt-4 text-base text-[#334155]">
                     <p>
-                      <strong className="text-[#181b20]">Chuyên môn:</strong>{" "}
+                      <strong className="text-[#0f172a]">Chuyên môn:</strong>{" "}
                       {hlv.specialization}
                     </p>
                     <p>
-                      <strong className="text-[#181b20]">Kinh nghiệm:</strong>{" "}
+                      <strong className="text-[#0f172a]">Kinh nghiệm:</strong>{" "}
                       {hlv.experience}
                     </p>
                     <p className="leading-relaxed">{hlv.bio}</p>
                   </div>
                 </div>
 
-                <div className="mt-5 border-t border-[#e2ddd3] pt-3">
+                <div className="mt-6 border-t border-[#e2e8f0] pt-4">
                   <Link
                     href="/lop-hoc"
-                    className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0a3678] hover:underline"
+                    className="inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-[#0c3d8a] hover:underline"
                   >
                     <BookOpen className="h-4 w-4" aria-hidden="true" />
                     <span>Xem các lớp đang phụ trách</span>

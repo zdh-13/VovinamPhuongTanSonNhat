@@ -21,44 +21,41 @@ export default function AboutPage() {
       />
 
       <div className="mx-auto max-w-6xl space-y-14 px-4 py-12 sm:px-6 lg:px-8">
-        {/* 1. Giới thiệu CLB Phường Tân Sơn Nhất */}
+        {/* 1. Giới thiệu CLB */}
         <section className="grid items-center gap-8 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <p className="text-sm font-bold uppercase tracking-wider text-[#9a6700]">
-              Về chúng tôi
-            </p>
-            <h2 className="mt-1 text-2xl font-bold text-[#06214a] sm:text-3xl">
+            <h2 className="font-display text-3xl font-extrabold text-[#07224d] sm:text-4xl">
               {clubConfig.name}
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-[#4f5663]">
+            <p className="mt-4 text-lg leading-relaxed text-[#334155]">
               Câu lạc bộ Vovinam Phường Tân Sơn Nhất được xây dựng với mong muốn
               tạo ra một điểm sinh hoạt thể thao – võ thuật lành mạnh, bài bản và
               gần gũi cho người dân tại địa phương.
             </p>
-            <p className="mt-3 text-base leading-relaxed text-[#4f5663]">
+            <p className="mt-3 text-lg leading-relaxed text-[#334155]">
               Hướng đến đối tượng học sinh, sinh viên, người đi làm và các em nhỏ
               từ 6 đến 35 tuổi, câu lạc bộ chú trọng truyền đạt kỹ thuật Vovinam
               chuẩn mực kết hợp rèn luyện sức khỏe, phản xạ tự vệ và tác phong
               kỷ luật.
             </p>
 
-            <ul className="mt-5 space-y-2.5 text-sm text-[#181b20]">
-              <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#0a3678]" aria-hidden="true" />
+            <ul className="mt-6 space-y-3 text-base text-[#0f172a]">
+              <li className="flex items-start gap-3">
+                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
                 <span>
                   Thông tin lớp học, lịch tập và hướng dẫn liên hệ được công khai
                   minh bạch, không yêu cầu tạo tài khoản.
                 </span>
               </li>
-              <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#0a3678]" aria-hidden="true" />
+              <li className="flex items-start gap-3">
+                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
                 <span>
                   Phân chia lớp theo nhóm tuổi và thể trạng để đảm bảo an toàn và
                   hiệu quả tiếp thu.
                 </span>
               </li>
-              <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#0a3678]" aria-hidden="true" />
+              <li className="flex items-start gap-3">
+                <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#0c3d8a]" aria-hidden="true" />
                 <span>
                   Tôn trọng tuyệt đối quyền riêng tư của phụ huynh và học viên.
                 </span>
@@ -67,18 +64,18 @@ export default function AboutPage() {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="rounded-lg border border-[#e2ddd3] bg-white p-6 text-center shadow-sm">
+            <div className="rounded-xl border border-[#e2e8f0] bg-white p-7 text-center shadow-sm">
               <SafeImage
                 src="/images/vovinam-emblem.svg"
                 alt="Biểu tượng Câu lạc bộ Vovinam Phường Tân Sơn Nhất"
                 width={180}
                 height={180}
-                className="mx-auto h-40 w-40"
+                className="mx-auto h-44 w-44"
               />
-              <p className="mt-4 text-lg font-bold text-[#06214a]">
+              <p className="mt-4 font-display text-xl font-bold text-[#07224d]">
                 {clubConfig.name}
               </p>
-              <p className="mt-1 text-sm italic text-[#9a6700]">
+              <p className="mt-1.5 text-base font-medium text-[#a16207]">
                 {clubConfig.tagline}
               </p>
             </div>
@@ -86,14 +83,11 @@ export default function AboutPage() {
         </section>
 
         {/* 2. Lịch sử & Tinh thần Vovinam */}
-        <section className="rounded-lg border border-[#e2ddd3] bg-white p-6 sm:p-8">
-          <p className="text-sm font-bold uppercase tracking-wider text-[#9a6700]">
-            Lịch sử môn phái
-          </p>
-          <h2 className="mt-1 text-2xl font-bold text-[#06214a]">
-            Vovinam – Việt Võ Đạo (Từ năm 1938)
+        <section className="rounded-xl border border-[#e2e8f0] bg-white p-7 sm:p-9">
+          <h2 className="font-display text-2xl font-extrabold text-[#07224d] sm:text-3xl">
+            Lịch sử môn phái Vovinam – Việt Võ Đạo (Từ năm 1938)
           </h2>
-          <div className="mt-4 space-y-4 text-base leading-relaxed text-[#4f5663]">
+          <div className="mt-5 space-y-4 text-lg leading-relaxed text-[#334155]">
             <p>
               Vovinam được cố Võ sư Sáng tổ Nguyễn Lộc nghiên cứu và sáng lập vào
               năm 1938 tại Hà Nội, dựa trên nền tảng võ và vật cổ truyền Việt
@@ -118,26 +112,26 @@ export default function AboutPage() {
         {/* 3. Hệ thống đẳng cấp đai */}
         <section>
           <div className="mb-6">
-            <p className="text-sm font-bold uppercase tracking-wider text-[#9a6700]">
-              Lộ trình rèn luyện
-            </p>
-            <h2 className="mt-1 text-2xl font-bold text-[#06214a] sm:text-3xl">
+            <h2 className="font-display text-2xl font-extrabold text-[#07224d] sm:text-3xl">
               Hệ thống đẳng cấp đai trong Vovinam
             </h2>
+            <p className="mt-2 text-base text-[#475569]">
+              Mỗi màu đai thể hiện một chặng đường tu dưỡng kỹ thuật và tâm tính của người môn sinh.
+            </p>
           </div>
 
           <div className="grid gap-5 md:grid-cols-2">
             {vovinamBeltSystem.map((belt) => (
               <div
                 key={belt.name}
-                className="rounded-lg border border-[#e2ddd3] bg-white p-6 shadow-sm"
+                className="rounded-xl border border-[#e2e8f0] bg-white p-6 shadow-sm"
               >
                 <div className="flex items-center justify-between gap-3">
-                  <h3 className="text-lg font-bold text-[#06214a]">
+                  <h3 className="font-display text-xl font-bold text-[#07224d]">
                     {belt.name}
                   </h3>
                   <span
-                    className="h-4 w-16 rounded-full"
+                    className="h-4 w-20 rounded-full"
                     style={{
                       backgroundColor: belt.colorHex,
                       border: belt.borderHex
@@ -147,10 +141,10 @@ export default function AboutPage() {
                     aria-hidden="true"
                   />
                 </div>
-                <p className="mt-2 text-xs font-bold text-[#0a3678]">
+                <p className="mt-2.5 text-sm font-bold text-[#0c3d8a]">
                   Các cấp bậc: {belt.levels}
                 </p>
-                <p className="mt-2 text-sm leading-relaxed text-[#4f5663]">
+                <p className="mt-2.5 text-base leading-relaxed text-[#334155]">
                   {belt.meaning}
                 </p>
               </div>
@@ -160,14 +154,14 @@ export default function AboutPage() {
           <div className="mt-8 flex flex-wrap gap-4">
             <Link
               href="/huan-luyen-vien"
-              className="inline-flex items-center gap-2 rounded bg-[#0a3678] px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[#06214a]"
+              className="inline-flex min-h-[48px] items-center gap-2 rounded-lg bg-[#0c3d8a] px-6 py-3 text-base font-bold text-white transition hover:bg-[#07224d]"
             >
               <span>Xem đội ngũ Huấn luyện viên</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </Link>
             <Link
               href="/lop-hoc"
-              className="inline-flex items-center gap-2 rounded border border-[#0a3678] bg-white px-5 py-2.5 text-sm font-bold text-[#0a3678] transition hover:bg-[#eef3fa]"
+              className="inline-flex min-h-[48px] items-center gap-2 rounded-lg border-2 border-[#0c3d8a] bg-white px-6 py-3 text-base font-bold text-[#0c3d8a] transition hover:bg-[#eff6ff]"
             >
               <span>Xem các lớp học hiện có</span>
             </Link>

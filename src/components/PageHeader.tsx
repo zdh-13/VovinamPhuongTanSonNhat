@@ -13,22 +13,22 @@ export default function PageHeader({
   breadcrumbLabel,
 }: PageHeaderProps) {
   return (
-    <section className="bg-martial-grid border-b-4 border-[#c99710] bg-gradient-to-r from-[#041836] via-[#06214a] to-[#0a3678] text-white">
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-14 lg:px-8">
+    <section className="bg-martial-grid border-b-4 border-[#eab308] bg-[#07224d] text-white">
+      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
         <nav
           aria-label="Đường dẫn trang"
-          className="mb-3 flex items-center gap-1.5 text-xs text-slate-300 sm:text-sm"
+          className="mb-4 flex items-center gap-2 text-sm text-slate-200"
         >
-          <Link href="/" className="transition hover:text-[#e5b82e] hover:underline">
+          <Link href="/" className="transition hover:text-[#facc15] hover:underline">
             Trang chủ
           </Link>
-          <ChevronRight className="h-3.5 w-3.5 text-[#e5b82e]" aria-hidden="true" />
-          <span className="font-bold text-[#e5b82e]">{breadcrumbLabel}</span>
+          <ChevronRight className="h-4 w-4 text-[#facc15]" aria-hidden="true" />
+          <span className="font-semibold text-[#facc15]">{breadcrumbLabel}</span>
         </nav>
-        <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-[2.65rem]">
+        <h1 className="font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl">
           {title}
         </h1>
-        <p className="mt-3 max-w-3xl text-base leading-relaxed text-slate-200 sm:text-lg">
+        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-100">
           {subtitle}
         </p>
       </div>

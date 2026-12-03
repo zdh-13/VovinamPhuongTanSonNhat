@@ -27,16 +27,16 @@ export default function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[#e5b82e]/30 bg-[#041836]/95 text-white shadow-md backdrop-blur-md">
-      <div className="h-1 w-full bg-gradient-to-r from-[#9a6700] via-[#e5b82e] to-[#9a6700]" />
+    <header className="sticky top-0 z-40 border-b border-[#facc15]/30 bg-[#07224d] text-white shadow-md">
+      <div className="h-1 w-full bg-[#eab308]" />
 
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         <Link
           href="/"
-          className="group flex items-center gap-3 rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-[#e5b82e]"
+          className="group flex min-h-[44px] items-center gap-3 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15]"
           onClick={() => setMobileOpen(false)}
         >
-          <div className="rounded-lg border border-[#e5b82e]/40 bg-[#0a3678]/60 p-1 transition group-hover:border-[#e5b82e]">
+          <div className="rounded-lg border border-[#facc15]/50 bg-[#0c3d8a] p-1.5 transition group-hover:border-[#facc15]">
             <SafeImage
               src="/images/vovinam-emblem.svg"
               alt="Huy hiệu Câu lạc bộ Vovinam Phường Tân Sơn Nhất"
@@ -46,44 +46,44 @@ export default function Navbar() {
             />
           </div>
           <div className="leading-tight">
-            <span className="block text-base font-bold tracking-widest text-[#e5b82e] sm:text-lg">
-              VOVINAM
+            <span className="block font-display text-lg font-extrabold tracking-wide text-[#facc15]">
+              Vovinam
             </span>
-            <span className="block text-xs font-normal tracking-wide text-slate-200 sm:text-sm">
+            <span className="block text-sm font-medium text-slate-100">
               Phường Tân Sơn Nhất
             </span>
           </div>
         </Link>
 
         {/* Điều hướng máy tính */}
-        <nav aria-label="Điều hướng chính" className="hidden items-center gap-1 lg:flex">
+        <nav aria-label="Điều hướng chính" className="hidden items-center gap-1.5 lg:flex">
           {navItems.map((item) => {
             const active = isActive(item.href);
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`relative rounded-md px-3 py-2 text-sm font-medium transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#e5b82e] ${
+                className={`relative inline-flex min-h-[44px] items-center rounded-md px-3.5 py-2 text-base font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15] ${
                   active
-                    ? "bg-[#0a3678] text-[#e5b82e] shadow-inner"
-                    : "text-slate-100 hover:bg-white/10 hover:text-[#e5b82e]"
+                    ? "bg-[#0c3d8a] font-semibold text-[#facc15]"
+                    : "text-slate-100 hover:bg-[#0c3d8a]/70 hover:text-[#facc15]"
                 }`}
               >
                 {item.label}
                 {active && (
-                  <span className="absolute right-3 bottom-1 left-3 h-0.5 rounded-full bg-[#e5b82e]" />
+                  <span className="absolute right-3.5 bottom-1.5 left-3.5 h-0.5 rounded-full bg-[#facc15]" />
                 )}
               </Link>
             );
           })}
         </nav>
 
-        {/* CTA nhanh */}
+        {/* Nút liên hệ nhanh */}
         <div className="hidden items-center gap-3 lg:flex">
           {clubConfig.officialPhone ? (
             <a
               href={`tel:${clubConfig.officialPhone.replace(/\s+/g, "")}`}
-              className="inline-flex items-center gap-2 rounded-md border border-[#e5b82e] bg-[#e5b82e] px-4 py-2 text-sm font-bold text-[#041836] shadow-sm transition hover:-translate-y-0.5 hover:bg-[#f2ca4b] focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-md bg-[#facc15] px-4 py-2 text-base font-bold text-[#07224d] shadow-sm transition hover:bg-[#fde047] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
               <Phone className="h-4 w-4" aria-hidden="true" />
               <span>{clubConfig.officialPhoneDisplay ?? clubConfig.officialPhone}</span>
@@ -91,7 +91,7 @@ export default function Navbar() {
           ) : (
             <Link
               href="/lien-he"
-              className="inline-flex items-center gap-2 rounded-md border border-[#e5b82e]/70 bg-[#0a3678]/80 px-4 py-2 text-sm font-bold text-[#e5b82e] transition hover:border-[#e5b82e] hover:bg-[#0a3678] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#e5b82e]"
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-md border border-[#facc15]/80 bg-[#0c3d8a] px-4 py-2 text-base font-semibold text-[#facc15] transition hover:bg-[#114ba6] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15]"
             >
               <Phone className="h-4 w-4" aria-hidden="true" />
               <span>Liên hệ CLB</span>
@@ -105,7 +105,7 @@ export default function Navbar() {
           onClick={() => setMobileOpen((prev) => !prev)}
           aria-expanded={mobileOpen}
           aria-label={mobileOpen ? "Đóng menu điều hướng" : "Mở menu điều hướng"}
-          className="inline-flex items-center justify-center rounded-md border border-white/25 p-2 text-slate-100 transition hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#e5b82e] lg:hidden"
+          className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-md border border-white/30 text-white transition hover:bg-[#0c3d8a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#facc15] lg:hidden"
         >
           {mobileOpen ? (
             <X className="h-6 w-6" aria-hidden="true" />
@@ -119,7 +119,7 @@ export default function Navbar() {
       {mobileOpen && (
         <nav
           aria-label="Điều hướng di động"
-          className="border-t border-white/15 bg-[#06214a] px-4 py-4 lg:hidden"
+          className="border-t border-white/15 bg-[#0a2d66] px-4 py-4 lg:hidden"
         >
           <ul className="flex flex-col gap-1.5">
             {navItems.map((item) => {
@@ -129,10 +129,10 @@ export default function Navbar() {
                   <Link
                     href={item.href}
                     onClick={() => setMobileOpen(false)}
-                    className={`block rounded-md px-3.5 py-2.5 text-base font-medium transition-colors ${
+                    className={`flex min-h-[44px] items-center rounded-md px-4 py-2.5 text-base font-medium transition-colors ${
                       active
-                        ? "border-l-4 border-[#e5b82e] bg-[#041836] text-[#e5b82e]"
-                        : "text-slate-100 hover:bg-[#0a3678]"
+                        ? "border-l-4 border-[#facc15] bg-[#07224d] font-semibold text-[#facc15]"
+                        : "text-slate-100 hover:bg-[#0c3d8a]"
                     }`}
                   >
                     {item.label}
@@ -146,18 +146,18 @@ export default function Navbar() {
               <a
                 href={`tel:${clubConfig.officialPhone.replace(/\s+/g, "")}`}
                 onClick={() => setMobileOpen(false)}
-                className="flex w-full items-center justify-center gap-2 rounded-md bg-[#e5b82e] px-4 py-3 text-base font-bold text-[#041836]"
+                className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-md bg-[#facc15] px-4 py-3 text-base font-bold text-[#07224d]"
               >
-                <Phone className="h-4 w-4" aria-hidden="true" />
+                <Phone className="h-5 w-5" aria-hidden="true" />
                 <span>Gọi ngay: {clubConfig.officialPhoneDisplay ?? clubConfig.officialPhone}</span>
               </a>
             ) : (
               <Link
                 href="/lien-he"
                 onClick={() => setMobileOpen(false)}
-                className="flex w-full items-center justify-center gap-2 rounded-md border border-[#e5b82e]/70 bg-[#041836] px-4 py-3 text-base font-bold text-[#e5b82e]"
+                className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-md border border-[#facc15]/80 bg-[#07224d] px-4 py-3 text-base font-semibold text-[#facc15]"
               >
-                <Phone className="h-4 w-4" aria-hidden="true" />
+                <Phone className="h-5 w-5" aria-hidden="true" />
                 <span>Thông tin liên hệ CLB</span>
               </Link>
             )}

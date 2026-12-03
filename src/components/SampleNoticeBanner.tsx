@@ -7,15 +7,14 @@ export default function SampleNoticeBanner() {
   return (
     <div
       role="note"
-      className="border-b border-[#e5b82e]/50 bg-[#fef9e7] px-4 py-2 text-xs text-[#6b4c00] sm:text-sm"
+      className="border-b border-[#eab308]/50 bg-[#fefce8] px-4 py-2.5 text-sm text-[#713f12]"
     >
-      <div className="mx-auto flex max-w-6xl items-center justify-center gap-2 text-center">
-        <Info className="h-4 w-4 shrink-0 text-[#9a6700]" aria-hidden="true" />
+      <div className="mx-auto flex max-w-6xl items-center justify-center gap-2.5 text-center">
+        <Info className="h-4 w-4 shrink-0 text-[#a16207]" aria-hidden="true" />
         <p>
           <strong>Phiên bản thử nghiệm (MVP):</strong> Một số nội dung lớp học,
-          huấn luyện viên và tin tức hiện đang sử dụng dữ liệu mẫu minh họa.
-          Thông tin chính thức (số điện thoại, địa chỉ, lịch tập) chỉ hiển thị
-          sau khi được Ban Chủ nhiệm CLB xác nhận.
+          huấn luyện viên và tin tức hiện sử dụng dữ liệu mẫu minh họa. Thông
+          tin chính thức chỉ hiển thị sau khi được Ban Chủ nhiệm CLB xác nhận.
         </p>
       </div>
     </div>
