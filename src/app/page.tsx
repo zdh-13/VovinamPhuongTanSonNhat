@@ -36,10 +36,10 @@ export default function HomePage() {
         <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
             <h1
-              className={`animate-hero-rise text-3xl font-extrabold leading-[1.18] tracking-tight text-[#145BD2] sm:text-4xl lg:text-[2.85rem] ${guard}`}
+              className={`animate-hero-rise text-[1.65rem] font-extrabold leading-[1.2] tracking-tight text-[#145BD2] sm:text-4xl lg:text-[2.85rem] ${guard}`}
             >
               Câu lạc bộ Vovinam{" "}
-              <span className="whitespace-nowrap text-[#145BD2]">
+              <span className="inline-block whitespace-nowrap text-[#145BD2]">
                 Phường Tân Sơn Nhất
               </span>
             </h1>
@@ -55,9 +55,9 @@ export default function HomePage() {
               className={`animate-hero-rise-delay-1 mt-5 max-w-xl text-lg leading-relaxed text-[#334155] ${guard}`}
             >
               Môi trường rèn luyện Vovinam – Việt Võ Đạo dành cho thiếu nhi, học
-              sinh, sinh viên và người đi làm (từ 4 tuổi trở lên) tại Phường Tân Sơn
-              Nhất. Tra cứu lớp học, lịch tập và liên hệ trực tiếp qua điện
-              thoại.
+              sinh, sinh viên và người đi làm (từ 4 tuổi trở lên) tại{" "}
+              <span className="whitespace-nowrap">Phường Tân Sơn Nhất</span>.
+              Tra cứu lớp học, lịch tập và liên hệ trực tiếp qua điện thoại.
             </p>
 
             <div className="animate-hero-rise-delay-2 mt-8 flex flex-wrap gap-4">

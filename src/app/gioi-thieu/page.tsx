@@ -42,7 +42,9 @@ export default function AboutPage() {
             <div className="mt-5 rounded-xl border border-[#145BD2]/20 bg-[#eff6ff] p-4 text-base text-[#0f172a]">
               <p className="font-bold text-[#145BD2]">
                 Huấn Luyện Viên Trưởng:{" "}
-                <span className="text-[#0f172a]">Võ sư Tôn Nữ Quỳnh Mai</span>
+                <span className="inline-block whitespace-nowrap text-[#0f172a]">
+                  Võ sư Tôn Nữ Quỳnh Mai
+                </span>
               </p>
             </div>
 
@@ -83,7 +85,10 @@ export default function AboutPage() {
                 {clubConfig.name}
               </p>
               <p className="mt-1 text-base font-semibold text-[#0f172a]">
-                Huấn Luyện Viên Trưởng: Võ sư Tôn Nữ Quỳnh Mai
+                Huấn Luyện Viên Trưởng:{" "}
+                <span className="inline-block whitespace-nowrap">
+                  Võ sư Tôn Nữ Quỳnh Mai
+                </span>
               </p>
               <p className="mt-1.5 text-base font-medium text-[#a16207]">
                 {clubConfig.tagline}

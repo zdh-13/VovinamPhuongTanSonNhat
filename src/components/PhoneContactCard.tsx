@@ -95,7 +95,16 @@ export default function PhoneContactCard({
                     variant === "dark" ? "text-[#FFFF00]" : "text-[#145BD2]"
                   }`}
                 >
-                  {item.label}
+                  {item.label === "HLV Trưởng Tôn Nữ Quỳnh Mai" ? (
+                    <>
+                      HLV Trưởng{" "}
+                      <span className="inline-block whitespace-nowrap">
+                        Tôn Nữ Quỳnh Mai
+                      </span>
+                    </>
+                  ) : (
+                    item.label
+                  )}
                 </p>
                 <p
                   className={`mt-0.5 text-xs ${

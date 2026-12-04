@@ -33,7 +33,7 @@ export default function InstructorsPage() {
                 className="flex flex-col justify-between rounded-xl border border-[#e2e8f0] bg-white p-6 shadow-sm"
               >
                 <div>
-                  <h2 className="font-display text-xl font-bold text-[#145BD2]">
+                  <h2 className="font-display text-lg font-bold whitespace-nowrap text-[#145BD2] sm:text-xl">
                     {hlv.fullName}
                   </h2>
                   <p className="mt-1.5 text-base font-semibold text-[#145BD2]">
