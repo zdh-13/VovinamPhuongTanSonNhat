@@ -4,9 +4,9 @@ export interface Instructor {
   position: string;
   beltRank: string;
   beltColor: "yellow" | "red" | "blue";
-  specialization: string;
-  experience: string;
-  bio: string;
+  specialization?: string;
+  experience?: string;
+  bio?: string;
   isSample: boolean;
 }
 
@@ -22,7 +22,6 @@ export const instructors: Instructor[] = [
     position: "Huấn luyện viên phụ trách Ca Thứ 2 – Thứ 4 – Thứ 6",
     beltRank: "Hoàng đai Nhị cấp",
     beltColor: "yellow",
-    specialization: "",
     experience: "Phụ trách giảng dạy định kỳ khung giờ 18:00 – 19:30",
     bio: "Trực tiếp đứng lớp các buổi tối Thứ 2, Thứ 4, Thứ 6 tại điểm tập 18 Xuân Hồng, Phường Tân Sơn Nhất.",
     isSample: false,
@@ -33,9 +32,56 @@ export const instructors: Instructor[] = [
     position: "Huấn luyện viên phụ trách Ca Thứ 3 – Thứ 5 – Thứ 7",
     beltRank: "Hoàng đai Nhị cấp",
     beltColor: "yellow",
-    specialization: "",
     experience: "Phụ trách giảng dạy định kỳ khung giờ 18:00 – 19:30",
     bio: "Trực tiếp đứng lớp các buổi tối Thứ 3, Thứ 5, Thứ 7 tại điểm tập 18 Xuân Hồng, Phường Tân Sơn Nhất.",
+    isSample: false,
+  },
+  {
+    id: "hlv-nguyen-vu-duy-tan",
+    fullName: "HLV Nguyễn Vũ Duy Tân",
+    position: "Huấn luyện viên CLB Vovinam Phường Tân Sơn Nhất",
+    beltRank: "Hoàng đai Nhị cấp",
+    beltColor: "yellow",
+    isSample: false,
+  },
+  {
+    id: "hlv-tran-viet-anh",
+    fullName: "HLV Trần Việt Anh",
+    position: "Huấn luyện viên CLB Vovinam Phường Tân Sơn Nhất",
+    beltRank: "Hoàng đai Nhị cấp",
+    beltColor: "yellow",
+    isSample: false,
+  },
+  {
+    id: "hlv-tran-viet-tai",
+    fullName: "HLV Trần Việt Tài",
+    position: "Huấn luyện viên CLB Vovinam Phường Tân Sơn Nhất",
+    beltRank: "Hoàng đai Nhị cấp",
+    beltColor: "yellow",
+    isSample: false,
+  },
+  {
+    id: "hlv-duong-dinh-huy",
+    fullName: "HLV Dương Đình Huy",
+    position: "Huấn luyện viên CLB Vovinam Phường Tân Sơn Nhất",
+    beltRank: "Hoàng đai Nhất cấp",
+    beltColor: "yellow",
+    isSample: false,
+  },
+  {
+    id: "hlv-nguyen-trong-hieu",
+    fullName: "HLV Nguyễn Trọng Hiếu",
+    position: "Huấn luyện viên CLB Vovinam Phường Tân Sơn Nhất",
+    beltRank: "Hoàng đai Nhất cấp",
+    beltColor: "yellow",
+    isSample: false,
+  },
+  {
+    id: "hlv-nguyen-van-thai-hoa",
+    fullName: "HLV Nguyễn Văn Thái Hoà",
+    position: "Huấn luyện viên CLB Vovinam Phường Tân Sơn Nhất",
+    beltRank: "Hoàng đai Nhất cấp",
+    beltColor: "yellow",
     isSample: false,
   },
 ];

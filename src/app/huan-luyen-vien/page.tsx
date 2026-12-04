@@ -72,13 +72,17 @@ export default function InstructorsPage() {
                     {hlv.position}
                   </p>
 
-                  <div className="mt-4 space-y-3 border-t border-[#e2e8f0] pt-4 text-base text-[#334155]">
-                    <p>
-                      <strong className="text-[#0f172a]">Kinh nghiệm:</strong>{" "}
-                      {hlv.experience}
-                    </p>
-                    <p className="leading-relaxed">{hlv.bio}</p>
-                  </div>
+                  {(hlv.experience || hlv.bio) && (
+                    <div className="mt-4 space-y-3 border-t border-[#e2e8f0] pt-4 text-base text-[#334155]">
+                      {hlv.experience && (
+                        <p>
+                          <strong className="text-[#0f172a]">Lịch phụ trách:</strong>{" "}
+                          {hlv.experience}
+                        </p>
+                      )}
+                      {hlv.bio && <p className="leading-relaxed">{hlv.bio}</p>}
+                    </div>
+                  )}
                 </div>
 
                 <div className="mt-6 border-t border-[#e2e8f0] pt-4">
