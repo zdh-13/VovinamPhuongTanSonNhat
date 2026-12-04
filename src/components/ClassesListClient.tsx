@@ -159,18 +159,6 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
                       </span>
                     </div>
                   </div>
-
-                  {/* Nội dung rèn luyện */}
-                  <div className="mt-5">
-                    <h3 className="font-display text-base font-bold text-[#145BD2]">
-                      Nội dung rèn luyện chính
-                    </h3>
-                    <ul className="mt-2.5 list-disc space-y-1.5 pl-5 text-base text-[#334155]">
-                      {cls.curriculum.map((item) => (
-                        <li key={item}>{item}</li>
-                      ))}
-                    </ul>
-                  </div>
                 </div>
 
                 {/* Phần hướng dẫn liên hệ hoặc thông báo tạm ngưng */}
