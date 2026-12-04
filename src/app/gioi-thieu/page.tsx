@@ -66,11 +66,11 @@ export default function AboutPage() {
           <div className="lg:col-span-5">
             <div className="rounded-xl border border-[#e2e8f0] bg-white p-7 text-center shadow-sm">
               <SafeImage
-                src="/images/vovinam-emblem.svg"
-                alt="Biểu tượng Câu lạc bộ Vovinam Phường Tân Sơn Nhất"
+                src="/images/logo.png"
+                alt="Logo Câu lạc bộ Vovinam Phường Tân Sơn Nhất"
                 width={180}
                 height={180}
-                className="mx-auto h-44 w-44"
+                className="mx-auto h-44 w-44 object-contain"
               />
               <p className="mt-4 font-display text-xl font-bold text-[#145BD2]">
                 {clubConfig.name}

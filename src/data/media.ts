@@ -51,7 +51,7 @@ export const mediaItems: MediaItem[] = [
     id: "media-04",
     title: "Huy hiệu biểu trưng CLB Vovinam P. Tân Sơn Nhất",
     album: "Biểu tượng Võ đạo",
-    imageUrl: "/images/vovinam-emblem.svg",
+    imageUrl: "/images/logo.png",
     caption:
       "Biểu tượng khiên võ đạo kết hợp vòng tròn âm dương Nhu – Cương và lá tre truyền thống.",
     isSample: true,

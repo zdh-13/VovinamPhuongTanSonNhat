@@ -12,11 +12,11 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-3">
               <SafeImage
-                src="/images/vovinam-emblem.svg"
-                alt="Huy hiệu CLB Vovinam Phường Tân Sơn Nhất"
+                src="/images/logo.png"
+                alt="Logo CLB Vovinam Phường Tân Sơn Nhất"
                 width={44}
                 height={44}
-                className="h-11 w-11"
+                className="h-11 w-11 object-contain"
               />
               <div>
                 <h2 className="font-display text-lg font-bold text-[#FFFF00]">

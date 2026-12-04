@@ -73,11 +73,11 @@ export default function Navbar() {
         >
           <div className="rounded-lg border border-[#FFFF00]/50 bg-[#145BD2] p-1 transition group-hover:border-[#FFFF00]">
             <SafeImage
-              src="/images/vovinam-emblem.svg"
-              alt="Huy hiệu CLB Vovinam Phường Tân Sơn Nhất"
+              src="/images/logo.png"
+              alt="Logo CLB Vovinam Phường Tân Sơn Nhất"
               width={36}
               height={36}
-              className="h-8 w-8 shrink-0"
+              className="h-8 w-8 shrink-0 object-contain"
             />
           </div>
           <span className="font-display text-base font-extrabold tracking-wide whitespace-nowrap text-[#FFFF00] xl:hidden">
