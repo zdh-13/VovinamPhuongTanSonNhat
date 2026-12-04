@@ -1,78 +1,74 @@
 @import "tailwindcss";
 
 :root {
-  --color-background: #f7f8fa;
+  --color-background: #f5f7fa;
   --color-surface: #ffffff;
   --color-foreground: #0f172a;
   --color-muted: #475569;
   --color-primary: #145BD2;
-  --color-primary-dark: #145BD2;
+  --color-primary-dark: #0e439e;
   --color-on-primary: #ffffff;
-  --color-accent: #ca8a04;
+  --color-accent: #FFFF00;
   --color-accent-light: #FFFF00;
   --color-border: #e2e8f0;
+  --ease-apple: cubic-bezier(0.32, 0.72, 0, 1);
 }
 
 @theme inline {
   --color-background: var(--color-background);
   --color-foreground: var(--color-foreground);
-  --font-sans: "Times New Roman", Times, serif;
-  --font-display: "Times New Roman", Times, serif;
-  --font-serif: "Times New Roman", Times, serif;
-  --font-mono: "Times New Roman", Times, serif;
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: var(--font-be-vietnam-pro), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
 html {
   scroll-behavior: smooth;
-  font-size: 18px;
-  font-family: "Times New Roman", Times, serif;
+  font-size: 17px;
 }
 
 body {
   background-color: var(--color-background);
   color: var(--color-foreground);
-  font-family: "Times New Roman", Times, serif;
+  font-family: var(--font-sans);
   font-size: 1rem;
-  line-height: 1.7;
+  line-height: 1.65;
+  letter-spacing: 0em;
   -webkit-font-smoothing: antialiased;
 }
 
-/* Áp dụng phông chữ Times New Roman cho toàn bộ mọi phần tử trên trang web */
-*,
-*::before,
-*::after {
-  font-family: "Times New Roman", Times, serif;
-}
-
+/* Optical sizing & tracking theo Apple Typography */
 h1,
 h2,
 h3,
 h4,
 h5,
 h6 {
-  font-family: "Times New Roman", Times, serif;
-  letter-spacing: -0.01em;
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  letter-spacing: -0.025em;
+  line-height: 1.16;
 }
 
 @layer utilities {
-  /* Nhịp xuất hiện duy nhất cho Hero khi tải trang */
   .animate-hero-rise {
-    animation: hero-rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation: hero-rise 0.6s var(--ease-apple) both;
   }
 
   .animate-hero-rise-delay-1 {
-    animation: hero-rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+    animation: hero-rise 0.6s var(--ease-apple) 0.07s both;
   }
 
   .animate-hero-rise-delay-2 {
-    animation: hero-rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.16s both;
+    animation: hero-rise 0.6s var(--ease-apple) 0.14s both;
   }
 }
 
 @keyframes hero-rise {
   from {
     opacity: 0;
-    transform: translate3d(0, 14px, 0);
+    transform: translate3d(0, 12px, 0);
   }
   to {
     opacity: 1;
