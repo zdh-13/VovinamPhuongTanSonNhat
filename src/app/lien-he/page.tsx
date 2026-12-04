@@ -78,7 +78,7 @@ export default function ContactPage() {
                 <li>
                   •{" "}
                   {clubConfig.officialAddress ??
-                    "18 Xuân Hồng, Phường Tân Sơn Nhất"}
+                    "Trung tâm Cung ứng Dịch vụ công Phường Tân Sơn Nhất (18 Xuân Hồng, Phường Tân Sơn Nhất)"}
                 </li>
                 <li>• Trung tâm Cung ứng Dịch vụ công Phường Bảy Hiền — 292 Âu Cơ, Phường Bảy Hiền</li>
               </ul>

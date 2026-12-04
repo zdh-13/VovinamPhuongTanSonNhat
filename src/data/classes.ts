@@ -27,7 +27,8 @@ export const martialClasses: MartialClass[] = [
     status: "Đang chiêu sinh",
     scheduleSummary: "Thứ 2 – Thứ 4 – Thứ 6",
     timeSlot: "18:00 – 19:30",
-    location: "18 Xuân Hồng, Phường Tân Sơn Nhất",
+    location:
+      "Trung tâm Cung ứng Dịch vụ công Phường Tân Sơn Nhất (18 Xuân Hồng, Phường Tân Sơn Nhất)",
     contactPhone: "0932686725",
     contactPhoneDisplay: "0932 686 725 (HLV Nguyễn Thanh Bình)",
     description:
@@ -44,7 +45,8 @@ export const martialClasses: MartialClass[] = [
     status: "Đang chiêu sinh",
     scheduleSummary: "Thứ 3 – Thứ 5 – Thứ 7",
     timeSlot: "18:00 – 19:30",
-    location: "18 Xuân Hồng, Phường Tân Sơn Nhất",
+    location:
+      "Trung tâm Cung ứng Dịch vụ công Phường Tân Sơn Nhất (18 Xuân Hồng, Phường Tân Sơn Nhất)",
     contactPhone: "0347868339",
     contactPhoneDisplay: "0347 868 339 (HLV Nguyễn Công Minh)",
     description:

@@ -32,7 +32,7 @@ export const instructors: Instructor[] = [
     beltRank: "Hoàng đai Nhị cấp",
     beltColor: "yellow",
     experience: "Phụ trách giảng dạy định kỳ khung giờ 18:00 – 19:30",
-    bio: "Trực tiếp đứng lớp các buổi tối Thứ 2, Thứ 4, Thứ 6 tại điểm tập 18 Xuân Hồng, Phường Tân Sơn Nhất. Liên hệ: 0932 686 725.",
+    bio: "Trực tiếp đứng lớp các buổi tối Thứ 2, Thứ 4, Thứ 6 tại điểm tập Trung tâm Cung ứng Dịch vụ công Phường Tân Sơn Nhất (18 Xuân Hồng, Phường Tân Sơn Nhất). Liên hệ: 0932 686 725.",
     isSample: false,
   },
   {
@@ -42,7 +42,7 @@ export const instructors: Instructor[] = [
     beltRank: "Hoàng đai Nhị cấp",
     beltColor: "yellow",
     experience: "Phụ trách giảng dạy định kỳ khung giờ 18:00 – 19:30",
-    bio: "Trực tiếp đứng lớp các buổi tối Thứ 3, Thứ 5, Thứ 7 tại điểm tập 18 Xuân Hồng, Phường Tân Sơn Nhất.",
+    bio: "Trực tiếp đứng lớp các buổi tối Thứ 3, Thứ 5, Thứ 7 tại điểm tập Trung tâm Cung ứng Dịch vụ công Phường Tân Sơn Nhất (18 Xuân Hồng, Phường Tân Sơn Nhất).",
     isSample: false,
   },
   {

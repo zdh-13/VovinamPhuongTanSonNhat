@@ -12,20 +12,20 @@ const hotlineNumbers = [
   {
     phone: "0903322677",
     display: "0903 322 677",
-    label: "HLV Trưởng Tôn Nữ Quỳnh Mai",
+    label: "HLV Trưởng Võ sư Tôn Nữ Quỳnh Mai",
     note: "Phụ trách chuyên môn CLB Vovinam Phường Tân Sơn Nhất",
   },
   {
     phone: "0932686725",
     display: "0932 686 725",
     label: "HLV Nguyễn Thanh Bình",
-    note: "Ca Thứ 2 – 4 – 6 (18 Xuân Hồng)",
+    note: "Ca Thứ 2 – 4 – 6 — Trung tâm Cung ứng Dịch vụ công Phường Tân Sơn Nhất (18 Xuân Hồng, Phường Tân Sơn Nhất)",
   },
   {
     phone: "0347868339",
     display: "0347 868 339",
     label: "HLV Nguyễn Công Minh",
-    note: "Ca Thứ 3 – 5 – 7 (18 Xuân Hồng)",
+    note: "Ca Thứ 3 – 5 – 7 — Trung tâm Cung ứng Dịch vụ công Phường Tân Sơn Nhất (18 Xuân Hồng, Phường Tân Sơn Nhất)",
   },
   {
     phone: "0775102236",
@@ -95,11 +95,11 @@ export default function PhoneContactCard({
                     variant === "dark" ? "text-[#FFFF00]" : "text-[#145BD2]"
                   }`}
                 >
-                  {item.label === "HLV Trưởng Tôn Nữ Quỳnh Mai" ? (
+                  {item.label === "HLV Trưởng Võ sư Tôn Nữ Quỳnh Mai" ? (
                     <>
                       HLV Trưởng{" "}
                       <span className="inline-block whitespace-nowrap">
-                        Tôn Nữ Quỳnh Mai
+                        Võ sư Tôn Nữ Quỳnh Mai
                       </span>
                     </>
                   ) : (
