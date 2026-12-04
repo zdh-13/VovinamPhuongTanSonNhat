@@ -278,18 +278,50 @@ export default function HomePage() {
           {/* Tin nổi bật chính (7 cột) */}
           {leadArticle && (
             <article className="group flex flex-col overflow-hidden rounded-2xl border border-[#e2e8f0] bg-white shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md lg:col-span-7">
-              <Link
-                href={`/tin-tuc/${leadArticle.slug}`}
-                className="block overflow-hidden border-b border-[#e2e8f0]"
-              >
-                <SafeImage
-                  src={leadArticle.coverImage}
-                  alt={leadArticle.coverAlt}
-                  width={900}
-                  height={560}
-                  className="aspect-[16/10] w-full object-cover transition duration-300 group-hover:scale-[1.03]"
-                />
-              </Link>
+              {leadArticle.achievements && leadArticle.achievements.length > 0 ? (
+                <Link
+                  href={`/tin-tuc/${leadArticle.slug}`}
+                  className="grid grid-cols-1 gap-3 border-b border-[#e2e8f0] bg-[#f8fafc] p-4 sm:grid-cols-3"
+                >
+                  {leadArticle.achievements.map((item) => (
+                    <div
+                      key={item.athleteName}
+                      className="overflow-hidden rounded-xl border border-[#e2e8f0] bg-white"
+                    >
+                      <div className="overflow-hidden">
+                        <SafeImage
+                          src={item.image}
+                          alt={item.alt}
+                          width={480}
+                          height={360}
+                          className="aspect-[4/3] w-full object-cover object-top transition duration-300 group-hover:scale-[1.03]"
+                        />
+                      </div>
+                      <div className="p-2.5">
+                        <p className="text-sm font-bold leading-snug text-[#145BD2]">
+                          {item.athleteName}
+                        </p>
+                        <p className="mt-0.5 text-xs font-medium text-[#475569]">
+                          {item.medal}
+                        </p>
+                      </div>
+                    </div>
+                  ))}
+                </Link>
+              ) : (
+                <Link
+                  href={`/tin-tuc/${leadArticle.slug}`}
+                  className="block overflow-hidden border-b border-[#e2e8f0]"
+                >
+                  <SafeImage
+                    src={leadArticle.coverImage}
+                    alt={leadArticle.coverAlt}
+                    width={900}
+                    height={560}
+                    className="aspect-[16/10] w-full object-cover transition duration-300 group-hover:scale-[1.03]"
+                  />
+                </Link>
+              )}
               <div className="flex flex-1 flex-col p-7">
                 <div className="flex items-center justify-between gap-2 text-sm text-[#475569]">
                   <span className="rounded bg-[#eff6ff] px-3 py-0.5 font-semibold text-[#145BD2]">

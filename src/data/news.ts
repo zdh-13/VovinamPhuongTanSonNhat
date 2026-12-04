@@ -4,6 +4,14 @@ export type NewsCategory =
   | "Kiến thức Võ đạo"
   | "Sự kiện & Thi đấu";
 
+export interface AchievementItem {
+  athleteName: string;
+  medal: string;
+  eventDetail: string;
+  image: string;
+  alt: string;
+}
+
 export interface NewsArticle {
   slug: string;
   title: string;
@@ -12,6 +20,7 @@ export interface NewsArticle {
   excerpt: string;
   coverImage: string;
   coverAlt: string;
+  achievements?: AchievementItem[];
   gallery?: Array<{
     src: string;
     alt: string;
@@ -32,25 +41,31 @@ export const newsArticles: NewsArticle[] = [
     coverImage: "/images/events/dai-hoi-sv-toan-quoc-vi-2026/quy-nhi.jpg",
     coverAlt:
       "VĐV Nguyễn Thuỷ Quý Nhi tại Giải Đại hội Sinh viên Toàn quốc lần thứ VI năm 2026",
-    gallery: [
+    achievements: [
       {
-        src: "/images/events/dai-hoi-sv-toan-quoc-vi-2026/quy-nhi.jpg",
+        athleteName: "VĐV Nguyễn Thuỷ Quý Nhi",
+        medal: "Huy chương Bạc",
+        eventDetail: "Nội dung Đối kháng 60 - 65kg nữ (hệ phong trào)",
+        image: "/images/events/dai-hoi-sv-toan-quoc-vi-2026/quy-nhi.jpg",
         alt: "VĐV Nguyễn Thuỷ Quý Nhi – Huy chương Bạc nội dung Đối kháng 60 - 65kg nữ (hệ phong trào)",
       },
       {
-        src: "/images/events/dai-hoi-sv-toan-quoc-vi-2026/ngoc-van.jpg",
-        alt: "VĐV Phạm Ngọc Vân – Huy chương Bạc nội dung Đối kháng 55 - 60kg nữ (hệ nâng cao)",
+        athleteName: "VĐV Phạm Ngọc Vân",
+        medal: "Huy chương Bạc",
+        eventDetail: "Nội dung Đối kháng 55 - 60kg nữ (Hệ nâng cao)",
+        image: "/images/events/dai-hoi-sv-toan-quoc-vi-2026/ngoc-van.jpg",
+        alt: "VĐV Phạm Ngọc Vân – Huy chương Bạc nội dung Đối kháng 55 - 60kg nữ (Hệ nâng cao)",
       },
       {
-        src: "/images/events/dai-hoi-sv-toan-quoc-vi-2026/tan-ky.jpg",
+        athleteName: "VĐV Nguyễn Tấn Kỳ",
+        medal: "Huy chương Bạc",
+        eventDetail: "Nội dung Đối kháng 65 - 70kg nam (hệ phong trào)",
+        image: "/images/events/dai-hoi-sv-toan-quoc-vi-2026/tan-ky.jpg",
         alt: "VĐV Nguyễn Tấn Kỳ – Huy chương Bạc nội dung Đối kháng 65 - 70kg nam (hệ phong trào)",
       },
     ],
     content: [
-      "Tại Giải Đại hội Sinh viên Toàn quốc lần thứ VI năm 2026, các vận động viên của Câu lạc bộ Vovinam Phường Tân Sơn Nhất đã thi đấu đầy nỗ lực, bản lĩnh và đạt thành tích đáng tự hào ở nội dung đối kháng:",
-      "• VĐV Nguyễn Thuỷ Quý Nhi – Huy chương Bạc nội dung Đối kháng 60 - 65kg nữ (hệ phong trào).",
-      "• VĐV Phạm Ngọc Vân – Huy chương Bạc nội dung Đối kháng 55 - 60kg nữ (Hệ nâng cao).",
-      "• VĐV Nguyễn Tấn Kỳ – Huy chương Bạc nội dung Đối kháng 65 - 70kg nam (hệ phong trào).",
+      "Tại Giải Đại hội Sinh viên Toàn quốc lần thứ VI năm 2026, các vận động viên của Câu lạc bộ Vovinam Phường Tân Sơn Nhất đã thi đấu đầy nỗ lực, bản lĩnh và ghi dấu ấn với 3 tấm Huy chương Bạc ở các hạng cân đối kháng.",
       "Xin chúc mừng các vận động viên đã mang về niềm tự hào cho tập thể Câu lạc bộ Vovinam Phường Tân Sơn Nhất, đồng thời tiếp thêm động lực cho phong trào tập luyện và thi đấu Vovinam tại địa phương.",
     ],
     isSample: false,
