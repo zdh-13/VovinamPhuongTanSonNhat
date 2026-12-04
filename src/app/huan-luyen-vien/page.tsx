@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Award, BookOpen, ShieldCheck } from "lucide-react";
+import { Award, BookOpen } from "lucide-react";
 import PageHeader from "@/components/PageHeader";
 import { instructors } from "@/data/instructors";
 import PhoneContactCard from "@/components/PhoneContactCard";
@@ -27,15 +27,6 @@ export default function InstructorsPage() {
       />
 
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
-        <div className="mb-8 flex items-start gap-3 rounded-xl border border-[#e2e8f0] bg-white p-5 text-base text-[#334155]">
-          <ShieldCheck className="mt-1 h-5 w-5 shrink-0 text-[#145BD2]" aria-hidden="true" />
-          <p>
-            Nhằm tôn trọng quyền riêng tư cá nhân, trang này chỉ hiển thị thông
-            tin chuyên môn dạng văn bản khi được phép công bố và{" "}
-            <strong>không đăng tải ảnh chân dung hay ảnh đại diện cá nhân</strong>.
-            Danh sách chính thức sẽ được cập nhật khi Ban Chủ nhiệm CLB xác nhận.
-          </p>
-        </div>
 
         {instructors.length === 0 ? (
           <div className="rounded-xl border border-[#e2e8f0] bg-white p-8 text-center text-base text-[#475569]">

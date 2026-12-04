@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone, ShieldCheck } from "lucide-react";
+import { Phone } from "lucide-react";
 import { clubConfig } from "@/data/club-config";
 import SafeImage from "@/components/SafeImage";
 
@@ -119,13 +119,7 @@ export default function Footer() {
                 </p>
               )}
 
-              <div className="flex items-start gap-2 pt-1 text-sm text-slate-200">
-                <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#FFFF00]" aria-hidden="true" />
-                <span>
-                  Trang web chỉ cung cấp thông tin công khai, không thu thập hay
-                  lưu trữ dữ liệu cá nhân.
-                </span>
-              </div>
+
             </div>
           </div>
         </div>
