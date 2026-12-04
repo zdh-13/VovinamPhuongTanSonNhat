@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Award, BookOpen } from "lucide-react";
+import { BookOpen } from "lucide-react";
 import PageHeader from "@/components/PageHeader";
 import { instructors } from "@/data/instructors";
 import PhoneContactCard from "@/components/PhoneContactCard";
@@ -8,13 +8,7 @@ import PhoneContactCard from "@/components/PhoneContactCard";
 export const metadata: Metadata = {
   title: "Đội ngũ Huấn luyện viên",
   description:
-    "Thông tin chuyên môn, cấp đai và kinh nghiệm giảng dạy của đội ngũ Huấn luyện viên CLB Vovinam Phường Tân Sơn Nhất.",
-};
-
-const beltStyles = {
-  yellow: "bg-[#FFFF00] text-[#EF4444] border border-[#EF4444]/30",
-  red: "bg-[#EF4444] text-white",
-  blue: "bg-[#145BD2] text-white",
+    "Thông tin giới thiệu đội ngũ Huấn luyện viên phụ trách giảng dạy tại CLB Vovinam Phường Tân Sơn Nhất.",
 };
 
 export default function InstructorsPage() {
@@ -22,12 +16,11 @@ export default function InstructorsPage() {
     <div>
       <PageHeader
         title="Đội ngũ Huấn luyện viên"
-        subtitle="Thông tin giới thiệu chuyên môn, cấp đai và kinh nghiệm hướng dẫn của các Huấn luyện viên phụ trách giảng dạy tại CLB."
+        subtitle="Thông tin giới thiệu đội ngũ Huấn luyện viên phụ trách giảng dạy tại CLB."
         breadcrumbLabel="Huấn luyện viên"
       />
 
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
-
         {instructors.length === 0 ? (
           <div className="rounded-xl border border-[#e2e8f0] bg-white p-8 text-center text-base text-[#475569]">
             Thông tin đội ngũ Huấn luyện viên hiện chưa được cập nhật.
@@ -40,23 +33,7 @@ export default function InstructorsPage() {
                 className="flex flex-col justify-between rounded-xl border border-[#e2e8f0] bg-white p-6 shadow-sm"
               >
                 <div>
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span
-                      className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1 text-sm font-bold ${
-                        beltStyles[hlv.beltColor]
-                      }`}
-                    >
-                      <Award className="h-4 w-4" aria-hidden="true" />
-                      {hlv.beltRank}
-                    </span>
-                    {hlv.isSample && (
-                      <span className="text-sm italic text-[#854d0e]">
-                        [Hồ sơ mẫu]
-                      </span>
-                    )}
-                  </div>
-
-                  <h2 className="mt-4 font-display text-xl font-bold text-[#145BD2]">
+                  <h2 className="font-display text-xl font-bold text-[#145BD2]">
                     {hlv.fullName}
                   </h2>
                   <p className="mt-1.5 text-base font-semibold text-[#145BD2]">

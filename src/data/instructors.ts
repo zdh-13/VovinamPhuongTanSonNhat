@@ -17,6 +17,14 @@ export interface Instructor {
  */
 export const instructors: Instructor[] = [
   {
+    id: "vs-ton-nu-quynh-mai",
+    fullName: "Võ sư Tôn Nữ Quỳnh Mai",
+    position: "HLV Trưởng — CLB Vovinam Phường Tân Sơn Nhất",
+    beltRank: "HLV Trưởng",
+    beltColor: "red",
+    isSample: false,
+  },
+  {
     id: "hlv-nguyen-thanh-binh",
     fullName: "HLV Nguyễn Thanh Bình",
     position: "Huấn luyện viên phụ trách Ca Thứ 2 – Thứ 4 – Thứ 6",
@@ -55,10 +63,11 @@ export const instructors: Instructor[] = [
   {
     id: "hlv-tran-viet-tai",
     fullName: "HLV Trần Việt Tài",
-    position: "Huấn luyện viên phụ trách lớp Thứ 2 – 4 – 6 & Thứ 3 – 5 – 7 (Nhà Thiếu Nhi)",
+    position:
+      "Huấn luyện viên phụ trách lớp Thứ 2 – 4 – 6 & Thứ 3 – 5 – 7 (Trung tâm Cung ứng Dịch vụ công Phường Bảy Hiền)",
     beltRank: "Hoàng đai Nhị cấp",
     beltColor: "yellow",
-    bio: "Trực tiếp đứng lớp tại Nhà Thiếu Nhi — 292 Âu Cơ, Phường Bảy Hiền. Liên hệ: 0775 102 236.",
+    bio: "Trực tiếp đứng lớp tại Trung tâm Cung ứng Dịch vụ công Phường Bảy Hiền — 292 Âu Cơ, Phường Bảy Hiền. Liên hệ: 0775 102 236.",
     isSample: false,
   },
   {

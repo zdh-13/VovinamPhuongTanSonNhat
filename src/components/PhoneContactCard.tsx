@@ -12,20 +12,20 @@ const hotlineNumbers = [
   {
     phone: "0932686725",
     display: "0932 686 725",
-    label: "Thầy Bình",
+    label: "HLV Nguyễn Thanh Bình",
     note: "Ca Thứ 2 – 4 – 6 (18 Xuân Hồng)",
   },
   {
     phone: "0347868339",
     display: "0347 868 339",
-    label: "Thầy Minh",
+    label: "HLV Nguyễn Công Minh",
     note: "Ca Thứ 3 – 5 – 7 (18 Xuân Hồng)",
   },
   {
     phone: "0775102236",
     display: "0775 102 236",
-    label: "Thầy Tài",
-    note: "Nhà Thiếu Nhi (292 Âu Cơ)",
+    label: "HLV Trần Việt Tài",
+    note: "Trung tâm Cung ứng Dịch vụ công Phường Bảy Hiền (292 Âu Cơ)",
   },
 ];
 
