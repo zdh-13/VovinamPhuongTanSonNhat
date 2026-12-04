@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 const beltStyles = {
-  yellow: "bg-[#FFFF00] text-[#145BD2]",
+  yellow: "bg-[#FFFF00] text-[#EF4444] border border-[#EF4444]/30",
   red: "bg-[#EF4444] text-white",
   blue: "bg-[#145BD2] text-white",
 };
