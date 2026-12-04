@@ -105,6 +105,20 @@ export default function Footer() {
                   "Đang cập nhật địa chỉ chính thức tại Phường Tân Sơn Nhất."}
               </p>
 
+              {clubConfig.socialLinks.tiktok && (
+                <p className="text-sm leading-relaxed text-slate-200">
+                  Kênh TikTok CLB:{" "}
+                  <a
+                    href={clubConfig.socialLinks.tiktok}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-bold text-[#FFFF00] underline hover:text-white"
+                  >
+                    @clb_vovinam_tanbinh
+                  </a>
+                </p>
+              )}
+
               <div className="flex items-start gap-2 pt-1 text-sm text-slate-200">
                 <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#FFFF00]" aria-hidden="true" />
                 <span>

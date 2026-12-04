@@ -72,12 +72,25 @@ export default function ContactPage() {
                 <MapPin className="h-6 w-6" aria-hidden="true" />
               </div>
               <h2 className="mt-4 font-display text-xl font-bold text-[#145BD2]">
-                Địa điểm sinh hoạt
+                Địa điểm sinh hoạt & Kênh TikTok
               </h2>
               <p className="mt-2.5 text-base leading-relaxed text-[#334155]">
                 {clubConfig.officialAddress ??
                   "Địa chỉ điểm tập chính thức tại Phường Tân Sơn Nhất đang được Ban Chủ nhiệm CLB cập nhật và sẽ công bố ngay sau khi hoàn tất xác nhận."}
               </p>
+              {clubConfig.socialLinks.tiktok && (
+                <p className="mt-3 text-base text-[#334155]">
+                  TikTok CLB:{" "}
+                  <a
+                    href={clubConfig.socialLinks.tiktok}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-bold text-[#145BD2] underline hover:opacity-80"
+                  >
+                    @clb_vovinam_tanbinh
+                  </a>
+                </p>
+              )}
             </div>
 
             <div className="rounded-xl border border-[#e2e8f0] bg-white p-7 shadow-sm">

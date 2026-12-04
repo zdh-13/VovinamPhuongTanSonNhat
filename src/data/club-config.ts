@@ -28,6 +28,7 @@ export interface ClubConfig {
   socialLinks: {
     facebook: string | null;
     youtube: string | null;
+    tiktok: string | null;
   };
 }
 
@@ -37,8 +38,8 @@ export const clubConfig: ClubConfig = {
   tagline: "Võ Việt — Tự hào tinh thần Việt Nam.",
   description:
     "Trang thông tin chính thức giới thiệu Câu lạc bộ Vovinam Phường Tân Sơn Nhất, nơi rèn luyện sức khỏe, kỹ năng tự vệ và hun đúc tinh thần Việt Võ Đạo cho mọi lứa tuổi.",
-  officialPhone: null,
-  officialPhoneDisplay: null,
+  officialPhone: "0347868339",
+  officialPhoneDisplay: "0347 868 339 (Thầy Minh)",
   officialAddress: "18 Xuân Hồng, Phường Tân Sơn Nhất",
   scheduleNotice:
     "Điểm tập chính thức tại 18 Xuân Hồng, Phường Tân Sơn Nhất gồm 2 ca học: Thứ 2 – 4 – 6 (18:00 – 19:30, HLV Nguyễn Thanh Bình) và Thứ 3 – 5 – 7 (18:00 – 19:30, HLV Nguyễn Công Minh).",
@@ -46,6 +47,7 @@ export const clubConfig: ClubConfig = {
   socialLinks: {
     facebook: null,
     youtube: null,
+    tiktok: "https://www.tiktok.com/@clb_vovinam_tanbinh?_r=1&_t=ZS-9Bw41dt4Yrc",
   },
 };
 
