@@ -68,7 +68,7 @@ export default function Navbar() {
         {/* Thương hiệu CLB — 1 hàng duy nhất */}
         <Link
           href="/"
-          className="group flex min-h-[44px] shrink-0 items-center gap-2.5 whitespace-nowrap rounded-lg px-2 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFF00]"
+          className="group flex min-h-[44px] shrink-0 items-center gap-2.5 rounded-lg px-2 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFF00]"
           onClick={() => setMobileOpen(false)}
         >
           <div className="rounded-lg border border-[#FFFF00]/50 bg-[#145BD2] p-1 transition group-hover:border-[#FFFF00]">
@@ -80,8 +80,10 @@ export default function Navbar() {
               className="h-8 w-8 shrink-0 object-contain"
             />
           </div>
-          <span className="font-display text-base font-extrabold tracking-wide whitespace-nowrap text-[#FFFF00] xl:hidden">
-            Vovinam TSN
+          <span className="font-display text-[15px] font-extrabold leading-tight tracking-wide text-[#FFFF00] xl:hidden">
+            Vovinam
+            <br className="sm:hidden lg:block" />{" "}
+            <span className="whitespace-nowrap">Phường Tân Sơn Nhất</span>
           </span>
           <span className="hidden font-display text-base font-extrabold tracking-wide whitespace-nowrap text-[#FFFF00] xl:inline">
             Vovinam P. Tân Sơn Nhất
