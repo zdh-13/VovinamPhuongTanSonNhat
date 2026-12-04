@@ -14,7 +14,6 @@ import {
   Users,
   X,
 } from "lucide-react";
-import { clubConfig } from "@/data/club-config";
 import SafeImage from "@/components/SafeImage";
 import LiquidGlassSpotlightNavigation, {
   type SpotlightItem,
@@ -65,7 +64,7 @@ export default function Navbar() {
       <div className="h-1 w-full bg-[#FFFF00]" />
 
       <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-4 px-4 py-2 sm:px-6 lg:px-8">
-        {/* Thương hiệu CLB — 1 hàng duy nhất */}
+        {/* Thương hiệu CLB */}
         <Link
           href="/"
           className="group flex min-h-[44px] shrink-0 items-center gap-2.5 rounded-lg px-2 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFF00]"
@@ -122,20 +121,16 @@ export default function Navbar() {
           />
         </div>
 
-        {/* Nút gọi nhanh chỉ hiển thị khi đã có số điện thoại chính thức */}
-        {clubConfig.officialPhone && (
-          <div className="hidden shrink-0 items-center xl:flex">
-            <a
-              href={`tel:${clubConfig.officialPhone.replace(/\s+/g, "")}`}
-              className="inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-xl bg-[#FFFF00] px-4 py-2 text-[14px] font-bold text-[#145BD2] shadow transition hover:bg-[#ffff66] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
-            >
-              <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
-              <span className="whitespace-nowrap">
-                {clubConfig.officialPhoneDisplay ?? clubConfig.officialPhone}
-              </span>
-            </a>
-          </div>
-        )}
+        {/* Nút Liên hệ trên thanh dock */}
+        <div className="hidden shrink-0 items-center xl:flex">
+          <Link
+            href="/lien-he"
+            className="inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-xl bg-[#FFFF00] px-4 py-2 text-[14px] font-bold text-[#145BD2] shadow transition hover:bg-[#ffff66] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+          >
+            <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
+            <span className="whitespace-nowrap">Liên hệ</span>
+          </Link>
+        </div>
 
         {/* Nút mở menu di động */}
         <button

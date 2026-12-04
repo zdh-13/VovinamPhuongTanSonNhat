@@ -34,7 +34,7 @@ export default function AboutPage() {
             </p>
             <p className="mt-3 text-lg leading-relaxed text-[#334155]">
               Hướng đến đối tượng học sinh, sinh viên, người đi làm và các em nhỏ
-              từ 6 đến 35 tuổi, câu lạc bộ chú trọng truyền đạt kỹ thuật Vovinam
+              từ 4 tuổi trở lên, câu lạc bộ chú trọng truyền đạt kỹ thuật Vovinam
               chuẩn mực kết hợp rèn luyện sức khỏe, phản xạ tự vệ và tác phong
               kỷ luật.
             </p>

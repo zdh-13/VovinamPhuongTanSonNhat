@@ -44,7 +44,7 @@ export default function ContactPage() {
             <ul className="mt-4 space-y-3 text-base text-[#0f172a]">
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#145BD2]" aria-hidden="true" />
-                <span>Độ tuổi của người đăng ký tập luyện (từ 6–35 tuổi).</span>
+                <span>Độ tuổi của người đăng ký tập luyện (từ 4 tuổi trở lên).</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#145BD2]" aria-hidden="true" />

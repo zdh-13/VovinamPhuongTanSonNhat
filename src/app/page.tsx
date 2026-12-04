@@ -55,7 +55,7 @@ export default function HomePage() {
               className={`animate-hero-rise-delay-1 mt-5 max-w-xl text-lg leading-relaxed text-[#334155] ${guard}`}
             >
               Môi trường rèn luyện Vovinam – Việt Võ Đạo dành cho thiếu nhi, học
-              sinh, sinh viên và người đi làm (6–35 tuổi) tại Phường Tân Sơn
+              sinh, sinh viên và người đi làm (từ 4 tuổi trở lên) tại Phường Tân Sơn
               Nhất. Tra cứu lớp học, lịch tập và liên hệ trực tiếp qua điện
               thoại.
             </p>
