@@ -179,7 +179,7 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
                     >
                       <Phone className="h-4 w-4 text-[#FFFF00]" aria-hidden="true" />
                       <span>
-                        Gọi hỏi lớp học:{" "}
+                        Đăng kí lớp học:{" "}
                         {clubConfig.officialPhoneDisplay ?? clubConfig.officialPhone}
                       </span>
                     </a>
