@@ -23,7 +23,7 @@ export const instructors: Instructor[] = [
     beltRank: "Hoàng đai Nhị cấp",
     beltColor: "yellow",
     experience: "Phụ trách giảng dạy định kỳ khung giờ 18:00 – 19:30",
-    bio: "Trực tiếp đứng lớp các buổi tối Thứ 2, Thứ 4, Thứ 6 tại điểm tập 18 Xuân Hồng, Phường Tân Sơn Nhất.",
+    bio: "Trực tiếp đứng lớp các buổi tối Thứ 2, Thứ 4, Thứ 6 tại điểm tập 18 Xuân Hồng, Phường Tân Sơn Nhất. Liên hệ: 0932 686 725.",
     isSample: false,
   },
   {
@@ -55,9 +55,10 @@ export const instructors: Instructor[] = [
   {
     id: "hlv-tran-viet-tai",
     fullName: "HLV Trần Việt Tài",
-    position: "Huấn luyện viên CLB Vovinam Phường Tân Sơn Nhất",
+    position: "Huấn luyện viên phụ trách lớp Thứ 2 – 4 – 6 & Thứ 3 – 5 – 7 (Nhà Thiếu Nhi)",
     beltRank: "Hoàng đai Nhị cấp",
     beltColor: "yellow",
+    bio: "Trực tiếp đứng lớp tại Nhà Thiếu Nhi — 292 Âu Cơ, Phường Bảy Hiền. Liên hệ: 0775 102 236.",
     isSample: false,
   },
   {

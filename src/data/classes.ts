@@ -8,8 +8,10 @@ export interface MartialClass {
   ageRange: string;
   status: ClassStatus;
   scheduleSummary: string;
-  timeSlot: string;
+  timeSlot?: string;
   location: string;
+  contactPhone?: string;
+  contactPhoneDisplay?: string;
   description: string;
   curriculum: string[];
   isSample: boolean;
@@ -26,6 +28,8 @@ export const martialClasses: MartialClass[] = [
     scheduleSummary: "Thứ 2 – Thứ 4 – Thứ 6",
     timeSlot: "18:00 – 19:30",
     location: "18 Xuân Hồng, Phường Tân Sơn Nhất",
+    contactPhone: "0932686725",
+    contactPhoneDisplay: "0932 686 725 (Thầy Bình)",
     description:
       "Ca tập chính thức tối Thứ 2, 4, 6 do HLV Nguyễn Thanh Bình trực tiếp phụ trách, phù hợp cho học viên mới nhập môn lẫn môn sinh rèn luyện nâng cao thể lực và kỹ thuật Vovinam.",
     curriculum: [],
@@ -41,8 +45,42 @@ export const martialClasses: MartialClass[] = [
     scheduleSummary: "Thứ 3 – Thứ 5 – Thứ 7",
     timeSlot: "18:00 – 19:30",
     location: "18 Xuân Hồng, Phường Tân Sơn Nhất",
+    contactPhone: "0347868339",
+    contactPhoneDisplay: "0347 868 339 (Thầy Minh)",
     description:
       "Ca tập chính thức tối Thứ 3, 5, 7 do HLV Nguyễn Công Minh trực tiếp hướng dẫn, giúp học sinh, sinh viên và người đi làm rèn luyện sức khỏe, kỷ luật và kỹ năng tự vệ.",
+    curriculum: [],
+    isSample: false,
+  },
+  {
+    id: "nha-thieu-nhi-2-4-6",
+    name: "Lớp Vovinam Thứ 2 – 4 – 6 (Nhà Thiếu Nhi)",
+    instructor: "HLV Trần Việt Tài",
+    targetGroup: "Thiếu nhi, Thanh thiếu niên & Người lớn",
+    ageRange: "6 – 35 tuổi",
+    status: "Đang chiêu sinh",
+    scheduleSummary: "Thứ 2 – Thứ 4 – Thứ 6",
+    location: "Nhà Thiếu Nhi — 292 Âu Cơ, Phường Bảy Hiền",
+    contactPhone: "0775102236",
+    contactPhoneDisplay: "0775 102 236 (HLV Trần Việt Tài)",
+    description:
+      "Lớp tập Thứ 2, 4, 6 do HLV Trần Việt Tài trực tiếp đứng lớp tại Nhà Thiếu Nhi, 292 Âu Cơ, Phường Bảy Hiền.",
+    curriculum: [],
+    isSample: false,
+  },
+  {
+    id: "nha-thieu-nhi-3-5-7",
+    name: "Lớp Vovinam Thứ 3 – 5 – 7 (Nhà Thiếu Nhi)",
+    instructor: "HLV Trần Việt Tài",
+    targetGroup: "Thiếu nhi, Thanh thiếu niên & Người lớn",
+    ageRange: "6 – 35 tuổi",
+    status: "Đang chiêu sinh",
+    scheduleSummary: "Thứ 3 – Thứ 5 – Thứ 7",
+    location: "Nhà Thiếu Nhi — 292 Âu Cơ, Phường Bảy Hiền",
+    contactPhone: "0775102236",
+    contactPhoneDisplay: "0775 102 236 (HLV Trần Việt Tài)",
+    description:
+      "Lớp tập Thứ 3, 5, 7 do HLV Trần Việt Tài trực tiếp đứng lớp tại Nhà Thiếu Nhi, 292 Âu Cơ, Phường Bảy Hiền.",
     curriculum: [],
     isSample: false,
   },

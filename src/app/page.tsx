@@ -24,7 +24,7 @@ const guard =
   "[text-shadow:0_0_6px_var(--color-background),0_0_14px_var(--color-background),0_0_30px_var(--color-background),0_0_52px_var(--color-background)]";
 
 export default function HomePage() {
-  const featuredClasses = martialClasses.slice(0, 3);
+  const featuredClasses = martialClasses;
   const leadArticle = newsArticles[0];
   const secondaryArticles = newsArticles.slice(1, 3);
 
@@ -233,11 +233,20 @@ export default function HomePage() {
                 </div>
 
                 <div className="rounded-xl border border-[#e2e8f0] bg-white p-4 text-sm text-[#334155] md:col-span-4">
-                  <p className="font-bold text-[#0f172a]">{cls.scheduleSummary} · {cls.timeSlot}</p>
+                  <p className="font-bold text-[#0f172a]">
+                    {cls.timeSlot
+                      ? `${cls.scheduleSummary} · ${cls.timeSlot}`
+                      : cls.scheduleSummary}
+                  </p>
                   {cls.instructor && (
                     <p className="mt-1 font-semibold text-[#145BD2]">{cls.instructor}</p>
                   )}
                   <p className="mt-1 text-[#475569]">{cls.location}</p>
+                  {cls.contactPhoneDisplay && (
+                    <p className="mt-1 font-medium text-[#0f172a]">
+                      SĐT: {cls.contactPhoneDisplay}
+                    </p>
+                  )}
                 </div>
               </article>
             ))}

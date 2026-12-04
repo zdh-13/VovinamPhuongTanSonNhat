@@ -144,13 +144,15 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
                         {cls.scheduleSummary}
                       </span>
                     </div>
-                    <div className="flex items-start gap-2.5">
-                      <Clock className="mt-1 h-4 w-4 shrink-0 text-[#145BD2]" aria-hidden="true" />
-                      <span>
-                        <strong className="text-[#0f172a]">Khung giờ:</strong>{" "}
-                        {cls.timeSlot}
-                      </span>
-                    </div>
+                    {cls.timeSlot && (
+                      <div className="flex items-start gap-2.5">
+                        <Clock className="mt-1 h-4 w-4 shrink-0 text-[#145BD2]" aria-hidden="true" />
+                        <span>
+                          <strong className="text-[#0f172a]">Khung giờ:</strong>{" "}
+                          {cls.timeSlot}
+                        </span>
+                      </div>
+                    )}
                     <div className="flex items-start gap-2.5">
                       <MapPin className="mt-1 h-4 w-4 shrink-0 text-[#145BD2]" aria-hidden="true" />
                       <span>
@@ -172,15 +174,18 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
                         đang chiêu sinh khác.
                       </span>
                     </div>
-                  ) : clubConfig.officialPhone ? (
+                  ) : (cls.contactPhone ?? clubConfig.officialPhone) ? (
                     <a
-                      href={`tel:${clubConfig.officialPhone.replace(/\s+/g, "")}`}
+                      href={`tel:${(cls.contactPhone ?? clubConfig.officialPhone)!.replace(/\s+/g, "")}`}
                       className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#145BD2] px-5 py-2.5 text-base font-bold text-white transition hover:bg-[#145BD2]"
                     >
                       <Phone className="h-4 w-4 text-[#FFFF00]" aria-hidden="true" />
                       <span>
                         Đăng kí lớp học:{" "}
-                        {clubConfig.officialPhoneDisplay ?? clubConfig.officialPhone}
+                        {cls.contactPhoneDisplay ??
+                          cls.contactPhone ??
+                          clubConfig.officialPhoneDisplay ??
+                          clubConfig.officialPhone}
                       </span>
                     </a>
                   ) : (
