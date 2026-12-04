@@ -10,6 +10,12 @@ interface PhoneContactCardProps {
 
 const hotlineNumbers = [
   {
+    phone: "0903322677",
+    display: "0903 322 677",
+    label: "HLV Trưởng Tôn Nữ Quỳnh Mai",
+    note: "Phụ trách chuyên môn CLB Vovinam Phường Tân Sơn Nhất",
+  },
+  {
     phone: "0932686725",
     display: "0932 686 725",
     label: "HLV Nguyễn Thanh Bình",
@@ -71,7 +77,7 @@ export default function PhoneContactCard({
         </Link>
       </div>
 
-      <div className="mt-4 grid gap-3 sm:grid-cols-3">
+      <div className="mt-4 grid gap-3 sm:grid-cols-2">
         {hotlineNumbers.map((item) => {
           const isCopied = copiedPhone === item.phone;
           return (
