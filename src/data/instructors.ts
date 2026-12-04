@@ -84,4 +84,12 @@ export const instructors: Instructor[] = [
     beltColor: "yellow",
     isSample: false,
   },
+  {
+    id: "hlv-nguyen-tan-ky",
+    fullName: "HLV Nguyễn Tấn Kỳ",
+    position: "Huấn luyện viên CLB Vovinam Phường Tân Sơn Nhất",
+    beltRank: "Hoàng đai Nhất cấp",
+    beltColor: "yellow",
+    isSample: false,
+  },
 ];
