@@ -74,10 +74,6 @@ export default function InstructorsPage() {
 
                   <div className="mt-4 space-y-3 border-t border-[#e2e8f0] pt-4 text-base text-[#334155]">
                     <p>
-                      <strong className="text-[#0f172a]">Chuyên môn:</strong>{" "}
-                      {hlv.specialization}
-                    </p>
-                    <p>
                       <strong className="text-[#0f172a]">Kinh nghiệm:</strong>{" "}
                       {hlv.experience}
                     </p>

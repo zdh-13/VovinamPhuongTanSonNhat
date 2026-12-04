@@ -26,7 +26,7 @@ const guard =
 export default function HomePage() {
   const featuredClasses = martialClasses.slice(0, 3);
   const leadArticle = newsArticles[1]; // Kỳ thi thăng cấp Khóa 2 năm 2026
-  const secondaryArticles = [newsArticles[0], newsArticles[2]]; // Tri ân 20/11/2026 & Cương nhu phối triển
+  const secondaryArticles = newsArticles[0] ? [newsArticles[0]] : []; // Tri ân 20/11/2026
 
   return (
     <div>

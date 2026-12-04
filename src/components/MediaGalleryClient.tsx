@@ -52,6 +52,14 @@ export default function MediaGalleryClient({ items }: MediaGalleryClientProps) {
       ? items.length
       : items.filter((i) => i.album === album).length;
 
+  if (items.length === 0) {
+    return (
+      <div className="rounded-xl border border-[#e2e8f0] bg-white p-10 text-center text-base text-[#475569]">
+        Thư viện hình ảnh đang được Ban Chủ nhiệm CLB cập nhật và sẽ đăng tải trong thời gian tới.
+      </div>
+    );
+  }
+
   return (
     <div>
       {/* Bộ lọc album */}
