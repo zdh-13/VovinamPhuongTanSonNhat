@@ -42,7 +42,7 @@ export const clubConfig: ClubConfig = {
   officialAddress: "18 Xuân Hồng, Phường Tân Sơn Nhất",
   scheduleNotice:
     "Điểm tập chính thức tại 18 Xuân Hồng, Phường Tân Sơn Nhất gồm 2 ca học: Thứ 2 – 4 – 6 (18:00 – 19:30, HLV Nguyễn Thanh Bình) và Thứ 3 – 5 – 7 (18:00 – 19:30, HLV Nguyễn Công Minh).",
-  isSampleMode: true,
+  isSampleMode: false,
   socialLinks: {
     facebook: null,
     youtube: null,

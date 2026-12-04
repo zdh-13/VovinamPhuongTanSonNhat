@@ -39,6 +39,13 @@ export default function AboutPage() {
               kỷ luật.
             </p>
 
+            <div className="mt-5 rounded-xl border border-[#145BD2]/20 bg-[#eff6ff] p-4 text-base text-[#0f172a]">
+              <p className="font-bold text-[#145BD2]">
+                Chưởng Bộ môn Vovinam Phường Tân Sơn Nhất:{" "}
+                <span className="text-[#0f172a]">Võ sư Tôn Nữ Quỳnh Mai</span>
+              </p>
+            </div>
+
             <ul className="mt-6 space-y-3 text-base text-[#0f172a]">
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#145BD2]" aria-hidden="true" />
@@ -74,6 +81,9 @@ export default function AboutPage() {
               />
               <p className="mt-4 font-display text-xl font-bold text-[#145BD2]">
                 {clubConfig.name}
+              </p>
+              <p className="mt-1 text-base font-semibold text-[#0f172a]">
+                Chưởng Bộ môn: Võ sư Tôn Nữ Quỳnh Mai
               </p>
               <p className="mt-1.5 text-base font-medium text-[#a16207]">
                 {clubConfig.tagline}
