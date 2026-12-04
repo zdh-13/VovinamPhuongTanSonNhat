@@ -99,11 +99,14 @@ export default function Footer() {
                 </p>
               )}
 
-              <p className="text-sm leading-relaxed text-slate-200">
-                Địa điểm:{" "}
-                {clubConfig.officialAddress ??
-                  "Đang cập nhật địa chỉ chính thức tại Phường Tân Sơn Nhất."}
-              </p>
+              <div className="space-y-1 text-sm leading-relaxed text-slate-200">
+                <p>
+                  Địa điểm 1:{" "}
+                  {clubConfig.officialAddress ??
+                    "18 Xuân Hồng, Phường Tân Sơn Nhất"}
+                </p>
+                <p>Địa điểm 2: Nhà Thiếu Nhi — 292 Âu Cơ, Phường Bảy Hiền</p>
+              </div>
 
               {clubConfig.socialLinks.tiktok && (
                 <p className="text-sm leading-relaxed text-slate-200">

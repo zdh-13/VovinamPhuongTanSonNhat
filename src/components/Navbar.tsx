@@ -121,17 +121,6 @@ export default function Navbar() {
           />
         </div>
 
-        {/* Nút Liên hệ trên thanh dock */}
-        <div className="hidden shrink-0 items-center xl:flex">
-          <Link
-            href="/lien-he"
-            className="inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-xl bg-[#FFFF00] px-4 py-2 text-[14px] font-bold text-[#145BD2] shadow transition hover:bg-[#ffff66] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
-          >
-            <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
-            <span className="whitespace-nowrap">Liên hệ</span>
-          </Link>
-        </div>
-
         {/* Nút mở menu di động */}
         <button
           type="button"
