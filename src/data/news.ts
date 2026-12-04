@@ -22,6 +22,40 @@ export interface NewsArticle {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: "tu-hao-dau-an-dai-hoi-sinh-vien-toan-quoc-lan-thu-vi-nam-2026",
+    title:
+      "Tự hào dấu ấn tại Giải Đại hội Sinh viên Toàn quốc lần thứ VI năm 2026",
+    category: "Sự kiện & Thi đấu",
+    publishedAt: "Năm 2026",
+    excerpt:
+      "Tại Giải Đại hội Sinh viên Toàn quốc lần thứ VI năm 2026, các vận động viên CLB Vovinam Phường Tân Sơn Nhất đã thi đấu bản lĩnh và xuất sắc mang về 3 Huy chương Bạc ở các hạng cân đối kháng.",
+    coverImage: "/images/events/dai-hoi-sv-toan-quoc-vi-2026/quy-nhi.jpg",
+    coverAlt:
+      "VĐV Nguyễn Thuỷ Quý Nhi tại Giải Đại hội Sinh viên Toàn quốc lần thứ VI năm 2026",
+    gallery: [
+      {
+        src: "/images/events/dai-hoi-sv-toan-quoc-vi-2026/quy-nhi.jpg",
+        alt: "VĐV Nguyễn Thuỷ Quý Nhi – Huy chương Bạc nội dung Đối kháng 60 - 65kg nữ (hệ phong trào)",
+      },
+      {
+        src: "/images/events/dai-hoi-sv-toan-quoc-vi-2026/ngoc-van.jpg",
+        alt: "VĐV Phạm Ngọc Vân – Huy chương Bạc nội dung Đối kháng 55 - 60kg nữ (hệ nâng cao)",
+      },
+      {
+        src: "/images/events/dai-hoi-sv-toan-quoc-vi-2026/tan-ky.jpg",
+        alt: "VĐV Nguyễn Tấn Kỳ – Huy chương Bạc nội dung Đối kháng 65 - 70kg nam (hệ phong trào)",
+      },
+    ],
+    content: [
+      "Tại Giải Đại hội Sinh viên Toàn quốc lần thứ VI năm 2026, các vận động viên của Câu lạc bộ Vovinam Phường Tân Sơn Nhất đã thi đấu đầy nỗ lực, bản lĩnh và đạt thành tích đáng tự hào ở nội dung đối kháng:",
+      "• VĐV Nguyễn Thuỷ Quý Nhi – Huy chương Bạc nội dung Đối kháng 60 - 65kg nữ (hệ phong trào).",
+      "• VĐV Phạm Ngọc Vân – Huy chương Bạc nội dung Đối kháng 55 - 60kg nữ (Hệ nâng cao).",
+      "• VĐV Nguyễn Tấn Kỳ – Huy chương Bạc nội dung Đối kháng 65 - 70kg nam (hệ phong trào).",
+      "Xin chúc mừng các vận động viên đã mang về niềm tự hào cho tập thể Câu lạc bộ Vovinam Phường Tân Sơn Nhất, đồng thời tiếp thêm động lực cho phong trào tập luyện và thi đấu Vovinam tại địa phương.",
+    ],
+    isSample: false,
+  },
+  {
     slug: "tri-an-ngay-nha-giao-viet-nam-20-11-2026",
     title:
       "Hoạt động Tri ân Ngày Nhà giáo Việt Nam 20/11/2026 tại CLB Vovinam Phường Tân Sơn Nhất",
