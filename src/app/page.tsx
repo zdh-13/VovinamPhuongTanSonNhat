@@ -233,8 +233,11 @@ export default function HomePage() {
                 </div>
 
                 <div className="rounded-xl border border-[#e2e8f0] bg-white p-4 text-sm text-[#334155] md:col-span-4">
-                  <p className="font-bold text-[#0f172a]">{cls.scheduleSummary}</p>
-                  <p className="mt-1 text-[#475569]">Giờ học dự kiến: {cls.timeSlot}</p>
+                  <p className="font-bold text-[#0f172a]">{cls.scheduleSummary} · {cls.timeSlot}</p>
+                  {cls.instructor && (
+                    <p className="mt-1 font-semibold text-[#145BD2]">{cls.instructor}</p>
+                  )}
+                  <p className="mt-1 text-[#475569]">{cls.location}</p>
                 </div>
               </article>
             ))}

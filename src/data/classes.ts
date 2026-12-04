@@ -3,6 +3,7 @@ export type ClassStatus = "Đang chiêu sinh" | "Sắp khai giảng" | "Tạm ng
 export interface MartialClass {
   id: string;
   name: string;
+  instructor?: string;
   targetGroup: string;
   ageRange: string;
   status: ClassStatus;
@@ -14,48 +15,46 @@ export interface MartialClass {
   isSample: boolean;
 }
 
-/**
- * Dữ liệu lớp học mẫu cho giai đoạn phát triển MVP.
- * Thể hiện đầy đủ 3 trạng thái theo PRD: Đang chiêu sinh, Sắp khai giảng, Tạm ngưng.
- */
 export const martialClasses: MartialClass[] = [
   {
-    id: "lop-thieu-nhi",
-    name: "Lớp Vovinam Thiếu nhi",
-    targetGroup: "Thiếu nhi",
-    ageRange: "6 – 11 tuổi",
+    id: "ca-2-4-6",
+    name: "Lớp Vovinam Ca Thứ 2 – 4 – 6",
+    instructor: "HLV Nguyễn Thanh Bình",
+    targetGroup: "Thiếu nhi, Thanh thiếu niên & Người lớn",
+    ageRange: "6 – 35 tuổi",
     status: "Đang chiêu sinh",
-    scheduleSummary: "Lịch mẫu: Thứ 2 – Thứ 4 – Thứ 6 (Chờ xác nhận chính thức)",
-    timeSlot: "17:30 – 19:00",
-    location: "Điểm tập tại Phường Tân Sơn Nhất (Đang cập nhật địa chỉ chính thức)",
+    scheduleSummary: "Thứ 2 – Thứ 4 – Thứ 6",
+    timeSlot: "18:00 – 19:30",
+    location: "18 Xuân Hồng, Phường Tân Sơn Nhất",
     description:
-      "Xây dựng nền tảng thể lực, sự dẻo dai, kỷ luật và lễ phép cho học sinh tiểu học thông qua các bài tập vận động và kỹ thuật căn bản.",
+      "Ca tập chính thức tối Thứ 2, 4, 6 do HLV Nguyễn Thanh Bình trực tiếp phụ trách, phù hợp cho học viên mới nhập môn lẫn môn sinh rèn luyện nâng cao thể lực và kỹ thuật Vovinam.",
     curriculum: [
-      "Khởi động chuyên biệt phát triển chiều cao và độ linh hoạt",
-      "Các thế tấn, đấm, đá và đỡ gạt căn bản",
-      "Bài quyền Nhập môn và Khởi quyền",
-      "Rèn luyện tác phong lễ nghĩa, tinh thần đồng đội",
+      "Khởi động chuyên biệt, rèn luyện thể lực và độ dẻo dai",
+      "Các thế tấn, đấm, đá, đỡ gạt và phản đòn căn bản",
+      "Hệ thống bài quyền Vovinam theo cấp đai",
+      "Kỹ năng tự vệ thực tế và tác phong lễ nghĩa Võ Việt",
     ],
-    isSample: true,
+    isSample: false,
   },
   {
-    id: "lop-thanh-thieu-nien",
-    name: "Lớp Thanh thiếu niên & Sinh viên",
-    targetGroup: "Thanh thiếu niên & Sinh viên",
-    ageRange: "12 – 22 tuổi",
+    id: "ca-3-5-7",
+    name: "Lớp Vovinam Ca Thứ 3 – 5 – 7",
+    instructor: "HLV Nguyễn Công Minh",
+    targetGroup: "Thiếu nhi, Thanh thiếu niên & Người lớn",
+    ageRange: "6 – 35 tuổi",
     status: "Đang chiêu sinh",
-    scheduleSummary: "Lịch mẫu: Thứ 3 – Thứ 5 – Thứ 7 (Chờ xác nhận chính thức)",
+    scheduleSummary: "Thứ 3 – Thứ 5 – Thứ 7",
     timeSlot: "18:00 – 19:30",
-    location: "Điểm tập tại Phường Tân Sơn Nhất (Đang cập nhật địa chỉ chính thức)",
+    location: "18 Xuân Hồng, Phường Tân Sơn Nhất",
     description:
-      "Chương trình rèn luyện toàn diện từ căn bản đến nâng cao, kết hợp kỹ thuật quyền cước Vovinam, đòn chân và đối luyện an toàn.",
+      "Ca tập chính thức tối Thứ 3, 5, 7 do HLV Nguyễn Công Minh trực tiếp hướng dẫn, giúp học sinh, sinh viên và người đi làm rèn luyện sức khỏe, kỷ luật và kỹ năng tự vệ.",
     curriculum: [
-      "Hệ thống quyền pháp theo chương trình thi thăng cấp Lam đai",
-      "Kỹ thuật phản đòn căn bản và khóa gỡ tự vệ",
-      "Phát triển sức bền, tốc độ và bản lĩnh thi đấu phong trào",
-      "Tìm hiểu đạo lý và lịch sử Việt Võ Đạo",
+      "Bài tập sức bền, phản xạ và cân bằng cơ thể",
+      "Kỹ thuật căn bản, nhập môn quyền và đối luyện an toàn",
+      "Các đòn khóa gỡ tự vệ phù hợp từng lứa tuổi",
+      "Chuẩn bị chuyên môn cho các kỳ thi thăng cấp",
     ],
-    isSample: true,
+    isSample: false,
   },
   {
     id: "lop-tu-ve-nguoi-lon",
@@ -63,9 +62,9 @@ export const martialClasses: MartialClass[] = [
     targetGroup: "Người đi làm & Người lớn",
     ageRange: "18 – 35 tuổi",
     status: "Sắp khai giảng",
-    scheduleSummary: "Dự kiến: Thứ 3 – Thứ 5 – Thứ 7 (Chờ xác nhận chính thức)",
+    scheduleSummary: "Dự kiến: Thứ 3 – Thứ 5 – Thứ 7 (Chờ xác nhận)",
     timeSlot: "19:30 – 21:00",
-    location: "Điểm tập tại Phường Tân Sơn Nhất (Đang cập nhật địa chỉ chính thức)",
+    location: "18 Xuân Hồng, Phường Tân Sơn Nhất",
     description:
       "Thiết kế riêng cho người đi làm muốn rèn luyện thể lực, giải tỏa căng thẳng và trang bị kỹ năng tự vệ thực tế trong cuộc sống.",
     curriculum: [
@@ -83,7 +82,7 @@ export const martialClasses: MartialClass[] = [
     status: "Tạm ngưng",
     scheduleSummary: "Tạm ngưng tiếp nhận học viên mới trong giai đoạn hiện tại",
     timeSlot: "Chưa mở lịch",
-    location: "Điểm tập tại Phường Tân Sơn Nhất (Đang cập nhật địa chỉ chính thức)",
+    location: "18 Xuân Hồng, Phường Tân Sơn Nhất",
     description:
       "Lớp tập chuyên sâu kỹ thuật biểu diễn, đòn chân bay và binh khí truyền thống dành cho môn sinh đã có nền tảng vững.",
     curriculum: [

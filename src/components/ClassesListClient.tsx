@@ -126,8 +126,17 @@ export default function ClassesListClient({ classes }: ClassesListClientProps) {
                     {cls.description}
                   </p>
 
-                  {/* Lịch tập & Địa điểm */}
+                  {/* Lịch tập, HLV & Địa điểm */}
                   <div className="mt-5 space-y-2.5 rounded-lg border border-[#e2e8f0] bg-[#f8fafc] p-4 text-base text-[#334155]">
+                    {cls.instructor && (
+                      <div className="flex items-start gap-2.5">
+                        <Users className="mt-1 h-4 w-4 shrink-0 text-[#145BD2]" aria-hidden="true" />
+                        <span>
+                          <strong className="text-[#0f172a]">Huấn luyện viên:</strong>{" "}
+                          {cls.instructor}
+                        </span>
+                      </div>
+                    )}
                     <div className="flex items-start gap-2.5">
                       <Calendar className="mt-1 h-4 w-4 shrink-0 text-[#145BD2]" aria-hidden="true" />
                       <span>

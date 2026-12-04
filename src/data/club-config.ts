@@ -39,9 +39,9 @@ export const clubConfig: ClubConfig = {
     "Trang thông tin chính thức giới thiệu Câu lạc bộ Vovinam Phường Tân Sơn Nhất, nơi rèn luyện sức khỏe, kỹ năng tự vệ và hun đúc tinh thần Việt Võ Đạo cho mọi lứa tuổi.",
   officialPhone: null,
   officialPhoneDisplay: null,
-  officialAddress: null,
+  officialAddress: "18 Xuân Hồng, Phường Tân Sơn Nhất",
   scheduleNotice:
-    "Lịch tập chính thức và địa điểm sinh hoạt đang được Ban Chủ nhiệm CLB cập nhật sau khi hoàn tất xác nhận. Quý phụ huynh và học viên vui lòng liên hệ trực tiếp qua điện thoại khi số liên hệ chính thức được công bố.",
+    "Điểm tập chính thức tại 18 Xuân Hồng, Phường Tân Sơn Nhất gồm 2 ca học: Thứ 2 – 4 – 6 (18:00 – 19:30, HLV Nguyễn Thanh Bình) và Thứ 3 – 5 – 7 (18:00 – 19:30, HLV Nguyễn Công Minh).",
   isSampleMode: true,
   socialLinks: {
     facebook: null,
