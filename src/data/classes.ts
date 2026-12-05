@@ -63,7 +63,8 @@ export const martialClasses: MartialClass[] = [
     status: "Đang chiêu sinh",
     scheduleSummary: "Thứ 2 – Thứ 4 – Thứ 6",
     timeSlot: "18:00 – 19:30",
-    location: "Trung tâm Cung ứng Dịch vụ công Phường Bảy Hiền — 292 Âu Cơ, Phường Bảy Hiền",
+    location:
+      "Trung tâm Cung ứng Dịch vụ công Phường Bảy Hiền (292 Âu Cơ, Phường Bảy Hiền)",
     contactPhone: "0775102236",
     contactPhoneDisplay: "0775 102 236 (HLV Trần Việt Tài)",
     description:
@@ -80,7 +81,8 @@ export const martialClasses: MartialClass[] = [
     status: "Đang chiêu sinh",
     scheduleSummary: "Thứ 3 – Thứ 5 – Thứ 7",
     timeSlot: "18:00 – 19:30",
-    location: "Trung tâm Cung ứng Dịch vụ công Phường Bảy Hiền — 292 Âu Cơ, Phường Bảy Hiền",
+    location:
+      "Trung tâm Cung ứng Dịch vụ công Phường Bảy Hiền (292 Âu Cơ, Phường Bảy Hiền)",
     contactPhone: "0775102236",
     contactPhoneDisplay: "0775 102 236 (HLV Trần Việt Tài)",
     description:

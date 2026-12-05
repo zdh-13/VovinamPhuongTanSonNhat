@@ -80,7 +80,7 @@ export default function ContactPage() {
                   {clubConfig.officialAddress ??
                     "Trung tâm Cung ứng Dịch vụ công Phường Tân Sơn Nhất (18 Xuân Hồng, Phường Tân Sơn Nhất)"}
                 </li>
-                <li>• Trung tâm Cung ứng Dịch vụ công Phường Bảy Hiền — 292 Âu Cơ, Phường Bảy Hiền</li>
+                <li>• Trung tâm Cung ứng Dịch vụ công Phường Bảy Hiền (292 Âu Cơ, Phường Bảy Hiền)</li>
               </ul>
               {clubConfig.socialLinks.tiktok && (
                 <p className="mt-3 text-base text-[#334155]">

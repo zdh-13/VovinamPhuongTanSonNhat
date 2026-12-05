@@ -68,7 +68,7 @@ export const instructors: Instructor[] = [
       "Hướng dẫn viên phụ trách lớp Thứ 2 – 4 – 6 & Thứ 3 – 5 – 7 (Trung tâm Cung ứng Dịch vụ công Phường Bảy Hiền)",
     beltRank: "Hoàng đai Nhị cấp",
     beltColor: "yellow",
-    bio: "Trực tiếp đứng lớp tại Trung tâm Cung ứng Dịch vụ công Phường Bảy Hiền — 292 Âu Cơ, Phường Bảy Hiền. Liên hệ: 0775 102 236.",
+    bio: "Trực tiếp đứng lớp tại Trung tâm Cung ứng Dịch vụ công Phường Bảy Hiền (292 Âu Cơ, Phường Bảy Hiền). Liên hệ: 0775 102 236.",
     isSample: false,
   },
   {

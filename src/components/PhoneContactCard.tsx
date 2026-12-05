@@ -31,7 +31,7 @@ const hotlineNumbers = [
     phone: "0775102236",
     display: "0775 102 236",
     label: "HLV Trần Việt Tài",
-    note: "Trung tâm Cung ứng Dịch vụ công Phường Bảy Hiền (292 Âu Cơ)",
+    note: "Trung tâm Cung ứng Dịch vụ công Phường Bảy Hiền (292 Âu Cơ, Phường Bảy Hiền)",
   },
 ];
 
