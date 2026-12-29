@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#F2EFE9"/>
+  <!-- Dojo Wall & Beams -->
+  <rect x="40" y="36" width="560" height="240" fill="#FAF8F4" stroke="#D4CFC4" stroke-width="2"/>
+  <rect x="40" y="36" width="560" height="22" fill="#0A3678"/>
+  <rect x="240" y="76" width="160" height="96" rx="4" fill="#06214A" stroke="#C99710" stroke-width="3"/>
+  <circle cx="320" cy="124" r="28" fill="#FAF8F4" stroke="#C99710" stroke-width="2"/>
+  <path d="M320 96 A28 28 0 0 1 320 152 A14 14 0 0 1 320 124 A14 14 0 0 0 320 96 Z" fill="#0A3678"/>
+  <!-- Tatami / Training Mats -->
+  <polygon points="40,276 600,276 630,380 10,380" fill="#1D56A8"/>
+  <g stroke="#FAF8F4" stroke-opacity="0.35" stroke-width="1.5">
+    <line x1="160" y1="276" x2="140" y2="380"/>
+    <line x1="270" y1="276" x2="262" y2="380"/>
+    <line x1="370" y1="276" x2="378" y2="380"/>
+    <line x1="480" y1="276" x2="500" y2="380"/>
+    <line x1="26" y1="326" x2="614" y2="326"/>
+  </g>
+  <!-- Mat Border -->
+  <rect x="85" y="294" width="470" height="66" stroke="#E5B82E" stroke-width="2.5" stroke-opacity="0.85" fill="none"/>
+</svg>

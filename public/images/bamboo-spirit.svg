@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#06214A"/>
+  <circle cx="480" cy="115" r="56" fill="#E5B82E" fill-opacity="0.9"/>
+  <!-- Bamboo Grove -->
+  <g stroke="#FAF8F4" stroke-width="6" stroke-linecap="round" stroke-opacity="0.9">
+    <line x1="180" y1="380" x2="195" y2="55"/>
+    <line x1="235" y1="380" x2="225" y2="85"/>
+    <line x1="290" y1="380" x2="305" y2="45"/>
+  </g>
+  <g fill="#E5B82E" fill-opacity="0.88">
+    <path d="M195 120 Q245 95 270 118 Q230 142 195 120 Z"/>
+    <path d="M190 215 Q135 190 112 212 Q152 238 190 215 Z"/>
+    <path d="M302 155 Q355 130 378 152 Q338 178 302 155 Z"/>
+    <path d="M298 255 Q348 235 372 254 Q332 276 298 255 Z"/>
+  </g>
+  <rect x="40" y="340" width="560" height="2" fill="#E5B82E" fill-opacity="0.5"/>
+</svg>

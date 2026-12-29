@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#EEF3FA"/>
+  <!-- Stylized Vovinam Blue Uniform (Võ phục) -->
+  <path d="M235 80 L285 65 L320 110 L355 65 L405 80 L465 135 L435 175 L400 145 V320 H240 V145 L205 175 L175 135 Z" fill="#0A3678" stroke="#06214A" stroke-width="3"/>
+  <!-- Lapel Cross -->
+  <path d="M285 65 L342 155" stroke="#FAF8F4" stroke-width="3"/>
+  <path d="M355 65 L298 155" stroke="#FAF8F4" stroke-width="3"/>
+  <!-- Belt Tiers Display -->
+  <rect x="236" y="205" width="168" height="18" rx="3" fill="#E5B82E" stroke="#9A6700" stroke-width="1.5"/>
+  <path d="M308 223 L292 272 L308 265 L318 223 Z" fill="#E5B82E" stroke="#9A6700" stroke-width="1.5"/>
+  <path d="M332 223 L348 272 L332 265 L322 223 Z" fill="#E5B82E" stroke="#9A6700" stroke-width="1.5"/>
+  <!-- Belt Rank Legend Bars -->
+  <g transform="translate(85, 342)">
+    <rect x="0" y="0" width="95" height="14" rx="7" fill="#1D6FE2"/>
+    <rect x="125" y="0" width="95" height="14" rx="7" fill="#E5B82E"/>
+    <rect x="250" y="0" width="95" height="14" rx="7" fill="#C81E1E"/>
+    <rect x="375" y="0" width="95" height="14" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  </g>
+</svg>
