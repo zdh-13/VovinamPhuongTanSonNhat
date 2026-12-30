@@ -24,7 +24,7 @@ export default function HeroPhotoShowcase() {
 
   return (
     <div className="space-y-3">
-      <div className="group relative overflow-hidden rounded-2xl border-2 border-[#145BD2]/20 bg-white p-1.5 shadow-xl">
+      <div className="group relative overflow-hidden rounded-2xl border-2 border-[#123b5d]/20 bg-white p-1.5 shadow-xl">
         <div className="overflow-hidden rounded-xl">
           <SafeImage
             key={current.id}
@@ -47,10 +47,10 @@ export default function HeroPhotoShowcase() {
               type="button"
               onClick={() => setActiveIdx(idx)}
               aria-pressed={active}
-              className={`min-h-[38px] rounded-full border px-3.5 py-1 text-sm font-semibold transition-all duration-200 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#145BD2] ${
+              className={`min-h-[38px] rounded-full border px-3.5 py-1 text-sm font-semibold transition-all duration-200 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#123b5d] ${
                 active
-                  ? "border-[#145BD2] bg-[#145BD2] text-white shadow-sm"
-                  : "border-[#cbd5e1] bg-white/90 text-[#0f172a] hover:border-[#145BD2] hover:text-[#145BD2]"
+                  ? "border-[#123b5d] bg-[#123b5d] text-white shadow-sm"
+                  : "border-[#d2cec4] bg-white/90 text-[#17212b] hover:border-[#123b5d] hover:text-[#123b5d]"
               }`}
             >
               {photo.label}

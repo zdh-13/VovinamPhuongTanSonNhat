@@ -12,12 +12,12 @@ export default function BeltRankInteractive({ belts }: BeltRankInteractiveProps)
   const current = belts[selectedIdx];
 
   return (
-    <div className="rounded-2xl border border-[#e2e8f0] bg-white p-6 shadow-sm sm:p-7">
+    <div className="rounded-2xl border border-[#dedbd2] bg-white p-6 shadow-sm sm:p-7">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <h3 className="text-xl font-bold text-[#145BD2]">
+        <h3 className="text-xl font-bold text-[#123b5d]">
           Hệ thống đẳng cấp đai Vovinam
         </h3>
-        <span className="text-sm text-[#475569]">Chọn màu đai để xem ý nghĩa</span>
+        <span className="text-sm text-[#58636c]">Chọn màu đai để xem ý nghĩa</span>
       </div>
 
       {/* 4 nút chọn màu đai */}
@@ -30,10 +30,10 @@ export default function BeltRankInteractive({ belts }: BeltRankInteractiveProps)
               type="button"
               onClick={() => setSelectedIdx(idx)}
               aria-pressed={active}
-              className={`flex min-h-[48px] flex-col items-start justify-center rounded-xl border p-3 text-left transition-all duration-200 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#145BD2] ${
+              className={`flex min-h-[48px] flex-col items-start justify-center rounded-xl border p-3 text-left transition-all duration-200 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#123b5d] ${
                 active
-                  ? "border-[#145BD2] bg-[#f8fafc] shadow-sm ring-1 ring-[#145BD2]"
-                  : "border-[#e2e8f0] bg-white hover:border-[#145BD2]/50"
+                  ? "border-[#123b5d] bg-[#fffefa] shadow-sm ring-1 ring-[#123b5d]"
+                  : "border-[#dedbd2] bg-white hover:border-[#123b5d]/50"
               }`}
             >
               <span
@@ -43,7 +43,7 @@ export default function BeltRankInteractive({ belts }: BeltRankInteractiveProps)
                   border: belt.borderHex ? `1px solid ${belt.borderHex}` : undefined,
                 }}
               />
-              <span className="mt-2 text-sm font-bold text-[#145BD2]">
+              <span className="mt-2 text-sm font-bold text-[#123b5d]">
                 {belt.name.split(" (")[0]}
               </span>
             </button>
@@ -52,9 +52,9 @@ export default function BeltRankInteractive({ belts }: BeltRankInteractiveProps)
       </div>
 
       {/* Nội dung chi tiết cấp đai đang chọn */}
-      <div className="mt-5 rounded-xl border border-[#e2e8f0] bg-[#f8fafc] p-5 transition-all duration-200">
+      <div className="mt-5 rounded-xl border border-[#dedbd2] bg-[#fffefa] p-5 transition-all duration-200">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h4 className="text-lg font-bold text-[#145BD2]">{current.name}</h4>
+          <h4 className="text-lg font-bold text-[#123b5d]">{current.name}</h4>
           <span
             className="inline-block h-3.5 w-16 rounded-full"
             style={{
@@ -64,10 +64,10 @@ export default function BeltRankInteractive({ belts }: BeltRankInteractiveProps)
             aria-hidden="true"
           />
         </div>
-        <p className="mt-1.5 text-sm font-semibold text-[#145BD2]">
+        <p className="mt-1.5 text-sm font-semibold text-[#123b5d]">
           Cấp bậc: {current.levels}
         </p>
-        <p className="mt-2.5 text-base leading-relaxed text-[#334155]">
+        <p className="mt-2.5 text-base leading-relaxed text-[#34434e]">
           {current.meaning}
         </p>
       </div>

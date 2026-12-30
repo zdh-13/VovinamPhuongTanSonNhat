@@ -54,14 +54,14 @@ export default function PhoneContactCard({
     <div
       className={`rounded-xl border p-6 sm:p-7 ${
         variant === "dark"
-          ? "border-[#FFFF00] bg-[#145BD2] text-white"
-          : "border-[#145BD2]/25 bg-white text-[#0f172a] shadow-sm"
+          ? "border-[#d8ae43] bg-[#123b5d] text-white"
+          : "border-[#123b5d]/25 bg-white text-[#17212b] shadow-sm"
       }`}
     >
       <div className="flex flex-wrap items-center justify-between gap-3">
         <p
           className={`text-base font-bold ${
-            variant === "dark" ? "text-[#FFFF00]" : "text-[#145BD2]"
+            variant === "dark" ? "text-[#d8ae43]" : "text-[#123b5d]"
           }`}
         >
           Đường dây nóng tư vấn & đăng ký tập luyện
@@ -69,7 +69,7 @@ export default function PhoneContactCard({
         <Link
           href="/lien-he"
           className={`inline-flex items-center gap-1.5 text-sm font-bold hover:underline ${
-            variant === "dark" ? "text-[#FFFF00]" : "text-[#145BD2]"
+            variant === "dark" ? "text-[#d8ae43]" : "text-[#123b5d]"
           }`}
         >
           <span>Trang Liên hệ</span>
@@ -85,14 +85,14 @@ export default function PhoneContactCard({
               key={item.phone}
               className={`flex flex-col justify-between rounded-xl border p-4 ${
                 variant === "dark"
-                  ? "border-white/25 bg-[#0e439e]/60"
-                  : "border-[#e2e8f0] bg-[#f8fafc]"
+                  ? "border-white/25 bg-[#0a2942]/60"
+                  : "border-[#dedbd2] bg-[#fffefa]"
               }`}
             >
               <div>
                 <p
                   className={`text-base font-bold ${
-                    variant === "dark" ? "text-[#FFFF00]" : "text-[#145BD2]"
+                    variant === "dark" ? "text-[#d8ae43]" : "text-[#123b5d]"
                   }`}
                 >
                   {item.label === "HLV Trưởng Võ sư Tôn Nữ Quỳnh Mai" ? (
@@ -108,7 +108,7 @@ export default function PhoneContactCard({
                 </p>
                 <p
                   className={`mt-0.5 text-xs ${
-                    variant === "dark" ? "text-slate-200" : "text-[#475569]"
+                    variant === "dark" ? "text-slate-200" : "text-[#58636c]"
                   }`}
                 >
                   {item.note}
@@ -118,7 +118,7 @@ export default function PhoneContactCard({
               <div className="mt-3 flex flex-wrap items-center gap-2">
                 <a
                   href={`tel:${item.phone}`}
-                  className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-lg bg-[#FFFF00] px-3 py-2 text-sm font-bold text-[#145BD2] shadow transition hover:bg-[#ffff66] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#145BD2]"
+                  className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-lg bg-[#d8ae43] px-3 py-2 text-sm font-bold text-[#123b5d] shadow transition hover:bg-[#e4c66f] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#123b5d]"
                 >
                   <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
                   <span>{item.display}</span>
@@ -131,7 +131,7 @@ export default function PhoneContactCard({
                   className={`inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg border px-2.5 py-2 text-sm font-semibold transition ${
                     variant === "dark"
                       ? "border-white/35 text-white hover:bg-white/10"
-                      : "border-[#cbd5e1] bg-white text-[#0f172a] hover:bg-[#e2e8f0]"
+                      : "border-[#d2cec4] bg-white text-[#17212b] hover:bg-[#dedbd2]"
                   }`}
                 >
                   {isCopied ? (
@@ -141,6 +141,9 @@ export default function PhoneContactCard({
                   )}
                 </button>
               </div>
+              <span className="sr-only" aria-live="polite">
+                {isCopied ? `Đã sao chép số ${item.display}` : ""}
+              </span>
             </div>
           );
         })}
@@ -148,11 +151,10 @@ export default function PhoneContactCard({
 
       <p
         className={`mt-3 text-sm ${
-          variant === "dark" ? "text-slate-100" : "text-[#475569]"
+          variant === "dark" ? "text-slate-100" : "text-[#58636c]"
         }`}
       >
-        Trên điện thoại, bạn có thể chạm trực tiếp vào số điện thoại để gọi.
-        Trên máy tính, bạn có thể nhấn biểu tượng sao chép bên cạnh từng số.
+        Trên điện thoại, chạm vào số để gọi. Trên máy tính, dùng nút sao chép để lưu số vào clipboard.
       </p>
     </div>
   );

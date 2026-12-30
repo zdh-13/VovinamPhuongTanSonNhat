@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
 :root {
-  --color-background: #f5f7fa;
-  --color-surface: #ffffff;
-  --color-foreground: #0f172a;
-  --color-muted: #475569;
-  --color-primary: #145BD2;
-  --color-primary-dark: #0e439e;
+  --color-background: #f7f5ef;
+  --color-surface: #fffefa;
+  --color-foreground: #17212b;
+  --color-muted: #58636c;
+  --color-primary: #123b5d;
+  --color-primary-dark: #0a2942;
   --color-on-primary: #ffffff;
-  --color-accent: #FFFF00;
-  --color-accent-light: #FFFF00;
-  --color-accent-dark: #a16207;
-  --color-border: #e2e8f0;
-  --color-destructive: #FF3B30;
+  --color-accent: #d8ae43;
+  --color-accent-light: #f0dfad;
+  --color-accent-dark: #78591a;
+  --color-border: #dedbd2;
+  --color-destructive: #a63832;
   --ease-apple: cubic-bezier(0.32, 0.72, 0, 1);
 }
 
@@ -30,8 +30,8 @@
   --color-border: var(--color-border);
   --color-destructive: var(--color-destructive);
 
-  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-display: var(--font-be-vietnam-pro), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Arial", "Helvetica Neue", sans-serif;
+  --font-display: "Arial", "Helvetica Neue", sans-serif;
   --font-serif: Georgia, serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
@@ -41,6 +41,21 @@
 html {
   scroll-behavior: smooth;
   font-size: 17px;
+}
+
+::selection {
+  color: var(--color-primary-dark);
+  background: #ead38c;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 3px solid #bd9024;
+  outline-offset: 3px;
 }
 
 body {
@@ -64,6 +79,11 @@ h6 {
   font-optical-sizing: auto;
   letter-spacing: -0.025em;
   line-height: 1.16;
+}
+
+main > div > section:not([class*="bg-primary"]),
+main > article {
+  scroll-margin-top: 6rem;
 }
 
 @layer utilities {

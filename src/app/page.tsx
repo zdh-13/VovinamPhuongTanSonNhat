@@ -15,13 +15,8 @@ import { martialClasses } from "@/data/classes";
 import { newsArticles } from "@/data/news";
 import PhoneContactCard from "@/components/PhoneContactCard";
 import SafeImage from "@/components/SafeImage";
-import { GridPulse } from "@/components/ui/grid-pulse";
 import HeroPhotoShowcase from "@/components/HeroPhotoShowcase";
 import BeltRankInteractive from "@/components/BeltRankInteractive";
-
-/** Vầng sáng nền quanh chữ để các ô lưới sáng không làm rối nét chữ */
-const guard =
-  "[text-shadow:0_0_6px_var(--color-background),0_0_14px_var(--color-background),0_0_30px_var(--color-background),0_0_52px_var(--color-background)]";
 
 export default function HomePage() {
   const featuredClasses = martialClasses;
@@ -30,29 +25,30 @@ export default function HomePage() {
 
   return (
     <div>
-      {/* 1. Hero — Nền GridPulse tương tác + Bộ ảnh sự kiện thật */}
-      <section className="relative overflow-hidden border-b-4 border-accent bg-background text-foreground">
-        <GridPulse />
-        <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-12 lg:px-8">
+      {/* 1. Hero — ảnh hoạt động thật và lối vào rõ ràng cho người mới */}
+      <section className="relative overflow-hidden border-b border-border bg-primary text-white">
+        <div aria-hidden="true" className="absolute inset-y-0 right-0 hidden w-[42%] border-l border-white/10 bg-primary-dark/30 lg:block" />
+        <div className="relative mx-auto grid max-w-7xl items-center gap-9 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-12 lg:px-8 lg:py-20">
           <div className="lg:col-span-6">
+            <p className="animate-hero-rise text-xs font-bold uppercase tracking-[0.24em] text-accent sm:text-sm">Việt Võ Đạo · Từ năm 1938</p>
             <h1
-              className={`animate-hero-rise text-[1.65rem] font-extrabold leading-[1.2] tracking-tight text-primary sm:text-4xl lg:text-[2.85rem] ${guard}`}
+              className="animate-hero-rise mt-4 font-display text-[2rem] font-extrabold leading-[1.13] tracking-tight text-white sm:text-4xl lg:text-[3.25rem]"
             >
               Câu lạc bộ Vovinam{" "}
-              <span className="inline-block whitespace-nowrap text-primary">
+              <span className="inline-block text-accent">
                 Phường Tân Sơn Nhất
               </span>
             </h1>
 
             <p
-              className={`animate-hero-rise-delay-1 mt-4 border-l-4 border-accent-dark pl-4 text-xl font-bold text-accent-dark sm:text-2xl ${guard}`}
+              className="animate-hero-rise-delay-1 mt-5 border-l-2 border-accent pl-4 text-xl font-bold text-accent sm:text-2xl"
             >
               {clubConfig.tagline}
             </p>
 
             <p
               data-grid-avoid
-              className={`animate-hero-rise-delay-1 mt-5 max-w-xl text-lg leading-relaxed text-foreground ${guard}`}
+              className="animate-hero-rise-delay-1 mt-5 max-w-xl text-base leading-relaxed text-blue-50 sm:text-lg"
             >
               Môi trường rèn luyện Vovinam – Việt Võ Đạo dành cho thiếu nhi, học
               sinh, sinh viên và người đi làm (từ 4 tuổi trở lên) tại{" "}
@@ -63,7 +59,7 @@ export default function HomePage() {
             <div className="animate-hero-rise-delay-2 mt-8 flex flex-wrap gap-4">
               <Link
                 href="/lop-hoc"
-                className="inline-flex min-h-[48px] items-center gap-2.5 rounded-lg bg-primary px-6 py-3.5 text-base font-bold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-primary-dark active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                className="inline-flex min-h-[50px] items-center gap-2.5 rounded-sm bg-accent px-5 py-3 text-base font-bold text-primary-dark shadow-sm transition hover:bg-[#e4c66f] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-primary"
               >
                 <Calendar className="h-5 w-5" aria-hidden="true" />
                 <span>Xem lớp học & Lịch tập</span>
@@ -72,7 +68,7 @@ export default function HomePage() {
               {clubConfig.officialPhone ? (
                 <a
                   href={`tel:${clubConfig.officialPhone.replace(/\s+/g, "")}`}
-                  className="inline-flex min-h-[48px] items-center gap-2.5 rounded-lg border-2 border-primary bg-white px-6 py-3.5 text-base font-bold text-primary transition hover:-translate-y-0.5 hover:bg-blue-50 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                  className="inline-flex min-h-[50px] items-center gap-2.5 border border-white/50 px-5 py-3 text-base font-bold text-white transition hover:bg-white/10 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                 >
                   <Phone className="h-5 w-5" aria-hidden="true" />
                   <span>
@@ -83,7 +79,7 @@ export default function HomePage() {
               ) : (
                 <Link
                   href="/lien-he"
-                  className="inline-flex min-h-[48px] items-center gap-2.5 rounded-lg border-2 border-primary bg-white px-6 py-3.5 text-base font-bold text-primary transition hover:-translate-y-0.5 hover:bg-blue-50 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                  className="inline-flex min-h-[50px] items-center gap-2.5 border border-white/50 px-5 py-3 text-base font-bold text-white transition hover:bg-white/10 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                 >
                   <Phone className="h-5 w-5" aria-hidden="true" />
                   <span>Liên hệ CLB</span>

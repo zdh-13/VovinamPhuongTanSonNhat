@@ -89,12 +89,12 @@ const clamp = (value: number | undefined, fallback: number, min: number, max: nu
 const styles = `
 .lgs {
   /* Màu chữ và nền kính mặc định có fallback rõ ràng trên mọi trình duyệt */
-  --lgs-light: #f8fafc;
+  --lgs-light: #fffefa;
   --lgs-shade: #041836;
   --lgs-ink: var(--lgs-light);
   --lgs-accent: var(--lgs-light);
   --lgs-beam: var(--lgs-light);
-  --lgs-tint: #0e439e;
+  --lgs-tint: #0a2942;
   --lgs-alert: var(--color-destructive, #e5484d);
   --lgs-frost: max(var(--lgs-blur), 14px);
   --lgs-fill: max(var(--lgs-opacity), .84);
