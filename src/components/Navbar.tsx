@@ -28,7 +28,9 @@ export default function Navbar() {
           </span>
           <span className="min-w-0">
             <span className="block font-display text-[11px] font-bold uppercase tracking-[0.2em] text-accent-dark">Việt Võ Đạo</span>
-            <span className="block max-w-[220px] font-display text-sm font-extrabold leading-tight text-primary sm:text-base">Vovinam Phường Tân Sơn Nhất</span>
+            <span className="block max-w-[220px] font-display text-sm font-extrabold leading-tight text-primary sm:text-base">
+              Vovinam Phường <span className="whitespace-nowrap">Tân Sơn Nhất</span>
+            </span>
           </span>
         </Link>
 

@@ -18,7 +18,9 @@ export default function PageHeader({ title, subtitle, breadcrumbLabel }: PageHea
           <span aria-current="page" className="font-semibold text-accent">{breadcrumbLabel}</span>
         </nav>
         <div className="max-w-3xl">
-          <p className="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-accent">Câu lạc bộ Vovinam · Phường Tân Sơn Nhất</p>
+          <p className="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-accent">
+            Câu lạc bộ Vovinam · Phường <span className="whitespace-nowrap">Tân Sơn Nhất</span>
+          </p>
           <h1 className="font-display text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">{title}</h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-blue-50 sm:text-lg">{subtitle}</p>
         </div>

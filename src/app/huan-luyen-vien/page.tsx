@@ -26,22 +26,25 @@ export default function InstructorsPage() {
             Thông tin đội ngũ Huấn luyện viên hiện chưa được cập nhật.
           </div>
         ) : (
-          <div className="grid gap-6 md:grid-cols-3">
-            {instructors.map((hlv) => (
+          <div className="border-y border-border">
+            {instructors.map((hlv, index) => (
               <article
                 key={hlv.id}
-                className="flex flex-col justify-between rounded-xl border border-border bg-background p-6 shadow-sm"
+                className="grid gap-5 border-b border-border py-6 last:border-b-0 sm:grid-cols-[5rem_minmax(0,1fr)_auto] sm:items-start sm:gap-7 sm:py-8"
               >
+                <p className="font-display text-sm font-bold tracking-[0.16em] text-accent-dark" aria-hidden="true">
+                  {String(index + 1).padStart(2, "0")}
+                </p>
                 <div>
-                  <h2 className="font-display text-lg font-bold whitespace-nowrap text-primary sm:text-xl">
+                  <h2 className="text-balance font-display text-xl font-extrabold text-primary sm:text-2xl">
                     {hlv.fullName}
                   </h2>
-                  <p className="mt-1.5 text-base font-semibold text-primary">
+                  <p className="mt-1.5 text-sm font-bold uppercase tracking-wide text-accent-dark">
                     {hlv.position}
                   </p>
 
                   {(hlv.experience || hlv.bio) && (
-                    <div className="mt-4 space-y-3 border-t border-border pt-4 text-base text-muted">
+                    <div className="mt-4 max-w-3xl space-y-3 text-base leading-relaxed text-muted">
                       {hlv.experience && (
                         <p>
                           <strong className="text-foreground">Lịch phụ trách:</strong>{" "}
@@ -53,10 +56,10 @@ export default function InstructorsPage() {
                   )}
                 </div>
 
-                <div className="mt-6 border-t border-border pt-4">
+                <div className="sm:pt-1">
                   <Link
                     href="/lop-hoc"
-                    className="inline-flex min-h-[44px] items-center gap-2 text-base font-bold text-primary hover:underline"
+                    className="inline-flex min-h-[44px] items-center gap-2 text-sm font-bold text-primary underline-offset-4 hover:underline"
                   >
                     <BookOpen className="h-4 w-4" aria-hidden="true" />
                     <span>Xem các lớp đang phụ trách</span>

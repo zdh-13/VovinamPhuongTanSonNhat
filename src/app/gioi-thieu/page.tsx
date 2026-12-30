@@ -24,8 +24,8 @@ export default function AboutPage() {
         {/* 1. Giới thiệu CLB */}
         <section className="grid items-center gap-8 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <h2 className="font-display text-3xl font-extrabold text-primary sm:text-4xl">
-              {clubConfig.name}
+            <h2 className="max-w-3xl text-balance font-display text-3xl font-extrabold text-primary sm:text-4xl">
+              Câu lạc bộ Vovinam Phường <span className="whitespace-nowrap">Tân Sơn Nhất</span>
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-muted">
               Câu lạc bộ Vovinam Phường Tân Sơn Nhất được xây dựng với mong muốn
@@ -82,7 +82,7 @@ export default function AboutPage() {
                 className="mx-auto h-44 w-44 object-contain"
               />
               <p className="mt-4 font-display text-xl font-bold text-primary">
-                {clubConfig.name}
+                Câu lạc bộ Vovinam Phường <span className="whitespace-nowrap">Tân Sơn Nhất</span>
               </p>
               <p className="mt-1 text-base font-semibold text-foreground">
                 Huấn Luyện Viên Trưởng:{" "}
@@ -98,11 +98,17 @@ export default function AboutPage() {
         </section>
 
         {/* 2. Lịch sử & Tinh thần Vovinam */}
-        <section className="rounded-xl border border-border bg-background p-7 sm:p-9">
-          <h2 className="font-display text-2xl font-extrabold text-primary sm:text-3xl">
-            Lịch sử môn phái Vovinam – Việt Võ Đạo (Từ năm 1938)
-          </h2>
-          <div className="mt-5 space-y-4 text-lg leading-relaxed text-muted">
+        <section className="grid gap-6 border-y border-border py-8 sm:py-10 lg:grid-cols-[minmax(10rem,0.35fr)_1fr] lg:gap-12">
+          <div className="flex items-start gap-4 lg:block">
+            <p className="font-display text-5xl font-extrabold leading-none tracking-tight text-accent-dark sm:text-6xl">1938</p>
+            <div className="pt-1">
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-muted">Khởi nguồn</p>
+              <h2 className="mt-2 font-display text-xl font-extrabold text-primary sm:text-2xl">
+                Vovinam – Việt Võ Đạo
+              </h2>
+            </div>
+          </div>
+          <div className="max-w-3xl space-y-4 text-base leading-relaxed text-muted sm:text-lg">
             <p>
               Vovinam được cố Võ sư Sáng tổ Nguyễn Lộc nghiên cứu và sáng lập vào
               năm 1938 tại Hà Nội, dựa trên nền tảng võ và vật cổ truyền Việt

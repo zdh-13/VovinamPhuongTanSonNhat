@@ -1,0 +1,11 @@
+interface:
+  display_name: "Ponytail"
+  short_description: "Smallest complete coding changes"
+  long_description: "Prefer YAGNI, existing project patterns, and the smallest complete implementation."
+  developer_name: "Dietrich Gebert"
+  category: "Productivity"
+  capabilities:
+    - "Instructions"
+  website_url: "https://github.com/DietrichGebert/ponytail"
+  default_prompt: "Use $ponytail full for this coding task."
+  brand_color: "#111111"

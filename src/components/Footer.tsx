@@ -20,7 +20,7 @@ export default function Footer() {
               />
               <div>
                 <h2 className="font-display text-lg font-bold text-accent">
-                  {clubConfig.name}
+                  Câu lạc bộ Vovinam Phường <span className="whitespace-nowrap">Tân Sơn Nhất</span>
                 </h2>
                 <p className="text-sm text-blue-100">{clubConfig.tagline}</p>
               </div>
